@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Hornsby 132_11kV",
+  "station_index": 12,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.14851110000745393,
+  "fit_process_cpu_seconds": 0.109375,
+  "single_issue_inference_seconds": 0.08559380000224337,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17523,
+  "artifact": "models\\sarima\\s12.json",
+  "artifact_sha256": "5608ff17b4d2b3656914ae21c506517ddf77bb6311d325c1bd30e7666510c5ba",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165043,
+  "span_steps": 175391,
+  "fit_tuples": 162861,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

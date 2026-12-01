@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Cronulla 132_11kV",
+  "station_index": 7,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.05359550000866875,
+  "fit_process_cpu_seconds": 0.0625,
+  "single_issue_inference_seconds": 0.05162749998271465,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17703,
+  "artifact": "models\\arima\\s07.json",
+  "artifact_sha256": "d901a4931b64b97d115f57dc97087e89de934215feabfa9ff20a193e13e686f7",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165133,
+  "span_steps": 175391,
+  "fit_tuples": 165060,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

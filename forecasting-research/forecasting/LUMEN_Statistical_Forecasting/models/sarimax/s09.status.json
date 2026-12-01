@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Dalley St 132_11kV",
+  "station_index": 9,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 13
+    }
+  ],
+  "fitting_seconds": 1.1380345999787096,
+  "fit_process_cpu_seconds": 1.109375,
+  "single_issue_inference_seconds": 0.21123570000054315,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17925,
+  "artifact": "models\\sarimax\\s09.json",
+  "artifact_sha256": "099bb470a93434039efb1af56c7702335d942b80bb7cd02fe7db3627085a5ed7",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164913,
+  "span_steps": 175391,
+  "fit_tuples": 162748,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

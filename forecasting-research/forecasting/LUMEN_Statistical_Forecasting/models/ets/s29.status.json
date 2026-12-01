@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Strathfield South 132_11kV",
+  "station_index": 29,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "evaluations": 95
+    }
+  ],
+  "fitting_seconds": 0.2643940999987535,
+  "fit_process_cpu_seconds": 0.21875,
+  "single_issue_inference_seconds": 0.05093150000902824,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 20183,
+  "artifact": "models\\ets\\s29.json",
+  "artifact_sha256": "d11e26dfccf62b3f094bf4f34a811cae998d296ff2703f90ea8a30390c401159",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2021-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 97144,
+  "span_steps": 105215,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

@@ -1,0 +1,27 @@
+{'development': {'start': '2019-05-01 00:15:00', 'end': '2024-04-30 23:45:00', 'shape': [175391, 31], 'missing': 171364, 'negative': 22, 'duplicate_timestamps': 0, 'missing_timestamps': 0}}
+validation 2023-09-30 23:45 extra_trees_0 75.49
+validation 2023-09-30 23:45 random_forest_0 42.42
+validation 2023-09-30 23:45 xgboost_0 12.07
+validation 2023-09-30 23:45 lstm_0 26.29
+validation 2023-09-30 23:45 transformer_0 18.78
+validation 2023-12-31 23:45 extra_trees_0 39.11
+validation 2023-12-31 23:45 random_forest_0 40.12
+validation 2023-12-31 23:45 xgboost_0 12.16
+validation 2023-12-31 23:45 lstm_0 19.35
+validation 2023-12-31 23:45 transformer_0 22.52
+validation 2024-03-31 23:45 extra_trees_0 38.81
+validation 2024-03-31 23:45 random_forest_0 39.69
+validation 2024-03-31 23:45 xgboost_0 8.46
+validation 2024-03-31 23:45 lstm_0 14.27
+validation 2024-03-31 23:45 transformer_0 25.04
+Traceback (most recent call last):
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_AI_Forecasting\runner.py", line 411, in <module>
+    main()
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_AI_Forecasting\runner.py", line 403, in main
+    final()
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_AI_Forecasting\runner.py", line 310, in final
+    spec=freeze()
+         ^^^^^^^^
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_AI_Forecasting\runner.py", line 296, in freeze
+    raise ValueError(f'Incomplete four-fold development comparison for {name}')
+ValueError: Incomplete four-fold development comparison for extra_trees

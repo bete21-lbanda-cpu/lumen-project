@@ -1,0 +1,43 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Mascot 33_11kV",
+  "station_index": 15,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 500,
+      "budget": 500,
+      "success": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 347,
+      "budget": 2000,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.3502250000019558,
+  "fit_process_cpu_seconds": 1.125,
+  "single_issue_inference_seconds": 0.23979439999675378,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25168,
+  "artifact": "models\\prophet\\s15.json",
+  "artifact_sha256": "e871071d94b7e9605bffe8248c8681f9d75c60e97140acf42c09257f917b2733",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165185,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

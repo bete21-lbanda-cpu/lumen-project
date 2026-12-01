@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Mortdale 33_11kV",
+  "station_index": 19,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.04179560000193305,
+  "fit_process_cpu_seconds": 0.046875,
+  "single_issue_inference_seconds": 0.03927159999147989,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17702,
+  "artifact": "models\\arima\\s19.json",
+  "artifact_sha256": "6063e5620cf25cc8f6aa9c4614e515c623e69da56be04ea45bb4331514b7f871",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165059,
+  "span_steps": 175391,
+  "fit_tuples": 164987,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

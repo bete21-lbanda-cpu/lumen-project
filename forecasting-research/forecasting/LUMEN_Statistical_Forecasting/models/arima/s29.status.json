@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Strathfield South 132_11kV",
+  "station_index": 29,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.03450049998355098,
+  "fit_process_cpu_seconds": 0.03125,
+  "single_issue_inference_seconds": 0.052342699986184016,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17715,
+  "artifact": "models\\arima\\s29.json",
+  "artifact_sha256": "e041ef25e24b54fa651d284e1df795e18dc8f632b8e3b5795a803088bc853a6a",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2021-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 97144,
+  "span_steps": 105215,
+  "fit_tuples": 97104,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

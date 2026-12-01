@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Mortdale 33_11kV",
+  "station_index": 19,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 10
+    }
+  ],
+  "fitting_seconds": 0.9894221999857109,
+  "fit_process_cpu_seconds": 0.984375,
+  "single_issue_inference_seconds": 0.2008780000032857,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 18065,
+  "artifact": "models\\sarimax\\s19.json",
+  "artifact_sha256": "e568d954aae51b9da115d7a7c4b9fc4ac145fb9613245694d74c2c8b5af6def1",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165059,
+  "span_steps": 175391,
+  "fit_tuples": 162861,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

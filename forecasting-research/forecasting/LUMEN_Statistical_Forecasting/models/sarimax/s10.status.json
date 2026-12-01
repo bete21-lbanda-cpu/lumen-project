@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Dee Why West 33_11kV",
+  "station_index": 10,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 10
+    }
+  ],
+  "fitting_seconds": 0.9379938999773003,
+  "fit_process_cpu_seconds": 0.9375,
+  "single_issue_inference_seconds": 0.21126600002753548,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 18048,
+  "artifact": "models\\sarimax\\s10.json",
+  "artifact_sha256": "5ca0b63ce2faabb9728784107d4a81dd9efe0de3ce74b1b9d66e0ae83f158d71",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165138,
+  "span_steps": 175391,
+  "fit_tuples": 163007,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

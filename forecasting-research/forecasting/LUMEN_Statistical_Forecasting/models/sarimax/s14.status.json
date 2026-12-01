@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Maroubra 132_11kV",
+  "station_index": 14,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 9
+    }
+  ],
+  "fitting_seconds": 1.039412700018147,
+  "fit_process_cpu_seconds": 1.015625,
+  "single_issue_inference_seconds": 0.21353129998897202,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17978,
+  "artifact": "models\\sarimax\\s14.json",
+  "artifact_sha256": "73aa7f8c0284a64f164b603ce982912c801ac9947d89f33625475a76607540f7",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165114,
+  "span_steps": 175391,
+  "fit_tuples": 162951,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

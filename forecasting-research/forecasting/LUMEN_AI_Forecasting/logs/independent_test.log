@@ -1,0 +1,6 @@
+independent extra_trees 68.85
+independent random_forest 71.22
+independent xgboost 78.78
+independent lstm 3.11
+independent transformer 3.0
+{'development': {'start': '2019-05-01 00:15:00', 'end': '2024-04-30 23:45:00', 'shape': [175391, 31], 'missing': 171364, 'negative': 22, 'duplicate_timestamps': 0, 'missing_timestamps': 0}, 'FY2025': {'start': '2024-05-01 00:00:00', 'end': '2025-04-30 23:45:00', 'shape': [35040, 31], 'missing': 29111, 'negative': 271, 'duplicate_timestamps': 0, 'missing_timestamps': 0}}

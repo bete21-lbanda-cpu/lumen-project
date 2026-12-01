@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Menai 132_11kV",
+  "station_index": 17,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.04807920000166632,
+  "fit_process_cpu_seconds": 0.046875,
+  "single_issue_inference_seconds": 0.04041090002283454,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17697,
+  "artifact": "models\\arima\\s17.json",
+  "artifact_sha256": "567e455de7377b7a1815307d5398e2b3741cc607da26b22c61fbb10cdafe4b3a",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164463,
+  "span_steps": 175391,
+  "fit_tuples": 164388,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

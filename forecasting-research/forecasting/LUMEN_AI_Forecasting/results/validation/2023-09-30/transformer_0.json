@@ -1,0 +1,115 @@
+{
+  "name": "transformer",
+  "config": {
+    "context": 96,
+    "width": 24,
+    "layers": 1,
+    "dropout": 0.1,
+    "lr": 0.002,
+    "batch": 96,
+    "epochs": 8
+  },
+  "training_origins_and_stations": 4200,
+  "observed_training_targets": 2752972,
+  "inner_validation_pairs": 600,
+  "inner_validation_from": "2023-08-27 00:00:00",
+  "training_seconds": 18.784720199997537,
+  "process_peak_rss_mb": 1239.2109375,
+  "device": "cpu",
+  "rounds": 4,
+  "loss": [
+    {
+      "training_loss": 0.24958308220670355,
+      "validation_loss": 0.12816560866854587
+    },
+    {
+      "training_loss": 0.13225100219716607,
+      "validation_loss": 0.08317363625571614
+    },
+    {
+      "training_loss": 0.11355966488019166,
+      "validation_loss": 0.08029719001057076
+    },
+    {
+      "training_loss": 0.11116821711506836,
+      "validation_loss": 0.07906333489316597
+    },
+    {
+      "training_loss": 0.11035586519077092,
+      "validation_loss": 0.08012092390105441
+    },
+    {
+      "training_loss": 0.10995233510332589,
+      "validation_loss": 0.07977129429456253
+    }
+  ],
+  "fit_through": "2023-09-30 23:45:00",
+  "inference_seconds": 0.01053560001309961,
+  "model_bytes": 122846,
+  "station_names": [
+    "Auburn 33_11kV",
+    "Bankstown 132_11kV",
+    "Blakehurst 33_11kV",
+    "Campsie 33_11kV",
+    "Castle Cove 132_11kV",
+    "City South 132_11kV",
+    "Clovelly 132_11kV",
+    "Cronulla 132_11kV",
+    "Crows Nest 132_11kV",
+    "Dalley St 132_11kV",
+    "Dee Why West 33_11kV",
+    "Gore Hill 33_11kV",
+    "Hornsby 132_11kV",
+    "Killarney 33_11kV",
+    "Maroubra 132_11kV",
+    "Mascot 33_11kV",
+    "Meadowbank 132_11kV",
+    "Menai 132_11kV",
+    "Miranda 33_11kV",
+    "Mortdale 33_11kV",
+    "Mosman 132_11kV",
+    "Narrabeen 33_11kV",
+    "North Sydney 132_11kV",
+    "Paddington 33_11kV",
+    "Pennant Hills 132_11kV",
+    "Potts Hill 132_11kV",
+    "Pymble 33_11kV",
+    "Revesby 132_11kV",
+    "Rose Bay 132_11kV",
+    "Strathfield South 132_11kV",
+    "Waverley 132_11kV"
+  ],
+  "scale_mw": [
+    10.07763957977295,
+    19.584665298461914,
+    8.460820198059082,
+    29.051040649414062,
+    23.420740127563477,
+    42.46889877319336,
+    22.336000442504883,
+    19.837860107421875,
+    19.86009979248047,
+    17.758459091186523,
+    16.655750274658203,
+    23.637985229492188,
+    31.612699508666992,
+    4.9479498863220215,
+    25.215923309326172,
+    17.43561363220215,
+    29.72138023376465,
+    14.4122896194458,
+    13.035115242004395,
+    16.410629272460938,
+    31.190799713134766,
+    5.328869819641113,
+    26.08636474609375,
+    17.543899536132812,
+    24.845609664916992,
+    20.21087074279785,
+    12.61223030090332,
+    15.470190048217773,
+    19.383195877075195,
+    10.831379890441895,
+    17.26537322998047
+  ]
+}

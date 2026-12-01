@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Castle Cove 132_11kV",
+  "station_index": 4,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "evaluations": 115
+    }
+  ],
+  "fitting_seconds": 0.3596038999967277,
+  "fit_process_cpu_seconds": 0.359375,
+  "single_issue_inference_seconds": 0.054027599981054664,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 19947,
+  "artifact": "models\\ets\\s04.json",
+  "artifact_sha256": "397740f981ce35069187b17a0cf85f44012162aabe2e2f1570847130b1afe5d7",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165090,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

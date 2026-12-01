@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "North Sydney 132_11kV",
+  "station_index": 22,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 10
+    }
+  ],
+  "fitting_seconds": 0.9212685999809764,
+  "fit_process_cpu_seconds": 0.90625,
+  "single_issue_inference_seconds": 0.19398559999535792,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17920,
+  "artifact": "models\\sarimax\\s22.json",
+  "artifact_sha256": "a4df77912a2c4cc0c1c32917cd583c33150390ffd3f7e81b07ce48461b504a27",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 161948,
+  "span_steps": 175391,
+  "fit_tuples": 159632,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "rolling_state_checks": [
+    {
+      "family": "ets",
+      "station": "Auburn 33_11kV",
+      "issue": "2024-10-30 03:00:00",
+      "max_absolute_difference_mw": 1.4210854715202004e-14
+    },
+    {
+      "family": "arima",
+      "station": "Auburn 33_11kV",
+      "issue": "2024-10-30 03:00:00",
+      "max_absolute_difference_mw": 1.7763568394002505e-15
+    },
+    {
+      "family": "sarima",
+      "station": "Auburn 33_11kV",
+      "issue": "2024-10-30 03:00:00",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarimax",
+      "station": "Auburn 33_11kV",
+      "issue": "2024-10-30 03:00:00",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "prophet",
+      "station": "Auburn 33_11kV",
+      "issue": "2024-10-30 03:00:00",
+      "max_absolute_difference_mw": 0.0
+    }
+  ],
+  "mask_checks": {
+    "4": {
+      "pairwise_masks_verified": 78,
+      "ten_family_points": 44196
+    },
+    "96": {
+      "pairwise_masks_verified": 78,
+      "ten_family_points": 1057405
+    },
+    "672": {
+      "pairwise_masks_verified": 78,
+      "ten_family_points": 7291267
+    }
+  }
+}

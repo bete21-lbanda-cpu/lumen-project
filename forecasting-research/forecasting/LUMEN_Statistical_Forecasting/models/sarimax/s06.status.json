@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Clovelly 132_11kV",
+  "station_index": 6,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 11
+    }
+  ],
+  "fitting_seconds": 1.0410312000021804,
+  "fit_process_cpu_seconds": 1.015625,
+  "single_issue_inference_seconds": 0.2115955000044778,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 18025,
+  "artifact": "models\\sarimax\\s06.json",
+  "artifact_sha256": "b5ccec2d8639e6bcbd06db1e681a90603d8a36e57c17eddedbadbca912a88bbe",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164728,
+  "span_steps": 175391,
+  "fit_tuples": 162482,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

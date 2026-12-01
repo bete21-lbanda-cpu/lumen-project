@@ -1,0 +1,45 @@
+{
+  "status": "pending_user_approval",
+  "integration_package_created": false,
+  "model_training_performed": false,
+  "aggregate_scope": "Combined recorded demand of the fixed 31 selected Ausgrid zone substations",
+  "proposed": [
+    {
+      "scope": "individual",
+      "horizon_steps": 4,
+      "primary": "sarimax",
+      "alternative": "ets"
+    },
+    {
+      "scope": "individual",
+      "horizon_steps": 96,
+      "primary": "xgboost",
+      "alternative": "random_forest"
+    },
+    {
+      "scope": "individual",
+      "horizon_steps": 672,
+      "primary": "xgboost",
+      "alternative": "extra_trees"
+    },
+    {
+      "scope": "aggregate",
+      "horizon_steps": 4,
+      "primary": "sarimax",
+      "alternative": "ets"
+    },
+    {
+      "scope": "aggregate",
+      "horizon_steps": 96,
+      "primary": "xgboost",
+      "alternative": "random_forest"
+    },
+    {
+      "scope": "aggregate",
+      "horizon_steps": 672,
+      "primary": "xgboost",
+      "alternative": "extra_trees"
+    }
+  ],
+  "deployment_decision": "Proposed for approval. Confirm on fresh unseen data and local ESCOM measurements before operational deployment."
+}

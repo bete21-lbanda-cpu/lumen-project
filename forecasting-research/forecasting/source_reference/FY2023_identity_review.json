@@ -1,0 +1,26 @@
+{
+  "scope": "Full FY2023 source comparison; reserved FY2025 not examined",
+  "results": [
+    {
+      "workbook_label": "Sefton 132_11kV",
+      "matching_publisher_station": "Strathfield South 132_11kV",
+      "aligned_finite_values": 34940,
+      "exact_matches": 34940,
+      "maximum_absolute_difference_mw": 0.0,
+      "matching_values_with_correctly_named_source": 0,
+      "values_compared_with_correctly_named_source": 34940
+    },
+    {
+      "workbook_label": "Surry Hills 33_11kV",
+      "matching_publisher_station": "Waverley 132_11kV",
+      "aligned_finite_values": 34940,
+      "exact_matches": 34940,
+      "maximum_absolute_difference_mw": 0.0,
+      "matching_values_with_correctly_named_source": 0,
+      "values_compared_with_correctly_named_source": 34940
+    }
+  ],
+  "interpretation": "Demand series align exactly with different named publisher stations. This establishes a station-identity mismatch for FY2023; it does not establish which stations the project intended to select.",
+  "source_page": "https://www.ausgrid.com.au/about-us/about-ausgrid/research-data-sets/distribution-zone-substation-data",
+  "workbook_modified": false
+}

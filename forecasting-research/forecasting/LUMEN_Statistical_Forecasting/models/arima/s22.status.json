@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "North Sydney 132_11kV",
+  "station_index": 22,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.044404599990230054,
+  "fit_process_cpu_seconds": 0.046875,
+  "single_issue_inference_seconds": 0.044302199996309355,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17707,
+  "artifact": "models\\arima\\s22.json",
+  "artifact_sha256": "b9f40c703e609cd1804fa2de37387f39ea5a5a9dc1617bb951bc7304d6c1a18c",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 161948,
+  "span_steps": 175391,
+  "fit_tuples": 161890,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

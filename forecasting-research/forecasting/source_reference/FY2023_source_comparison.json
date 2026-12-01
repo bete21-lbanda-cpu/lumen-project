@@ -1,0 +1,634 @@
+{
+  "publisher": "Ausgrid",
+  "source_page": "https://www.ausgrid.com.au/about-us/about-ausgrid/research-data-sets/distribution-zone-substation-data",
+  "source_archive_url": "https://aopt-p-001.sitecorecontenthub.cloud/api/public/content/92332a2ffc244b04a446f197b23be07e?v=3516e8fa",
+  "source_archive_sha256": "21e8ecd13cea198448c134a21c460e7ac619f0852748f84f4bdabf40f3de231e",
+  "scope": "FY2023 only (May 2022-April 2023), not reserved FY2025",
+  "stations": [
+    {
+      "station": "Auburn 33_11kV",
+      "source_entry": "FY2023/Auburn 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "source_entry": "FY2023/Bankstown 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 35035,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 0
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 0
+        }
+      ]
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "source_entry": "FY2023/Blakehurst 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "source_entry": "FY2023/Campsie 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "source_entry": "FY2023/Castle Cove 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "City South 132_11kV",
+      "source_entry": "FY2023/City South 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "source_entry": "FY2023/Clovelly 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "source_entry": "FY2023/Cronulla 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "source_entry": "FY2023/Crows Nest 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "source_entry": "FY2023/Dalley St 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 35034,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "source_entry": "FY2023/Dee Why West 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "source_entry": "FY2023/Gore Hill 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "source_entry": "FY2023/Hornsby 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "source_entry": "FY2023/Killarney 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "source_entry": "FY2023/Maroubra 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "source_entry": "FY2023/Mascot 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "source_entry": "FY2023/Meadowbank 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Menai 132_11kV",
+      "source_entry": "FY2023/Menai 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "source_entry": "FY2023/Miranda 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "source_entry": "FY2023/Mortdale 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "source_entry": "FY2023/Mosman 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "source_entry": "FY2023/Narrabeen 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "source_entry": "FY2023/North Sydney 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "source_entry": "FY2023/Paddington 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "source_entry": "FY2023/Pennant Hills 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34928,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3552
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 2976
+        }
+      ]
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "source_entry": "FY2023/Potts Hill 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3552
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 2976
+        }
+      ]
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "source_entry": "FY2023/Pymble 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "source_entry": "FY2023/Revesby 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3648
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 3072
+        }
+      ]
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "source_entry": "FY2023/Rose Bay 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 0,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3552
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 2976
+        }
+      ]
+    },
+    {
+      "station": "Sefton 132_11kV",
+      "source_entry": "FY2023/Sefton 132_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 34940,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3552
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 2976
+        }
+      ]
+    },
+    {
+      "station": "Surry Hills 33_11kV",
+      "source_entry": "FY2023/Surry Hills 33_11kV FY2023.csv",
+      "source_days": 365,
+      "aligned_readings": 35040,
+      "compared_observed_readings": 34940,
+      "value_mismatches": 34940,
+      "workbook_missing_source_observed": 1,
+      "workbook_observed_source_missing": 0,
+      "source_repeat_runs": [
+        {
+          "lag_steps": 96,
+          "longest_exact_nonzero_run_steps": 3552
+        },
+        {
+          "lag_steps": 672,
+          "longest_exact_nonzero_run_steps": 2976
+        }
+      ]
+    }
+  ],
+  "total_observed_values_compared": 1083317,
+  "total_value_mismatches": 69880,
+  "potentially_recoverable_missing_readings": 31,
+  "source_data_modified": false,
+  "source_owner_explanation": "Not confirmed; presence in the publisher files establishes origin, not measurement validity"
+}

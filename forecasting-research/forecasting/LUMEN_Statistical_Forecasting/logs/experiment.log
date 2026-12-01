@@ -1,0 +1,68 @@
+Verified canonical sources and development audit {'rows': 175391, 'stations': 31, 'start': '2019-05-01 00:15:00', 'end': '2024-04-30 23:45:00', 'missing': 171364, 'negative': 22, 'missing_timestamps': 0, 'duplicate_timestamps': 0, 'quarantined_original_observations': 205633}
+/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\.venv\Lib\site-packages\statsmodels\tsa\statespace\mlemodel.py:737: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  mlefit = super().fit(
+pilot 2023-09-30 23:45 ets 0 fit 4 / 4
+pilot 2023-09-30 23:45 ets 1 fit 4 / 4
+pilot 2023-09-30 23:45 arima 0 fit 4 / 4
+pilot 2023-09-30 23:45 arima 1 fit 4 / 4
+pilot 2023-09-30 23:45 sarima 0 fit 4 / 4
+pilot 2023-09-30 23:45 sarima 1 fit 4 / 4
+pilot 2023-09-30 23:45 sarimax 0 fit 4 / 4
+pilot 2023-09-30 23:45 sarimax 1 fit 4 / 4
+Importing plotly failed. Interactive plots will not work.
+pilot 2023-09-30 23:45 prophet 0 fit 4 / 4
+pilot 2023-09-30 23:45 prophet 1 fit 4 / 4
+validation 2023-06-30 23:45 ets 0 fit 31 / 31
+validation 2023-06-30 23:45 arima 1 fit 31 / 31
+validation 2023-06-30 23:45 sarima 1 fit 31 / 31
+validation 2023-06-30 23:45 sarimax 0 fit 31 / 31
+validation 2023-06-30 23:45 prophet 0 fit 31 / 31
+validation 2023-09-30 23:45 ets 0 fit 31 / 31
+validation 2023-09-30 23:45 arima 1 fit 31 / 31
+validation 2023-09-30 23:45 sarima 1 fit 31 / 31
+validation 2023-09-30 23:45 sarimax 0 fit 31 / 31
+validation 2023-09-30 23:45 prophet 0 fit 31 / 31
+validation 2023-12-31 23:45 ets 0 fit 31 / 31
+validation 2023-12-31 23:45 arima 1 fit 31 / 31
+validation 2023-12-31 23:45 sarima 1 fit 31 / 31
+validation 2023-12-31 23:45 sarimax 0 fit 31 / 31
+validation 2023-12-31 23:45 prophet 0 fit 31 / 31
+validation 2024-03-31 23:45 ets 0 fit 31 / 31
+validation 2024-03-31 23:45 arima 1 fit 31 / 31
+validation 2024-03-31 23:45 sarima 1 fit 31 / 31
+validation 2024-03-31 23:45 sarimax 0 fit 31 / 31
+validation 2024-03-31 23:45 prophet 0 fit 31 / 31
+final 2024-04-30 23:45:00 ets 0 fit 31 / 31
+final 2024-04-30 23:45:00 arima 1 fit 31 / 31
+final 2024-04-30 23:45:00 sarima 1 fit 31 / 31
+final 2024-04-30 23:45:00 sarimax 0 fit 31 / 31
+final 2024-04-30 23:45:00 prophet 0 fit 31 / 31
+Independent paths ets 11346
+Independent paths arima 11346
+Independent paths sarima 11346
+Independent paths sarimax 11346
+Independent paths prophet 11346
+Reloaded saved endpoint states ets
+Reloaded saved endpoint states arima
+Reloaded saved endpoint states sarima
+Reloaded saved endpoint states sarimax
+Reloaded saved endpoint states prophet
+Traceback (most recent call last):
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\src\run.py", line 295, in <module>
+    main()
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\src\run.py", line 292, in main
+    run_evidence(stage)
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\src\evidence.py", line 327, in run_evidence
+    calculate()
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\src\evidence.py", line 304, in calculate
+    development_metrics(raw,clean,dates,names)
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\src\evidence.py", line 251, in development_metrics
+    add_baseline_improvement(pd.DataFrame(all_rows)).to_csv(RESULT/'validation/shared_validation_metrics.csv',index=False)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\src\evidence.py", line 146, in add_baseline_improvement
+    table[f'{baseline}_improvement_pct']=100*(1-div(table.mae_mw.to_numpy(),reference.to_numpy()))
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\src\evidence.py", line 24, in div
+    return np.divide(num,den,out=np.full(np.shape(num),np.nan,dtype='float64'),where=den>EPS)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._UFuncOutputCastingError: Cannot cast ufunc 'divide' output from dtype('O') to dtype('float64') with casting rule 'same_kind'

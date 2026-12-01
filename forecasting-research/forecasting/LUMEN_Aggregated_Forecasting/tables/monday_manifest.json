@@ -1,0 +1,11 @@
+{
+  "issue": "2024-05-05 23:45:00",
+  "target_start": "2024-05-06 00:00:00",
+  "target_end": "2024-05-06 23:45:00",
+  "mode": "additional_frozen_model_inference",
+  "common_points": 96,
+  "history_points": 672,
+  "technical_note": "Only accepted observations up to the Sunday 23:45 issue entered inference.",
+  "selection": "Earliest Monday with a fully displayable observed history and complete 31-station actuals for the 96 Monday points. No forecast-error selection.",
+  "main_fy2025_scores_include_demonstration": false
+}

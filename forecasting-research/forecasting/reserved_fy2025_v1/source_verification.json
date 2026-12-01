@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "station_count": 31,
+  "timestamp_count": 35040,
+  "first_timestamp": "2024-05-01 00:00:00",
+  "last_timestamp": "2025-04-30 23:45:00",
+  "archive_url": "https://aopt-p-001.sitecorecontenthub.cloud/api/public/content/29c98233621942208facba5b3c9c42fa?v=2c8eed5e",
+  "publisher_page": "https://www.ausgrid.com.au/about-us/about-ausgrid/research-data-sets/distribution-zone-substation-data",
+  "archive_sha256": "47a1a3168bd5bf4ff7e064fd2d8fe9764142b8ced55af548f3c091f8430c8440",
+  "boundary_archive_sha256": "30be21ff0222b7398e225964b713f7827ca0f1f5c39f348f476b7540335cb045",
+  "observations_sha256": "0bcceb8444d1f11be00b736c4f55e0b6fefb3e3c0265648379a012c7d447204c",
+  "independent_source_cell_checks": 1860,
+  "stations_with_reordered_time_columns": 31,
+  "source_missing_percent": 2.679978641920754,
+  "real_negative_readings": 271,
+  "real_zero_readings": 0,
+  "source_observations_imputed": false,
+  "time_convention": "Publisher local dates and labelled quarter-hours; no UTC/DST conversion; 24:00 means next-day midnight",
+  "development_source_fingerprint": {
+    "prior": {
+      "frozen": {
+        "new_source_sha256": "a893aac4e23af5f7954ffb197e46eb34b169810e50c003c841a95e4a4575bda0",
+        "frozen_source_sha256": "9f3ea86c6105ddfbe7c6b6ff12763c566eaebb6d1a191b9e4201e1239b4da837",
+        "source_cache_sha256": "2808ed0468f933f39758d170ceb56e0cfcb1ca2b9053c6271865b123615adb52",
+        "registry_sha256": "af2798c2cc707403c2d983010213dc295356eb540c50fe394964fe040d31761f"
+      },
+      "peak_code_sha256": "a02d963c48bf90db3cdb5bf70f1ee85ad7e1408c8b87eb28fb75d9a8597ee2e4"
+    },
+    "refit_code_sha256": "0930f89d9e5804a7246c634a15b5a25648357ea4773cf47785e728e29adb0a75"
+  },
+  "source_modified": false
+}

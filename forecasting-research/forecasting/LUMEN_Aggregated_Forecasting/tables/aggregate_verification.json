@@ -1,0 +1,49 @@
+{
+  "fy2025_alignment_and_scores": {
+    "4": {
+      "origins": 366,
+      "possible_points": 1464,
+      "eligible_actuals": 1416,
+      "shared_points": 1354,
+      "shared_complete_curves": 334
+    },
+    "96": {
+      "origins": 365,
+      "possible_points": 35040,
+      "eligible_actuals": 34017,
+      "shared_points": 32358,
+      "shared_complete_curves": 215
+    },
+    "672": {
+      "origins": 359,
+      "possible_points": 241248,
+      "eligible_actuals": 234391,
+      "shared_points": 221614,
+      "shared_complete_curves": 94
+    }
+  },
+  "notebook_smoke": "Completed 6 portable executable cells",
+  "source_preservation": {
+    "AI": {
+      "checked": 220,
+      "matched": 220,
+      "missing_or_changed": []
+    },
+    "Statistical": {
+      "checked": 2297,
+      "matched": 2297,
+      "missing_or_changed": []
+    },
+    "Model comparison": {
+      "checked": 50,
+      "matched": 50,
+      "missing_or_changed": []
+    }
+  },
+  "figure_pairs": 18,
+  "full_aggregate_archive": {
+    "path": "aggregated_forecast_predictions.npz",
+    "bytes": 36508889,
+    "sha256": "15674d61756cb92a036a94433504561ea6ec9ab3868095f4150786af4d117b66"
+  }
+}

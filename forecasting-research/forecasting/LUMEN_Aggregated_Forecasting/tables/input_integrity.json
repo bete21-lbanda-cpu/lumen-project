@@ -1,0 +1,177 @@
+[
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\canonical_data_v3\\prepared_data_cache.npz",
+    "sha256": "2808ed0468f933f39758d170ceb56e0cfcb1ca2b9053c6271865b123615adb52",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_AI_Forecasting\\comparison\\alignment\\axes_masks_h4.npz",
+    "sha256": "8d206b08fd05d406a63cf9a8f62c41e23754d242a7ae11468c6a200da34ff3d4",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_AI_Forecasting\\comparison\\alignment\\axes_masks_h672.npz",
+    "sha256": "ea7b18f49d4db407f065e349f845c8ca6e37aa1f361877a8a4e59c3d742716b9",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_AI_Forecasting\\comparison\\alignment\\axes_masks_h96.npz",
+    "sha256": "d6eef87f91df880ac4b7a2437bb8e0fddece779ea8abd99db225428896b0c6cc",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_AI_Forecasting\\comparison\\alignment\\manifest.json",
+    "sha256": "059753b15ec4c6a261975c5855b510214a2843677b520ddc2738d70ac8fae5b8",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_AI_Forecasting\\results\\independent_test\\extra_trees.npz",
+    "sha256": "c1cf16371b352cc3f8968042863cfdb866f1e957157152e8b646436f0a6bd556",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_AI_Forecasting\\results\\independent_test\\lstm.npz",
+    "sha256": "aeac5d13714a9635c5d38e3f493b5b4f4c5c71dc84c060fd9d569b49e41e9855",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_AI_Forecasting\\results\\independent_test\\random_forest.npz",
+    "sha256": "600481b75c9abf2ee41ff126d9214f0d521de4b2d1acf2db120175bc416e9e29",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_AI_Forecasting\\results\\independent_test\\transformer.npz",
+    "sha256": "598c2187ff95facf9916a3b7a482e1499581412758d0da3d19494fc69fb7281a",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_AI_Forecasting\\results\\independent_test\\xgboost.npz",
+    "sha256": "355dc16a22b7b563a03192f791b70b4e000511d58b017fe700717899b053e18f",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Model_Comparison\\comparative_engineering_report.md",
+    "sha256": "7fbab6399517a53697f412e6a02eff0e98ddad91aa7a6384e24fb7fb73398021",
+    "source_manifest_match": null
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\alignment_verification.json",
+    "sha256": "f97dc733cb48649bd415c154b293143f0e867b318540e65a022903df168ae7bb",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\fy2025\\masks_h4.npz",
+    "sha256": "b84795da3234e63253003836490a2835893234248003070c2ee35a8ee269c4e9",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\fy2025\\masks_h672.npz",
+    "sha256": "e049afaea290b4c9dc61030052d0ddf0e3b1b1c319f1e869290fc23eb0e3a94e",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\fy2025\\masks_h96.npz",
+    "sha256": "47d5b02824aea8a1aae6cc479451180a3fb0a55ce1cfdc480fd271ff3bb97374",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2023-06-30\\h4.npz",
+    "sha256": "ad4e5b2ec8e8808d3e11dbbc0722510cb393ee76fcb1fea9082602673fd73a8d",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2023-06-30\\h672.npz",
+    "sha256": "d80498fea8cfb2dca55dc635565e8c0b6901d02d0462ab79be04aba73e7e98d7",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2023-06-30\\h96.npz",
+    "sha256": "8f9000c9ff65e00be91b64609cb7c1392c2537b685de5bf9a501604c16e4ada8",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2023-09-30\\h4.npz",
+    "sha256": "36ab1475b2e8e3183a25d3dc692dc011bb909f438fe7aee93ff9cb746d1af260",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2023-09-30\\h672.npz",
+    "sha256": "177afe9f7a128a02a33161b47b96f4dde36b5af1175c3f8f78b9507215814952",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2023-09-30\\h96.npz",
+    "sha256": "7a53232bfc7f1c85a0a16d5643cf6b3765b658f504c4214aff988a31017f2f2a",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2023-12-31\\h4.npz",
+    "sha256": "ad709e31c8ce7bfdb634a6911e1f056f4952a1a260eb71305a0b8d569a3cf1eb",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2023-12-31\\h672.npz",
+    "sha256": "ae035a60e5f42cdc6d27e2a45a1c089b5a4379e9406706843f825771578cdac6",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2023-12-31\\h96.npz",
+    "sha256": "ad579408f93003e3846511ba696c8155dc44d8acec0e5130d464138d6d0bd944",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2024-03-31\\h4.npz",
+    "sha256": "35d07fe3baff323a7c7311d0640edf3018548cbe025a83bd440c4a780282e402",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2024-03-31\\h672.npz",
+    "sha256": "1ce84437394a2cdd265a4fdafbffed998239a4a8f43153da7d50e8e5f347e13e",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\validation\\2024-03-31\\h96.npz",
+    "sha256": "94b8e9a1a22da13b6a512391bc2b72278a58f94f821c73731dae42e61581253c",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\results\\independent_test\\arima.npz",
+    "sha256": "f146b7eeee431fe2de7570f22b303436aa1619a0558d99e7531a8df64e941dab",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\results\\independent_test\\ets.npz",
+    "sha256": "7a4f28cd17c4dfca9eb5c90f3e541d7cbe75439fc39800ff8bed6ddfaa43153a",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\results\\independent_test\\prophet.npz",
+    "sha256": "02f70b43bd6b98a5d87f68ca22f7e703a524293513e84747311cb131814ed1fd",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\results\\independent_test\\references.npz",
+    "sha256": "0f7ed7df904bf2cf6dc5e5e2f11f0a3312b8e0ea1e7c8e09d092ec46964f28f9",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\results\\independent_test\\sarima.npz",
+    "sha256": "b7487a316cf2c664bb80424e8e9b2e76fe7ffa51d4d710d283e41b3e4a35b5da",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\results\\independent_test\\sarimax.npz",
+    "sha256": "10cc329d65f33c9f0beca4113d6e71ab1645f6adddb6ad337f869f42d22149cd",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\quality_policy_v3\\quality_registry.npz",
+    "sha256": "af2798c2cc707403c2d983010213dc295356eb540c50fe394964fe040d31761f",
+    "source_manifest_match": true
+  },
+  {
+    "path": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\reserved_fy2025_v1\\observations.npz",
+    "sha256": "0bcceb8444d1f11be00b736c4f55e0b6fefb3e3c0265648379a012c7d447204c",
+    "source_manifest_match": true
+  }
+]

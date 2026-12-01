@@ -1,0 +1,89 @@
+{
+  "experiment": "lumen_statistical_v1",
+  "families": [
+    "ets",
+    "arima",
+    "sarima",
+    "sarimax",
+    "prophet"
+  ],
+  "candidates": {
+    "ets": [
+      {
+        "damped": true
+      },
+      {
+        "damped": false
+      }
+    ],
+    "arima": [
+      {
+        "order": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "sarima": [
+      {
+        "p": 1,
+        "season": 96
+      },
+      {
+        "p": 0,
+        "season": 96
+      }
+    ],
+    "sarimax": [
+      {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      },
+      {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 4,
+        "weekly_harmonics": 3
+      }
+    ],
+    "prophet": [
+      {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      },
+      {
+        "changepoint_prior_scale": 0.1,
+        "seasonality_prior_scale": 10.0
+      }
+    ]
+  },
+  "development_origins": [
+    "2023-06-30 23:45",
+    "2023-09-30 23:45",
+    "2023-12-31 23:45",
+    "2024-03-31 23:45"
+  ],
+  "horizons": [
+    4,
+    96,
+    672
+  ],
+  "minimum_observations": {
+    "ets": 2688,
+    "arima": 2688,
+    "sarima": 5376,
+    "sarimax": 5376,
+    "prophet": 2688
+  },
+  "seed": 151
+}

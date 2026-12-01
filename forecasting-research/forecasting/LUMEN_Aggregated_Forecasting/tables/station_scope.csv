@@ -1,0 +1,32 @@
+station_id,original_station_name,voltage_suffix
+S01,Auburn 33_11kV,33_11kV
+S02,Bankstown 132_11kV,132_11kV
+S03,Blakehurst 33_11kV,33_11kV
+S04,Campsie 33_11kV,33_11kV
+S05,Castle Cove 132_11kV,132_11kV
+S06,City South 132_11kV,132_11kV
+S07,Clovelly 132_11kV,132_11kV
+S08,Cronulla 132_11kV,132_11kV
+S09,Crows Nest 132_11kV,132_11kV
+S10,Dalley St 132_11kV,132_11kV
+S11,Dee Why West 33_11kV,33_11kV
+S12,Gore Hill 33_11kV,33_11kV
+S13,Hornsby 132_11kV,132_11kV
+S14,Killarney 33_11kV,33_11kV
+S15,Maroubra 132_11kV,132_11kV
+S16,Mascot 33_11kV,33_11kV
+S17,Meadowbank 132_11kV,132_11kV
+S18,Menai 132_11kV,132_11kV
+S19,Miranda 33_11kV,33_11kV
+S20,Mortdale 33_11kV,33_11kV
+S21,Mosman 132_11kV,132_11kV
+S22,Narrabeen 33_11kV,33_11kV
+S23,North Sydney 132_11kV,132_11kV
+S24,Paddington 33_11kV,33_11kV
+S25,Pennant Hills 132_11kV,132_11kV
+S26,Potts Hill 132_11kV,132_11kV
+S27,Pymble 33_11kV,33_11kV
+S28,Revesby 132_11kV,132_11kV
+S29,Rose Bay 132_11kV,132_11kV
+S30,Strathfield South 132_11kV,132_11kV
+S31,Waverley 132_11kV,132_11kV

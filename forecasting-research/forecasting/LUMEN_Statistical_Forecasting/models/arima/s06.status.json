@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Clovelly 132_11kV",
+  "station_index": 6,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.05859420000342652,
+  "fit_process_cpu_seconds": 0.0625,
+  "single_issue_inference_seconds": 0.054036299989093095,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17060,
+  "artifact": "models\\arima\\s06.json",
+  "artifact_sha256": "daadf1c68e4fdd08a2053aa7a7fee3948744565e1a5237d20e1b1a691cf16f9b",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164728,
+  "span_steps": 175391,
+  "fit_tuples": 164654,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

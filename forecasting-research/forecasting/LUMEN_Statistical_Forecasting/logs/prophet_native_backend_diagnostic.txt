@@ -1,0 +1,6 @@
+Prophet 1.5.0 / cmdstanpy 1.3.2, bundled Windows backend.
+A synthetic 4,800-point 15-minute run used LBFGS (300 iterations, 30 second limit).
+The backend initialized and entered cmdstanpy.optimize, but Windows CreateProcess
+rejected the packaged executable with WinError 623, Illegal System DLL Relocation.
+No usable native fit was produced. Active fits use the identical supported additive
+Prophet MAP component structure through the SciPy backend documented in the report.

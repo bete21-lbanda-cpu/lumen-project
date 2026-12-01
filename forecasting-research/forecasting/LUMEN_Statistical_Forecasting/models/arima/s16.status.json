@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Meadowbank 132_11kV",
+  "station_index": 16,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.040692799986572936,
+  "fit_process_cpu_seconds": 0.03125,
+  "single_issue_inference_seconds": 0.03722080000443384,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17703,
+  "artifact": "models\\arima\\s16.json",
+  "artifact_sha256": "c0c59890fcb2cc6d05ec2272414c153e4ed2840b93581a5ac8b074acc3573bcb",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165139,
+  "span_steps": 175391,
+  "fit_tuples": 165075,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

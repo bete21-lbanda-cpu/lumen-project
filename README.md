@@ -25,3 +25,7 @@ Open the URL printed by Vite. The report demo uses archived Stage 4 forecasts an
 Integrated operation requires deployment dependencies, the PostgreSQL database, frozen research data and trained artifacts, private firmware configuration and local hardware. The launcher uses the original two-workspace deployment paths. Follow docs for that deployment layout. Use a private LUMEN_JWT_SECRET and set VITE_API_BASE_URL for integrated mode. Development checkpoints, duplicate dashboards, private configuration files, production database dumps, model binaries and raw evidence galleries are excluded.
 
 The included GitHub Pages workflow deploys the archival demo.
+
+## Supplementary forecasting research
+
+The [research archive](forecasting-research/README.md) includes the ten-model development, validation and reserved FY2025 evaluation workflows, trained artifacts, comparison studies and reproduction notes. Download the [all-model metrics CSV](forecasting-research/FY2025_Forecasting_Evaluation_All_Models.csv) for the report. The operational dashboard continues to use the separate forecast-integration directory.

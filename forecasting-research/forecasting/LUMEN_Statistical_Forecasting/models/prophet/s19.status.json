@@ -1,0 +1,43 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Mortdale 33_11kV",
+  "station_index": 19,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 500,
+      "budget": 500,
+      "success": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 669,
+      "budget": 2000,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.539597800001502,
+  "fit_process_cpu_seconds": 1.375,
+  "single_issue_inference_seconds": 0.24629619999905117,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25120,
+  "artifact": "models\\prophet\\s19.json",
+  "artifact_sha256": "36de714719a3e2323c875ad4c958cd120cc24ba1d70e2cbbfaa294b8a6358f26",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165059,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

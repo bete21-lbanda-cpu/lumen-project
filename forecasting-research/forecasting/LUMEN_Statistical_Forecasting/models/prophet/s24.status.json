@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Pennant Hills 132_11kV",
+  "station_index": 24,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 361,
+      "budget": 500,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.1639635000028647,
+  "fit_process_cpu_seconds": 1.015625,
+  "single_issue_inference_seconds": 0.21682559998589568,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25141,
+  "artifact": "models\\prophet\\s24.json",
+  "artifact_sha256": "3573e5595e7445bf4a2acf019615ab68e82c48561fd0653d9b64537a940b9c18",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165606,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

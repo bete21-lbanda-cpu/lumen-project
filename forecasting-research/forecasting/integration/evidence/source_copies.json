@@ -1,0 +1,732 @@
+[
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s00.json",
+    "path": "models/sarimax/s00.json",
+    "sha256": "f5fa5214e895cb07631b0d34f988a04e0fce8fe12b1d221f60dc8824aebec098"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s00.state.json",
+    "path": "models/sarimax/s00.state.json",
+    "sha256": "e261b5c679fbd403cf9ee02ff1c63b15a5a57a0ef5f645277c70e4b644d8bef3"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s01.json",
+    "path": "models/sarimax/s01.json",
+    "sha256": "0192cbe44dc948fc796993147bf121750735908f044c142259e6a3b3083c040c"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s01.state.json",
+    "path": "models/sarimax/s01.state.json",
+    "sha256": "064bd1d0b880b09f5128471e16d550b2df5902d9f4e63c4185971fd45b0c908a"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s02.json",
+    "path": "models/sarimax/s02.json",
+    "sha256": "73c9b18859a48acd179cb01cbbc2b96d951b731b272846d0600e876a675f3a8c"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s02.state.json",
+    "path": "models/sarimax/s02.state.json",
+    "sha256": "d84e02e86e586255515699086355b04aab83f96887992c7947a07169ba8f8027"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s03.json",
+    "path": "models/sarimax/s03.json",
+    "sha256": "9f792330b53260ef174e71dfc37b4d0887c434b36553c39830a7a9baddb428df"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s03.state.json",
+    "path": "models/sarimax/s03.state.json",
+    "sha256": "ef4bc208f953b380e4b0d38cd3f6bf46c20ca220532af46bb88a5caab00797ab"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s04.json",
+    "path": "models/sarimax/s04.json",
+    "sha256": "12dff2612b3b5b1b309ac62e6b1d5da1c6c9a2bb3265d83e50b85d9f2ee868fa"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s04.state.json",
+    "path": "models/sarimax/s04.state.json",
+    "sha256": "225a9b597c5b80348f491c7f132f592f076db6db3545c82f20aad4f6b9c7cbf3"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s05.json",
+    "path": "models/sarimax/s05.json",
+    "sha256": "25391a557a9cd2a5e9170be2d3734fae827fe676be06ef830ec23ca1bd9326e1"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s05.state.json",
+    "path": "models/sarimax/s05.state.json",
+    "sha256": "0a2bafd4728e9c214d35cbd60b3a64bbbcb1f110b7815026dfcadb1d394fd53f"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s06.json",
+    "path": "models/sarimax/s06.json",
+    "sha256": "b5ccec2d8639e6bcbd06db1e681a90603d8a36e57c17eddedbadbca912a88bbe"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s06.state.json",
+    "path": "models/sarimax/s06.state.json",
+    "sha256": "05a7ba47ff99ceba643d8780a68d7dd79b70afae2c86766168a87c847b418708"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s07.json",
+    "path": "models/sarimax/s07.json",
+    "sha256": "0605fee858b1a95f6270d7605d6c861bde9f65409c85b18964bdc5ec42f1638c"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s07.state.json",
+    "path": "models/sarimax/s07.state.json",
+    "sha256": "dcd91b1090dff60b5e4449adb50f80ba0ec239c24cf7b755a5bd30e5a0232da4"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s08.json",
+    "path": "models/sarimax/s08.json",
+    "sha256": "84ee182ab87e1b4670f1b4b3866a7c459d8e7feff2a443a00274fed11eac05e3"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s08.state.json",
+    "path": "models/sarimax/s08.state.json",
+    "sha256": "44a9972d4a5d254e9e1c5d56b5a1e857691ca0ca9da32f61782eb26132437ad2"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s09.json",
+    "path": "models/sarimax/s09.json",
+    "sha256": "099bb470a93434039efb1af56c7702335d942b80bb7cd02fe7db3627085a5ed7"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s09.state.json",
+    "path": "models/sarimax/s09.state.json",
+    "sha256": "0b4f70b4d02c3ccbb96717f0573f92451a001141fb96336381c404fcfc3382ca"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s10.json",
+    "path": "models/sarimax/s10.json",
+    "sha256": "5ca0b63ce2faabb9728784107d4a81dd9efe0de3ce74b1b9d66e0ae83f158d71"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s10.state.json",
+    "path": "models/sarimax/s10.state.json",
+    "sha256": "9198b4d24dae911da786f701124dcec99ec6ef3da086ce3b1246861a6a5a900c"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s11.json",
+    "path": "models/sarimax/s11.json",
+    "sha256": "995b38d542415bf2a4aaaff7459ddfa88ca298b33b01c2ff4e6642a0269f2017"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s11.state.json",
+    "path": "models/sarimax/s11.state.json",
+    "sha256": "efe6593210b29abcb6843bdf0e7837d79ff03b2f1315344389000d4516854a19"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s12.json",
+    "path": "models/sarimax/s12.json",
+    "sha256": "9dbd51543663c7d97c92412f4637865eb0c01eeedcaf68998730cad5db36cb6b"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s12.state.json",
+    "path": "models/sarimax/s12.state.json",
+    "sha256": "d5b9d74df3e12f6805265f0abe1a113f57d626c34cc2cabdf020b59e58a1c834"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s13.json",
+    "path": "models/sarimax/s13.json",
+    "sha256": "fe171ea62bac21faee230be6aafbb5b12ee13b841747789c0d26f64bb4b9a04b"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s13.state.json",
+    "path": "models/sarimax/s13.state.json",
+    "sha256": "3b1636aec09a19193c744d73a6718c381cb199138a278f2bb89ca2fb5a067a26"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s14.json",
+    "path": "models/sarimax/s14.json",
+    "sha256": "73aa7f8c0284a64f164b603ce982912c801ac9947d89f33625475a76607540f7"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s14.state.json",
+    "path": "models/sarimax/s14.state.json",
+    "sha256": "d41e9acbd593536d06604349743d9aa173409fe074af2174a2060d96817f7f1e"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s15.json",
+    "path": "models/sarimax/s15.json",
+    "sha256": "a8d2a206a3bfe2ee138d1065da4bdbdffa7397c27509c8a5d97a123801b76d02"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s15.state.json",
+    "path": "models/sarimax/s15.state.json",
+    "sha256": "05630b865d2054d6b0007fa53de290f678e8c57891b52237c1d1120d770764cc"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s16.json",
+    "path": "models/sarimax/s16.json",
+    "sha256": "94377f64f145357e04070879f5a68dbc88b3c94e724741238d76427bf83c003d"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s16.state.json",
+    "path": "models/sarimax/s16.state.json",
+    "sha256": "989992a317f313639721390f3bf3bcc050588abf6edb974decac7ad6e23cf581"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s17.json",
+    "path": "models/sarimax/s17.json",
+    "sha256": "73f4590bf832d59d8549b53d3c081858be44d9b74531f8af183e8efe3103d5e7"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s17.state.json",
+    "path": "models/sarimax/s17.state.json",
+    "sha256": "19494a5abdccf177a0beecf11b1711614ec1d8d4b817386378d2e454c58a9311"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s18.json",
+    "path": "models/sarimax/s18.json",
+    "sha256": "8f492837e37b06a98b437fbf6f83e5bc78cfb461992af9a8fe1cea86c8fb74d4"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s18.state.json",
+    "path": "models/sarimax/s18.state.json",
+    "sha256": "17d91768542deaedfdecaa8b7aad70cfaf86653c242e0e2cb2e5dce04828cf72"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s19.json",
+    "path": "models/sarimax/s19.json",
+    "sha256": "e568d954aae51b9da115d7a7c4b9fc4ac145fb9613245694d74c2c8b5af6def1"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s19.state.json",
+    "path": "models/sarimax/s19.state.json",
+    "sha256": "62e795d22e5072fadec0ef369c214b59074392b5ea68709e4b5124d7aa37da3d"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s20.json",
+    "path": "models/sarimax/s20.json",
+    "sha256": "90cc1df0022965be3d668183b1bec4cf9f62dd663b3f45deca29dfec80c3dd19"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s20.state.json",
+    "path": "models/sarimax/s20.state.json",
+    "sha256": "53c58612bf582f23b7909343180c51b2f1155c8e0a0366bee6ab44af24bdff75"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s21.json",
+    "path": "models/sarimax/s21.json",
+    "sha256": "fd01a7959c4e47f68871cf592fdd7f84dae01914e987054e08320037c925f984"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s21.state.json",
+    "path": "models/sarimax/s21.state.json",
+    "sha256": "b4ab79fcbdd6325723cf7cbf9dd4dceb1c5bf5fac56464863475942f9b6da1e7"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s22.json",
+    "path": "models/sarimax/s22.json",
+    "sha256": "a4df77912a2c4cc0c1c32917cd583c33150390ffd3f7e81b07ce48461b504a27"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s22.state.json",
+    "path": "models/sarimax/s22.state.json",
+    "sha256": "7d93381be36681863e6e187633986c8a7ce6f8893e677806faf3e98059dbdc73"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s23.json",
+    "path": "models/sarimax/s23.json",
+    "sha256": "b28fbb3473226d6070e6b6e5463002171a55525f51470a54ad0cc88105efd92a"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s23.state.json",
+    "path": "models/sarimax/s23.state.json",
+    "sha256": "c3639040455c13181d430becb8776d970cf7e22dce4cd60d8dec8944716f1aba"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s24.json",
+    "path": "models/sarimax/s24.json",
+    "sha256": "2a4e3ba054a77b0338882d1c5df9be09de1b78597c02636f2c4f0e2a099150f1"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s24.state.json",
+    "path": "models/sarimax/s24.state.json",
+    "sha256": "8838a4ccf486cf205c5a536e312387a23acf41c5469a2b04eba1c8134c842414"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s25.json",
+    "path": "models/sarimax/s25.json",
+    "sha256": "6dc4f2e113fbcee8f25ed1a7a220adbc529137c64da0c917c41ac48c187a9cb3"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s25.state.json",
+    "path": "models/sarimax/s25.state.json",
+    "sha256": "6dc5e29376f9e9e786644b3dac658396d5dc29da1dd1f6bbf75a9602fe04f2d6"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s26.json",
+    "path": "models/sarimax/s26.json",
+    "sha256": "7fb9b99bbcb5e431f6406186993d827e485ec99d18175281b75e32c669c089be"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s26.state.json",
+    "path": "models/sarimax/s26.state.json",
+    "sha256": "c7acd5f8972a88cf30f9bd7de9503d4b7bb8f33e0b3ec5a353205450da39bdcc"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s27.json",
+    "path": "models/sarimax/s27.json",
+    "sha256": "145e28c0d096dcc23c2e874ef67ce9f9f71c9c3e4e00b4dfa378e303cf97aea6"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s27.state.json",
+    "path": "models/sarimax/s27.state.json",
+    "sha256": "ab312467fb19c95c91c3713dfce1678fb7b0df608180c3685ba86120c397ac9d"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s28.json",
+    "path": "models/sarimax/s28.json",
+    "sha256": "8365a00c13f4b6ce678b3ffeb4c384e2cf0c6994bffe4df7835c16438580350b"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s28.state.json",
+    "path": "models/sarimax/s28.state.json",
+    "sha256": "1454461959a0c5dc2078d2ec890daa82645047687e33db7c3cfe6b1f37336f81"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s29.json",
+    "path": "models/sarimax/s29.json",
+    "sha256": "690816cea924c7d10e7b64ae1936e710d21bf086fe4ea1306463c3e3d544ff79"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s29.state.json",
+    "path": "models/sarimax/s29.state.json",
+    "sha256": "3a7eb0802e081f4b73b1bf56ca05ea20acc89941d0d5e926487081fd9fbd6034"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s30.json",
+    "path": "models/sarimax/s30.json",
+    "sha256": "267ac54a9dcbf1a87831d0c478884cc3c9fa3f70b94b11ca4a22d45364e77614"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\sarimax\\s30.state.json",
+    "path": "models/sarimax/s30.state.json",
+    "sha256": "cfcb13a46d1b3e7c2982a0a7d4fb229d458adb676d15b6d21d9bf4d46c505ddf"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s00.json",
+    "path": "models/ets/s00.json",
+    "sha256": "7e4632824a4d7e5e14bfd9d354973893efe79741d176a1dbaaa419dba1d977d3"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s00.state.json",
+    "path": "models/ets/s00.state.json",
+    "sha256": "14d753023d99b0c2cd51efc9b6f6275addd67f73e4a19845383ea52b214587d1"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s01.json",
+    "path": "models/ets/s01.json",
+    "sha256": "c5c81f52b146d7d2ba308960719a01dc0a194af41ecd87d97b65b3d7521e7f12"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s01.state.json",
+    "path": "models/ets/s01.state.json",
+    "sha256": "a292cac2282fb0afd1fa8b7745ef4429d77d319b893f5e7769d02a5bca3c6463"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s02.json",
+    "path": "models/ets/s02.json",
+    "sha256": "244ca7abf8996d40fac4cb42069ab40f7f5fac5a9d2c7c453235327badc184da"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s02.state.json",
+    "path": "models/ets/s02.state.json",
+    "sha256": "776e5718688ec7b281a0b36d495d3be8bb945fdfda5226c11cec6d084c260195"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s03.json",
+    "path": "models/ets/s03.json",
+    "sha256": "051497f503e2befab53017e2558148461c7a53bd1c6af02d7cfcf2268d066fe2"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s03.state.json",
+    "path": "models/ets/s03.state.json",
+    "sha256": "6b82f4c83c874c7acc2afa8b00c0934ee0d01c37c63e4708be6dba64c864968f"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s04.json",
+    "path": "models/ets/s04.json",
+    "sha256": "397740f981ce35069187b17a0cf85f44012162aabe2e2f1570847130b1afe5d7"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s04.state.json",
+    "path": "models/ets/s04.state.json",
+    "sha256": "86a1ae71d9afcbee31726eb1f11806bd4f435091ad0ce5104b508c5be083509a"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s05.json",
+    "path": "models/ets/s05.json",
+    "sha256": "46f40a6a8eea6dce6885fdd921f9f9dd82cd6991db1e39da2cc96822918e34c9"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s05.state.json",
+    "path": "models/ets/s05.state.json",
+    "sha256": "e55b9993085ff8ca019868c67150891385767705b6c444d1094bac6260272c01"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s06.json",
+    "path": "models/ets/s06.json",
+    "sha256": "f8ea79b0425f5a1dcef685c854aa52bf6e8a7d756b78b33ce29685f3f74b148c"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s06.state.json",
+    "path": "models/ets/s06.state.json",
+    "sha256": "ebe813e96c55cbffb616fa72a54f5b4aa74bdead55c317f3c3d973d69cf64ece"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s07.json",
+    "path": "models/ets/s07.json",
+    "sha256": "cf08273ef42188f1c79245905a303ef14e7479fdf0f60d5cd2da6175048582d9"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s07.state.json",
+    "path": "models/ets/s07.state.json",
+    "sha256": "4cec5a369d69f899d7e0857a7843f3b2a949a372d066d2be2f0c100d23b88b80"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s08.json",
+    "path": "models/ets/s08.json",
+    "sha256": "21b649843eab40e1c905f48309c0f9db701c3192ed5a16b09e22bcc6441ba5f5"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s08.state.json",
+    "path": "models/ets/s08.state.json",
+    "sha256": "433b3f2655e80952f9970d78cfd24c6229145ac1f4858f9b2615b28aa87c529b"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s09.json",
+    "path": "models/ets/s09.json",
+    "sha256": "c9afa165fe0f0cedacee49e60854a4762e631be102f97944478a24c0be836253"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s09.state.json",
+    "path": "models/ets/s09.state.json",
+    "sha256": "0af8d30582580f7a325ec722453171e58c0fea2b95fa0e6653532d49c153f005"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s10.json",
+    "path": "models/ets/s10.json",
+    "sha256": "9e4ad76f933ff9d44f3b484b600f0017b510fe40fb558968e243aafcb7f967b2"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s10.state.json",
+    "path": "models/ets/s10.state.json",
+    "sha256": "64e01a94e069abc30c063a1588ef481de121fb0cee2ca3689f584b63f765e8f5"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s11.json",
+    "path": "models/ets/s11.json",
+    "sha256": "88775c23d025f62ba919b3b018bf142a2180803f873e92961d43f30a7b464449"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s11.state.json",
+    "path": "models/ets/s11.state.json",
+    "sha256": "a4c977b96fa17dbfdaa51b2f070e490e5da366c2bc136d08092980b569f813a5"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s12.json",
+    "path": "models/ets/s12.json",
+    "sha256": "c60f3c9025955972befb7ad2ab94c4f8b39d79bb1a69d80541f61f93ad5735c6"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s12.state.json",
+    "path": "models/ets/s12.state.json",
+    "sha256": "fe6767e4e8a7dc70495c6324bd8472a7f8cdb252cedba133cfb7e26c6fa5d581"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s13.json",
+    "path": "models/ets/s13.json",
+    "sha256": "b1f5edb6a96cfa8dcba4e4a4795cefbf3c0445b8bfc12a233a2a4fa78cd94fbb"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s13.state.json",
+    "path": "models/ets/s13.state.json",
+    "sha256": "519ddac7f8a0705977011614df2bf8dc60285b0ba88346db011b05f466fb8718"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s14.json",
+    "path": "models/ets/s14.json",
+    "sha256": "c87cf4ccb725350d592e0a0c94081f1380949964de8f7043d82bc676d2c89a14"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s14.state.json",
+    "path": "models/ets/s14.state.json",
+    "sha256": "caf17580002eb38e0c640e2e2390547380fc231f73aac40edffb868ad185491b"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s15.json",
+    "path": "models/ets/s15.json",
+    "sha256": "9367dc09da4a61b47f3bae4783dcd419e7bb8207143a41e53f97795529fec3b9"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s15.state.json",
+    "path": "models/ets/s15.state.json",
+    "sha256": "20ca34554e32c08bdab8a7509fc5876dda1e585be41cee240752d954aa93da5d"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s16.json",
+    "path": "models/ets/s16.json",
+    "sha256": "6da739317ef64d7806da97e88af2887a8ffa2d4435c09cc89ebf5b4b7829313a"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s16.state.json",
+    "path": "models/ets/s16.state.json",
+    "sha256": "e446b310ff1fbb3ad849fd2d69a968c138440c6c9613bcebf8ad9901ac90fa1f"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s17.json",
+    "path": "models/ets/s17.json",
+    "sha256": "7ab373ab7ebb4b5c2c0066a09060052ea4ffa65beb4db582d94496b83db8748f"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s17.state.json",
+    "path": "models/ets/s17.state.json",
+    "sha256": "2eb36aa8cdb38485e77219dc9b2979c849ad106058bb2610334696ebaecea48a"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s18.json",
+    "path": "models/ets/s18.json",
+    "sha256": "0d5bebf378586b702da7d6d8e4ba86d033f4f12b294c5bc9c8b5098131740f5d"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s18.state.json",
+    "path": "models/ets/s18.state.json",
+    "sha256": "cb3a070be548c12720fe3e721e036f33c298c0fa6e4b3093154db88a44df8313"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s19.json",
+    "path": "models/ets/s19.json",
+    "sha256": "f84fcd5ee92f94fcdf5e01f374611b1978dfe4cd148bb52ae9415c410f5574e9"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s19.state.json",
+    "path": "models/ets/s19.state.json",
+    "sha256": "8cd1e9ac2f4eef6479ec1a6156ad82ed3ba3179eb7810935ee52725dc613f089"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s20.json",
+    "path": "models/ets/s20.json",
+    "sha256": "39428cb61240e73f9291bc10c5bd5dd77b0e07bddfc1cbcee117279d26b4e2a7"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s20.state.json",
+    "path": "models/ets/s20.state.json",
+    "sha256": "200c0c2c162d4289287d7b9bd6033ac5e900af712194915674e558f2aedc5add"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s21.json",
+    "path": "models/ets/s21.json",
+    "sha256": "e4b0f39abf7eef63f145849d6a1b90d5e1306747f7fb4862be6f2516a238c4b6"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s21.state.json",
+    "path": "models/ets/s21.state.json",
+    "sha256": "732580aca6c4032efd22fc84c06fd0c1abbf58da32ff99924c8bd6d419eb5344"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s22.json",
+    "path": "models/ets/s22.json",
+    "sha256": "b7bab9d360f1b92ed5c4b9b6e7fd3f4f5549346c787acc1256f99140721cf4d0"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s22.state.json",
+    "path": "models/ets/s22.state.json",
+    "sha256": "46aedcfdb4e90eb3b6e6c26aff256418c7f0728b53ae0dbffde9e694cb9ea690"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s23.json",
+    "path": "models/ets/s23.json",
+    "sha256": "aba9187eb1375ec957dc726585012829589a0608a702f6f81c72e87c9b89ea67"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s23.state.json",
+    "path": "models/ets/s23.state.json",
+    "sha256": "63a8e1fd3bc5dc2101743a69cec213b0a94bdcd4a79da2d1d770f0e0ba479f3d"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s24.json",
+    "path": "models/ets/s24.json",
+    "sha256": "fd8e6158db50622ac11f77d524eaae925951d319baa955714b2d646b80aa367a"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s24.state.json",
+    "path": "models/ets/s24.state.json",
+    "sha256": "86595c0cc30dba8972ad6fa0718f32da8c48f3553576a0de8515e2fce5ea574a"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s25.json",
+    "path": "models/ets/s25.json",
+    "sha256": "9ff9ffe5bf812a950053ca206b8f582f6eb338c06f5c397f08d1c6c36409f01b"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s25.state.json",
+    "path": "models/ets/s25.state.json",
+    "sha256": "e8139e54385239027d58695497d50c7cad584c12bb3b801afb2ddcd6009e10a5"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s26.json",
+    "path": "models/ets/s26.json",
+    "sha256": "00240e449129a96f97c3637cb235000816fc711c1f7190713d7150ef016a8bf0"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s26.state.json",
+    "path": "models/ets/s26.state.json",
+    "sha256": "6f67c7cc4f8b963857dedf704a080094e40e6857f0acf83101178ebe61d617e6"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s27.json",
+    "path": "models/ets/s27.json",
+    "sha256": "8b5f7cc6d149258cccf34186a8148d6d2c1725b00007aa4fc9511a7ffdc2c3cb"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s27.state.json",
+    "path": "models/ets/s27.state.json",
+    "sha256": "69c42f8076cb9adb0eb3f219c5c43096afa579074f4992d27994b47f8cfe8879"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s28.json",
+    "path": "models/ets/s28.json",
+    "sha256": "f23fe5a0f8516591f9c0c77d8a50d9687f4d34d8904fd89f03537a864650ee0f"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s28.state.json",
+    "path": "models/ets/s28.state.json",
+    "sha256": "b5a69098c02716e8e922a6367bbf3bfbf8640a278a51937273d6d16eb1327afc"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s29.json",
+    "path": "models/ets/s29.json",
+    "sha256": "d11e26dfccf62b3f094bf4f34a811cae998d296ff2703f90ea8a30390c401159"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s29.state.json",
+    "path": "models/ets/s29.state.json",
+    "sha256": "3d3b58d5a8af96d522e91f88dafa7203e67d80caf3c1e997f2654acc86081ac9"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s30.json",
+    "path": "models/ets/s30.json",
+    "sha256": "a29822281d2d357faf736b7af3bcaf3f06b5ae62ac557b7e64168bf341eeec6f"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\models\\ets\\s30.state.json",
+    "path": "models/ets/s30.state.json",
+    "sha256": "a4a0a2091a68d51c7d342311175d47b2a96e916726b027301449834a1b4d4622"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\models\\xgboost\\model.ubj",
+    "path": "models/xgboost/model.ubj",
+    "sha256": "85d6258a881160b0b3e57a51414457b462d81dc30e7795e3aa72c0e6e6d169d7"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\models\\xgboost\\metadata.json",
+    "path": "models/xgboost/metadata.json",
+    "sha256": "2666f277228eab8ce4c61cc8ca48fe6ce35a272e15ebc135a336110557e2cfcb"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\models\\random_forest\\model.joblib",
+    "path": "models/random_forest/model.joblib",
+    "sha256": "b45040fdc29640b1a5e8f5659579c49a3bd6e429da4aa706117df01d52c41cb8"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\models\\random_forest\\metadata.json",
+    "path": "models/random_forest/metadata.json",
+    "sha256": "9715c5685113454e44018ad1429d8a77295b03566de86383027dd6e8b476da46"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\models\\extra_trees\\model.joblib",
+    "path": "models/extra_trees/model.joblib",
+    "sha256": "b2207737504e91d43d059efeaa34af6801b7b43a0ab4fa94140d839f06c7d995"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\models\\extra_trees\\metadata.json",
+    "path": "models/extra_trees/metadata.json",
+    "sha256": "6047cbb1f1b558ab494a1686b3881debf0e60ade4284f4ca282795fbd9a8807d"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\experiment.py",
+    "path": "original_verified/ai/experiment.py",
+    "sha256": "3a291c8366d7e9aebc17551e45b76abc0dcf7291efd5e647628fd36ff7f36ba8"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\runner.py",
+    "path": "original_verified/ai/runner.py",
+    "sha256": "4442f3af15d532cab1f067aae4a949fb03334fc1d4e93feaba902088ae9f0285"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\inference.py",
+    "path": "original_verified/ai/inference.py",
+    "sha256": "64c52d6b0ebabcf1a05f2f0097b07987d8b8596a252a114fa62a578ac94e081c"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\neural.py",
+    "path": "original_verified/ai/neural.py",
+    "sha256": "891a0754231b83f4bf7bd4d751b6ad082345fc40824d197418abc1f89f02d6cf"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\src\\common.py",
+    "path": "original_verified/statistical/common.py",
+    "sha256": "af60548c3d308089ec96d0858b2a3d4ed2dd04da39a0169dc5a00fa9eb73a505"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\src\\stat_models.py",
+    "path": "original_verified/statistical/stat_models.py",
+    "sha256": "72db526d2a556eb2da0afa5c2ce4e23eaa43141eb1754dd0ef97c2b7a7ac71fd"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\src\\inference.py",
+    "path": "original_verified/statistical/inference.py",
+    "sha256": "863aef8681b6d69c93c100e966719403097f28e3b8414c8b17cd9eae6898ee90"
+  },
+  {
+    "origin": "LUMEN_Final_Model_Selection\\individual_forecasting_comparison.csv",
+    "path": "evidence/individual_forecasting_comparison.csv",
+    "sha256": "2956110a4aa1a271d1f144d4b77de34edaf0854b181c8628918188061889a581"
+  },
+  {
+    "origin": "LUMEN_Final_Model_Selection\\aggregated_forecasting_comparison.csv",
+    "path": "evidence/aggregated_forecasting_comparison.csv",
+    "sha256": "e9952b167d8b3dc006fd9913373f5aac7bd252e7e8b0986992a5b4256d89ec4d"
+  },
+  {
+    "origin": "LUMEN_Final_Model_Selection\\final_model_selection.csv",
+    "path": "evidence/approved_model_selection_evidence.csv",
+    "sha256": "41af8a90772c9b0bfddd47e963340e3835dac0dd1480e6d89eba151dc514bf25"
+  },
+  {
+    "origin": "LUMEN_Final_Model_Selection\\operational_model_requirements.json",
+    "path": "evidence/research_operational_model_requirements.json",
+    "sha256": "95031794fad39e7fb6b0c203acbed7fdab6f0fa3556e596b630e9cbb4a8dc153"
+  },
+  {
+    "origin": "LUMEN_Aggregated_Forecasting\\tables\\aggregate_verification.json",
+    "path": "evidence/aggregate_source_verification.json",
+    "sha256": "23dc76079bddc3a4a301940c44d798e8d52342eff6a178c8eee81d249c9f70fc"
+  },
+  {
+    "origin": "LUMEN_Model_Comparison\\tables\\standardised_runtime_benchmark.csv",
+    "path": "evidence/standardised_runtime_benchmark.csv",
+    "sha256": "83bd85e4e55b44071d5d301eeadced68ec34ce6afad494a70fb3b71e78db8bd8"
+  },
+  {
+    "origin": "LUMEN_Model_Comparison\\tables\\runtime_environment.json",
+    "path": "evidence/benchmark_environment.json",
+    "sha256": "6d35c6141449e6fef3b0425bf30b9bf85957c749e7b5b209aa88fd0ec8b3f469"
+  },
+  {
+    "origin": "LUMEN_Statistical_Forecasting\\configs\\environment_hardware.json",
+    "path": "evidence/statistical_environment.json",
+    "sha256": "b3a415401bc4c1232fa9dd26d062535911bca26b5ef6c87e71e5819619f6f4d7"
+  },
+  {
+    "origin": "LUMEN_AI_Forecasting\\results\\data_quality\\audit_with_test.json",
+    "path": "evidence/ai_audit_environment.json",
+    "sha256": "5e221e557853112c2ab2e216f498bde6be793d28498fd984781c957fc1504587"
+  }
+]

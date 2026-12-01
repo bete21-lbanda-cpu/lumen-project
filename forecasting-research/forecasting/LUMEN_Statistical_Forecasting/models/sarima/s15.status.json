@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Mascot 33_11kV",
+  "station_index": 15,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.2156748000124935,
+  "fit_process_cpu_seconds": 0.125,
+  "single_issue_inference_seconds": 0.06581629998981953,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17645,
+  "artifact": "models\\sarima\\s15.json",
+  "artifact_sha256": "9635b95862c96292926d2d1875cdd3ad4cb08099c96c6b20d4619ab13df08aa2",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165185,
+  "span_steps": 175391,
+  "fit_tuples": 163152,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

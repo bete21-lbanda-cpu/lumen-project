@@ -1,0 +1,7466 @@
+{
+  "policy": {
+    "version": "quality_v3",
+    "max_forward_fill_steps": 4,
+    "minimum_history_steps": 672,
+    "ETS_minimum_training_steps": 1344,
+    "ETS_maximum_history_steps": 5376,
+    "repeat_minimum_steps": 96,
+    "repeat_lags": [
+      96,
+      672
+    ],
+    "repeat_absolute_demand_threshold_mw": 0.01,
+    "repeat_status": "Present in publisher archive; measurement or estimation status not confirmed",
+    "repeat_treatment": "Quarantine long exact-repeat blocks for a conservative sensitivity comparison; not classified as erroneous",
+    "target_rule": "Entire requested future curve must contain original observed, non-quarantined readings",
+    "final_test_start": "2024-05-01",
+    "final_test_scored": false
+  },
+  "scope": "Development data only, before 2024-05-01",
+  "source_cache_sha256": "2808ed0468f933f39758d170ceb56e0cfcb1ca2b9053c6271865b123615adb52",
+  "registry_sha256": "af2798c2cc707403c2d983010213dc295356eb540c50fe394964fe040d31761f",
+  "source_modified": false,
+  "station_count": 31,
+  "source_missing_percent": 3.1517415190870315,
+  "repeat_quarantined_percent": 3.782019932975558,
+  "stations": [
+    {
+      "station": "Auburn 33_11kV",
+      "source_missing_percent": 2.0137863402341054,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "source_missing_percent": 1.088995444464083,
+      "quarantined_percent": 0.17617779703633596,
+      "quarantined_steps": 309
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "source_missing_percent": 2.0166371136489327,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "source_missing_percent": 1.0684698758773254,
+      "quarantined_percent": 4.007617266564419,
+      "quarantined_steps": 7029
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "source_missing_percent": 2.041723919699414,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "City South 132_11kV",
+      "source_missing_percent": 2.0137863402341054,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "source_missing_percent": 2.0211983511126568,
+      "quarantined_percent": 4.058361033348348,
+      "quarantined_steps": 7118
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "source_missing_percent": 2.0172072683318985,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "source_missing_percent": 1.0781625054877388,
+      "quarantined_percent": 3.899287876800976,
+      "quarantined_steps": 6839
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "source_missing_percent": 1.978436749890245,
+      "quarantined_percent": 3.9956440182221433,
+      "quarantined_steps": 7008
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "source_missing_percent": 2.014356494917071,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "source_missing_percent": 1.0485144619735334,
+      "quarantined_percent": 3.843982872553324,
+      "quarantined_steps": 6742
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "source_missing_percent": 2.0685211897987927,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "source_missing_percent": 2.0685211897987927,
+      "quarantined_percent": 4.066343198909864,
+      "quarantined_steps": 7132
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "source_missing_percent": 2.028040207308243,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "source_missing_percent": 2.04229407438238,
+      "quarantined_percent": 3.7767046199633962,
+      "quarantined_steps": 6624
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "source_missing_percent": 2.0685211897987927,
+      "quarantined_percent": 3.7767046199633962,
+      "quarantined_steps": 6624
+    },
+    {
+      "station": "Menai 132_11kV",
+      "source_missing_percent": 2.0177774230148637,
+      "quarantined_percent": 4.2128729524319946,
+      "quarantined_steps": 7389
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "source_missing_percent": 1.1112314770997371,
+      "quarantined_percent": 3.8434127178703585,
+      "quarantined_steps": 6741
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "source_missing_percent": 2.0593987148713446,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "source_missing_percent": 2.0137863402341054,
+      "quarantined_percent": 3.7767046199633962,
+      "quarantined_steps": 6624
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "source_missing_percent": 2.0371626822356905,
+      "quarantined_percent": 4.930127543602579,
+      "quarantined_steps": 8647
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "source_missing_percent": 3.8183259118198767,
+      "quarantined_percent": 3.846263491285186,
+      "quarantined_steps": 6746
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "source_missing_percent": 2.0263297432593466,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "source_missing_percent": 2.0211983511126568,
+      "quarantined_percent": 3.5577652217046487,
+      "quarantined_steps": 6240
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "source_missing_percent": 1.072460958658084,
+      "quarantined_percent": 4.519616171867428,
+      "quarantined_steps": 7927
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "source_missing_percent": 2.0137863402341054,
+      "quarantined_percent": 3.8314394695280827,
+      "quarantined_steps": 6720
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "source_missing_percent": 2.033171599454932,
+      "quarantined_percent": 3.667234920834022,
+      "quarantined_steps": 6432
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "source_missing_percent": 2.793187791847928,
+      "quarantined_percent": 3.7402147202536047,
+      "quarantined_steps": 6560
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "source_missing_percent": 40.94565855716656,
+      "quarantined_percent": 3.667234920834022,
+      "quarantined_steps": 6432
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "source_missing_percent": 1.063338483730636,
+      "quarantined_percent": 3.73451317342395,
+      "quarantined_steps": 6550
+    }
+  ],
+  "missing_gap_count": 860,
+  "missing_gaps_over_one_day": 151,
+  "missing_gaps": [
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2019-10-06 02:00:00",
+      "end_exclusive": "2019-10-06 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2020-10-04 02:00:00",
+      "end_exclusive": "2020-10-04 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2021-03-01 00:15:00",
+      "end_exclusive": "2021-03-02 01:15:00",
+      "steps": 100,
+      "hours": 25.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2021-04-19 00:15:00",
+      "end_exclusive": "2021-04-20 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2022-03-01 00:15:00",
+      "end_exclusive": "2022-03-02 01:15:00",
+      "steps": 100,
+      "hours": 25.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2022-10-02 02:00:00",
+      "end_exclusive": "2022-10-02 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2023-11-22 00:30:00",
+      "end_exclusive": "2023-11-22 06:30:00",
+      "steps": 24,
+      "hours": 6.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2023-11-22 06:45:00",
+      "end_exclusive": "2023-11-22 09:45:00",
+      "steps": 12,
+      "hours": 3.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-10-18 00:15:00",
+      "end_exclusive": "2023-10-18 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-10-26 00:15:00",
+      "end_exclusive": "2023-10-26 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-11-22 00:15:00",
+      "end_exclusive": "2023-11-22 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-12-31 00:15:00",
+      "end_exclusive": "2023-12-31 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2024-02-21 00:15:00",
+      "end_exclusive": "2024-02-21 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2019-10-06 02:00:00",
+      "end_exclusive": "2019-10-06 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2020-10-04 02:00:00",
+      "end_exclusive": "2020-10-04 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2020-11-10 00:15:00",
+      "end_exclusive": "2020-11-11 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2021-04-04 00:15:00",
+      "end_exclusive": "2021-04-05 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-05-05 00:15:00",
+      "end_exclusive": "2023-05-05 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-10-18 00:15:00",
+      "end_exclusive": "2023-10-18 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-11-09 00:15:00",
+      "end_exclusive": "2023-11-09 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-11-26 00:15:00",
+      "end_exclusive": "2023-11-26 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-01-01 00:15:00",
+      "end_exclusive": "2024-01-01 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:45:00",
+      "steps": 27,
+      "hours": 6.75
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-02-08 00:15:00",
+      "end_exclusive": "2024-02-08 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-02-09 00:15:00",
+      "end_exclusive": "2024-02-09 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2024-04-25 00:15:00",
+      "end_exclusive": "2024-04-25 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-06-01 10:30:00",
+      "end_exclusive": "2023-06-01 14:45:00",
+      "steps": 17,
+      "hours": 4.25
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2024-03-26 05:15:00",
+      "end_exclusive": "2024-03-26 13:15:00",
+      "steps": 32,
+      "hours": 8.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-05-17 00:15:00",
+      "end_exclusive": "2023-05-17 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-08-03 02:15:00",
+      "end_exclusive": "2023-08-03 04:30:00",
+      "steps": 9,
+      "hours": 2.25
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-10-26 00:15:00",
+      "end_exclusive": "2023-10-26 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2024-04-01 00:15:00",
+      "end_exclusive": "2024-04-01 00:45:00",
+      "steps": 2,
+      "hours": 0.5
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-11-02 00:15:00",
+      "end_exclusive": "2023-11-02 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-11-11 00:15:00",
+      "end_exclusive": "2023-11-11 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-12-27 00:15:00",
+      "end_exclusive": "2023-12-27 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2024-01-16 00:15:00",
+      "end_exclusive": "2024-01-16 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:45:00",
+      "steps": 27,
+      "hours": 6.75
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2024-02-04 00:15:00",
+      "end_exclusive": "2024-02-04 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2019-10-06 02:00:00",
+      "end_exclusive": "2019-10-06 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2020-10-04 02:00:00",
+      "end_exclusive": "2020-10-04 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2020-11-10 00:15:00",
+      "end_exclusive": "2020-11-11 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2021-04-04 00:15:00",
+      "end_exclusive": "2021-04-05 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2024-01-29 07:45:00",
+      "end_exclusive": "2024-01-29 14:15:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-04-03 00:00:00",
+      "end_exclusive": "2023-04-03 00:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2024-03-26 05:15:00",
+      "end_exclusive": "2024-03-26 13:15:00",
+      "steps": 32,
+      "hours": 8.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-10-07 00:15:00",
+      "end_exclusive": "2023-10-07 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2019-10-06 02:00:00",
+      "end_exclusive": "2019-10-06 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2020-10-04 02:00:00",
+      "end_exclusive": "2020-10-04 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2020-11-10 00:15:00",
+      "end_exclusive": "2020-11-11 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2021-04-04 00:15:00",
+      "end_exclusive": "2021-04-05 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-08-30 00:00:00",
+      "end_exclusive": "2023-08-31 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-06-30 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 288,
+      "hours": 72.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-06-29 09:15:00",
+      "end_exclusive": "2023-06-29 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-10-11 00:15:00",
+      "end_exclusive": "2023-10-11 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-11-12 00:15:00",
+      "end_exclusive": "2023-11-12 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-12-28 00:15:00",
+      "end_exclusive": "2023-12-28 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2024-01-01 00:15:00",
+      "end_exclusive": "2024-01-01 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-05-12 00:15:00",
+      "end_exclusive": "2023-05-12 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-05-18 00:15:00",
+      "end_exclusive": "2023-05-18 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-05-23 00:15:00",
+      "end_exclusive": "2023-05-23 00:45:00",
+      "steps": 2,
+      "hours": 0.5
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-06-15 00:15:00",
+      "end_exclusive": "2023-06-15 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-06-25 00:15:00",
+      "end_exclusive": "2023-06-25 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-06-26 00:15:00",
+      "end_exclusive": "2023-06-26 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-06-29 00:15:00",
+      "end_exclusive": "2023-06-29 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-07-14 00:15:00",
+      "end_exclusive": "2023-07-14 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-07-22 00:15:00",
+      "end_exclusive": "2023-07-22 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-08-21 00:15:00",
+      "end_exclusive": "2023-08-21 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-08-28 00:15:00",
+      "end_exclusive": "2023-08-28 00:45:00",
+      "steps": 2,
+      "hours": 0.5
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-09-02 00:15:00",
+      "end_exclusive": "2023-09-02 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-09-17 00:15:00",
+      "end_exclusive": "2023-09-17 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-09-18 00:15:00",
+      "end_exclusive": "2023-09-18 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-09-27 00:15:00",
+      "end_exclusive": "2023-09-27 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-10-01 00:15:00",
+      "end_exclusive": "2023-10-01 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-10-13 00:15:00",
+      "end_exclusive": "2023-10-13 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-10-14 00:15:00",
+      "end_exclusive": "2023-10-14 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-10-17 09:30:00",
+      "end_exclusive": "2023-10-17 11:45:00",
+      "steps": 9,
+      "hours": 2.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-10-19 00:15:00",
+      "end_exclusive": "2023-10-19 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-10-20 00:15:00",
+      "end_exclusive": "2023-10-20 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-10-27 00:15:00",
+      "end_exclusive": "2023-10-27 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-10-29 00:15:00",
+      "end_exclusive": "2023-10-29 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-11-06 00:15:00",
+      "end_exclusive": "2023-11-06 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-11-20 00:15:00",
+      "end_exclusive": "2023-11-20 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-11-25 00:15:00",
+      "end_exclusive": "2023-11-25 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-11-26 00:15:00",
+      "end_exclusive": "2023-11-26 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-11-29 14:00:00",
+      "end_exclusive": "2023-11-29 16:15:00",
+      "steps": 9,
+      "hours": 2.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-11-30 00:15:00",
+      "end_exclusive": "2023-11-30 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-12-24 00:15:00",
+      "end_exclusive": "2023-12-24 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:45:00",
+      "steps": 27,
+      "hours": 6.75
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2024-03-28 00:15:00",
+      "end_exclusive": "2024-03-28 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2024-03-26 00:00:00",
+      "end_exclusive": "2024-03-27 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-10-29 00:15:00",
+      "end_exclusive": "2023-10-29 00:45:00",
+      "steps": 2,
+      "hours": 0.5
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-12-24 00:15:00",
+      "end_exclusive": "2023-12-24 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2024-01-04 00:15:00",
+      "end_exclusive": "2024-01-04 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 23:00:00",
+      "steps": 28,
+      "hours": 7.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2024-02-04 00:15:00",
+      "end_exclusive": "2024-02-04 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2019-10-06 02:00:00",
+      "end_exclusive": "2019-10-06 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2020-10-04 02:00:00",
+      "end_exclusive": "2020-10-04 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2020-11-10 00:15:00",
+      "end_exclusive": "2020-11-11 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2021-04-04 00:15:00",
+      "end_exclusive": "2021-04-05 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-06-09 11:15:00",
+      "end_exclusive": "2023-06-09 13:30:00",
+      "steps": 9,
+      "hours": 2.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-11-15 00:15:00",
+      "end_exclusive": "2023-11-15 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-11-21 00:15:00",
+      "end_exclusive": "2023-11-21 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-11-30 00:15:00",
+      "end_exclusive": "2023-11-30 00:45:00",
+      "steps": 2,
+      "hours": 0.5
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-12-22 00:15:00",
+      "end_exclusive": "2023-12-22 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-12-24 00:15:00",
+      "end_exclusive": "2023-12-24 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-12-27 00:15:00",
+      "end_exclusive": "2023-12-27 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-12-28 00:15:00",
+      "end_exclusive": "2023-12-28 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-01-05 00:15:00",
+      "end_exclusive": "2024-01-05 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-01-13 00:15:00",
+      "end_exclusive": "2024-01-13 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-01-16 00:15:00",
+      "end_exclusive": "2024-01-16 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:45:00",
+      "steps": 27,
+      "hours": 6.75
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-01-29 07:45:00",
+      "end_exclusive": "2024-01-29 14:15:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-02-10 00:15:00",
+      "end_exclusive": "2024-02-10 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-02-12 00:15:00",
+      "end_exclusive": "2024-02-12 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-02-21 00:15:00",
+      "end_exclusive": "2024-02-21 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-03-26 05:15:00",
+      "end_exclusive": "2024-03-26 13:15:00",
+      "steps": 32,
+      "hours": 8.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-03-30 00:15:00",
+      "end_exclusive": "2024-03-30 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2024-04-22 00:15:00",
+      "end_exclusive": "2024-04-22 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-05-17 10:15:00",
+      "end_exclusive": "2023-05-17 14:30:00",
+      "steps": 17,
+      "hours": 4.25
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-05-18 07:30:00",
+      "end_exclusive": "2023-05-18 16:00:00",
+      "steps": 34,
+      "hours": 8.5
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-08-24 10:45:00",
+      "end_exclusive": "2023-08-24 15:15:00",
+      "steps": 18,
+      "hours": 4.5
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-10-30 10:30:00",
+      "end_exclusive": "2023-10-30 13:15:00",
+      "steps": 11,
+      "hours": 2.75
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2019-05-13 07:15:00",
+      "end_exclusive": "2019-05-13 11:45:00",
+      "steps": 18,
+      "hours": 4.5
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2021-02-25 11:15:00",
+      "end_exclusive": "2021-02-25 14:00:00",
+      "steps": 11,
+      "hours": 2.75
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-05-04 11:30:00",
+      "end_exclusive": "2023-05-04 14:30:00",
+      "steps": 12,
+      "hours": 3.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2019-10-06 02:00:00",
+      "end_exclusive": "2019-10-06 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2020-03-11 00:15:00",
+      "end_exclusive": "2020-04-05 00:15:00",
+      "steps": 2400,
+      "hours": 600.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2020-04-06 00:15:00",
+      "end_exclusive": "2020-05-01 00:15:00",
+      "steps": 2400,
+      "hours": 600.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2020-10-04 02:00:00",
+      "end_exclusive": "2020-10-04 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2020-11-10 00:15:00",
+      "end_exclusive": "2020-11-11 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2021-04-04 00:15:00",
+      "end_exclusive": "2021-04-05 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2024-03-26 05:15:00",
+      "end_exclusive": "2024-03-26 13:15:00",
+      "steps": 32,
+      "hours": 8.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-12-06 00:15:00",
+      "end_exclusive": "2023-12-06 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2024-02-08 08:30:00",
+      "end_exclusive": "2024-02-08 13:45:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2022-07-05 02:15:00",
+      "end_exclusive": "2022-07-05 05:15:00",
+      "steps": 12,
+      "hours": 3.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-05-05 00:15:00",
+      "end_exclusive": "2023-05-05 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2019-10-06 02:00:00",
+      "end_exclusive": "2019-10-06 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2020-10-04 02:00:00",
+      "end_exclusive": "2020-10-04 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2020-11-10 00:15:00",
+      "end_exclusive": "2020-11-11 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2021-04-04 00:15:00",
+      "end_exclusive": "2021-04-05 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-10-03 00:15:00",
+      "end_exclusive": "2023-10-03 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2024-01-29 07:45:00",
+      "end_exclusive": "2024-01-29 08:15:00",
+      "steps": 2,
+      "hours": 0.5
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2024-03-26 05:15:00",
+      "end_exclusive": "2024-03-26 08:30:00",
+      "steps": 13,
+      "hours": 3.25
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2019-06-06 20:45:00",
+      "end_exclusive": "2019-06-06 21:45:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2019-06-20 09:15:00",
+      "end_exclusive": "2019-06-20 09:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2019-08-14 21:00:00",
+      "end_exclusive": "2019-08-14 21:15:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2019-09-11 16:30:00",
+      "end_exclusive": "2019-09-11 16:45:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2019-09-17 09:15:00",
+      "end_exclusive": "2019-09-17 14:30:00",
+      "steps": 21,
+      "hours": 5.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2019-09-18 12:15:00",
+      "end_exclusive": "2019-09-18 14:00:00",
+      "steps": 7,
+      "hours": 1.75
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2019-10-06 23:15:00",
+      "end_exclusive": "2019-10-07 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2020-01-28 00:15:00",
+      "end_exclusive": "2020-01-29 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2020-10-04 23:15:00",
+      "end_exclusive": "2020-10-05 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2020-10-27 00:15:00",
+      "end_exclusive": "2020-11-14 00:15:00",
+      "steps": 1728,
+      "hours": 432.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-08-28 00:15:00",
+      "end_exclusive": "2023-08-28 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-09-27 00:15:00",
+      "end_exclusive": "2023-09-27 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-10-28 00:15:00",
+      "end_exclusive": "2023-10-28 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-03 09:45:00",
+      "end_exclusive": "2023-11-03 13:45:00",
+      "steps": 16,
+      "hours": 4.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-05 00:15:00",
+      "end_exclusive": "2023-11-05 00:45:00",
+      "steps": 2,
+      "hours": 0.5
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-06 00:15:00",
+      "end_exclusive": "2023-11-06 01:00:00",
+      "steps": 3,
+      "hours": 0.75
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-08 00:15:00",
+      "end_exclusive": "2023-11-08 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-09 00:15:00",
+      "end_exclusive": "2023-11-09 00:45:00",
+      "steps": 2,
+      "hours": 0.5
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-10 00:15:00",
+      "end_exclusive": "2023-11-10 01:00:00",
+      "steps": 3,
+      "hours": 0.75
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-14 00:15:00",
+      "end_exclusive": "2023-11-14 00:45:00",
+      "steps": 2,
+      "hours": 0.5
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-17 00:15:00",
+      "end_exclusive": "2023-11-17 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-11-20 00:15:00",
+      "end_exclusive": "2023-11-20 00:30:00",
+      "steps": 1,
+      "hours": 0.25
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2019-10-06 02:00:00",
+      "end_exclusive": "2019-10-06 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2020-10-04 02:00:00",
+      "end_exclusive": "2020-10-04 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2021-03-29 00:15:00",
+      "end_exclusive": "2021-05-01 00:15:00",
+      "steps": 3168,
+      "hours": 792.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2024-01-29 07:45:00",
+      "end_exclusive": "2024-01-29 14:15:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2024-03-26 05:15:00",
+      "end_exclusive": "2024-03-26 13:15:00",
+      "steps": 32,
+      "hours": 8.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2019-05-01 00:15:00",
+      "end_exclusive": "2021-05-01 00:15:00",
+      "steps": 70176,
+      "hours": 17544.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2019-10-06 02:00:00",
+      "end_exclusive": "2019-10-06 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2020-10-04 02:00:00",
+      "end_exclusive": "2020-10-04 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2020-11-10 00:15:00",
+      "end_exclusive": "2020-11-11 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2021-04-04 00:15:00",
+      "end_exclusive": "2021-04-05 00:15:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2021-10-03 02:00:00",
+      "end_exclusive": "2021-10-03 03:00:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2022-10-02 23:15:00",
+      "end_exclusive": "2022-10-03 00:15:00",
+      "steps": 4,
+      "hours": 1.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2023-03-31 00:15:00",
+      "end_exclusive": "2023-04-01 00:00:00",
+      "steps": 95,
+      "hours": 23.75
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2023-07-01 00:00:00",
+      "end_exclusive": "2023-07-03 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2023-08-10 00:00:00",
+      "end_exclusive": "2023-08-12 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2023-09-15 00:00:00",
+      "end_exclusive": "2023-09-16 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2023-09-29 00:00:00",
+      "end_exclusive": "2023-10-01 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2023-11-04 00:00:00",
+      "end_exclusive": "2023-11-05 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2023-12-02 00:00:00",
+      "end_exclusive": "2023-12-03 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2023-12-25 00:00:00",
+      "end_exclusive": "2023-12-26 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2024-01-11 00:00:00",
+      "end_exclusive": "2024-01-13 00:00:00",
+      "steps": 192,
+      "hours": 48.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2024-01-24 16:00:00",
+      "end_exclusive": "2024-01-24 22:30:00",
+      "steps": 26,
+      "hours": 6.5
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2024-02-03 00:00:00",
+      "end_exclusive": "2024-02-04 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2024-03-01 00:00:00",
+      "end_exclusive": "2024-03-02 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2024-04-08 00:00:00",
+      "end_exclusive": "2024-04-09 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2024-04-19 00:00:00",
+      "end_exclusive": "2024-04-20 00:00:00",
+      "steps": 96,
+      "hours": 24.0
+    }
+  ],
+  "quarantined_repeat_blocks": [
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Auburn 33_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "start": "2019-05-04 21:30:00",
+      "end_exclusive": "2019-05-08 02:45:00",
+      "steps": 309,
+      "hours": 77.25,
+      "status": "unverified"
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2019-05-04 21:30:00",
+      "end_exclusive": "2019-05-08 02:45:00",
+      "steps": 309,
+      "hours": 77.25,
+      "status": "unverified"
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "City South 132_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2021-07-01 11:30:00",
+      "end_exclusive": "2021-07-05 15:00:00",
+      "steps": 398,
+      "hours": 99.5,
+      "status": "unverified"
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2019-05-04 21:30:00",
+      "end_exclusive": "2019-05-08 03:15:00",
+      "steps": 311,
+      "hours": 77.75,
+      "status": "unverified"
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 192,
+      "hours": 48.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "start": "2023-04-20 00:15:00",
+      "end_exclusive": "2023-04-23 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2019-05-04 21:15:00",
+      "end_exclusive": "2019-05-08 02:45:00",
+      "steps": 310,
+      "hours": 77.5,
+      "status": "unverified"
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2022-11-11 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 768,
+      "hours": 192.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 192,
+      "hours": 48.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2020-06-28 06:30:00",
+      "end_exclusive": "2020-07-02 13:30:00",
+      "steps": 412,
+      "hours": 103.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2022-09-08 15:45:00",
+      "end_exclusive": "2022-09-14 10:45:00",
+      "steps": 556,
+      "hours": 139.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2022-09-15 11:00:00",
+      "end_exclusive": "2022-09-16 15:15:00",
+      "steps": 113,
+      "hours": 28.25,
+      "status": "unverified"
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Menai 132_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2019-05-04 21:30:00",
+      "end_exclusive": "2019-05-08 02:45:00",
+      "steps": 309,
+      "hours": 77.25,
+      "status": "unverified"
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2022-11-11 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 768,
+      "hours": 192.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 192,
+      "hours": 48.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2020-07-12 10:00:00",
+      "end_exclusive": "2020-08-01 11:45:00",
+      "steps": 1927,
+      "hours": 481.75,
+      "status": "unverified"
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2019-05-04 21:15:00",
+      "end_exclusive": "2019-05-08 03:45:00",
+      "steps": 314,
+      "hours": 78.5,
+      "status": "unverified"
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2022-11-11 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 768,
+      "hours": 192.0,
+      "status": "unverified"
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 192,
+      "hours": 48.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2022-11-11 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 768,
+      "hours": 192.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2022-11-24 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3552,
+      "hours": 888.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-20 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2019-05-04 21:30:00",
+      "end_exclusive": "2019-05-08 02:45:00",
+      "steps": 309,
+      "hours": 77.25,
+      "status": "unverified"
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2022-05-12 13:45:00",
+      "end_exclusive": "2022-05-26 22:15:00",
+      "steps": 1378,
+      "hours": 344.5,
+      "status": "unverified"
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2022-11-11 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 768,
+      "hours": 192.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2022-11-24 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3552,
+      "hours": 888.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-20 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2022-11-10 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 864,
+      "hours": 216.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-01-18 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 288,
+      "hours": 72.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "start": "2023-01-26 00:15:00",
+      "end_exclusive": "2023-01-27 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2022-11-11 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 768,
+      "hours": 192.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 192,
+      "hours": 48.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2019-05-04 21:15:00",
+      "end_exclusive": "2019-05-08 05:15:00",
+      "steps": 320,
+      "hours": 80.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2022-11-11 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 768,
+      "hours": 192.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2022-11-24 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3552,
+      "hours": 888.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-20 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2022-11-11 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 768,
+      "hours": 192.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2022-11-23 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3648,
+      "hours": 912.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-21 00:15:00",
+      "steps": 192,
+      "hours": 48.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2019-05-04 21:30:00",
+      "end_exclusive": "2019-05-08 03:00:00",
+      "steps": 310,
+      "hours": 77.5,
+      "status": "unverified"
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2022-10-20 00:15:00",
+      "end_exclusive": "2022-11-08 00:15:00",
+      "steps": 1824,
+      "hours": 456.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2022-11-11 00:15:00",
+      "end_exclusive": "2022-11-19 00:15:00",
+      "steps": 768,
+      "hours": 192.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2022-11-24 00:15:00",
+      "end_exclusive": "2022-12-31 00:15:00",
+      "steps": 3552,
+      "hours": 888.0,
+      "status": "unverified"
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "start": "2023-01-19 00:15:00",
+      "end_exclusive": "2023-01-20 00:15:00",
+      "steps": 96,
+      "hours": 24.0,
+      "status": "unverified"
+    }
+  ],
+  "qualification": "Quality labels are a retrospective development-data curation step. This evaluates forecasts on reliable-history cohorts, not service availability during recording failures. Exact-repeat blocks may be legitimate and remain unverified."
+}

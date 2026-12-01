@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Dee Why West 33_11kV",
+  "station_index": 10,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.056027599988738075,
+  "fit_process_cpu_seconds": 0.0625,
+  "single_issue_inference_seconds": 0.05371099998592399,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17072,
+  "artifact": "models\\arima\\s10.json",
+  "artifact_sha256": "bc4e9cf16e1e2f2233b57f09a36ed101805fda40ca33636917ec5a097428e930",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165138,
+  "span_steps": 175391,
+  "fit_tuples": 165072,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

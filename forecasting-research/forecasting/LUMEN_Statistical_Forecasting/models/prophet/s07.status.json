@@ -1,0 +1,43 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Cronulla 132_11kV",
+  "station_index": 7,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 500,
+      "budget": 500,
+      "success": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 92,
+      "budget": 2000,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.2611121000081766,
+  "fit_process_cpu_seconds": 1.078125,
+  "single_issue_inference_seconds": 0.23661019999417476,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25131,
+  "artifact": "models\\prophet\\s07.json",
+  "artifact_sha256": "9a570b258d77df1469134fdfe5294ae557c2ac807926eebc7a0e54415b5c9958",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165133,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

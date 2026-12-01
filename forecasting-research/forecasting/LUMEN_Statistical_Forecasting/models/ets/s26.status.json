@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Pymble 33_11kV",
+  "station_index": 26,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "evaluations": 270
+    }
+  ],
+  "fitting_seconds": 0.785847899998771,
+  "fit_process_cpu_seconds": 0.796875,
+  "single_issue_inference_seconds": 0.04683490001480095,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 20033,
+  "artifact": "models\\ets\\s26.json",
+  "artifact_sha256": "00240e449129a96f97c3637cb235000816fc711c1f7190713d7150ef016a8bf0",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165139,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

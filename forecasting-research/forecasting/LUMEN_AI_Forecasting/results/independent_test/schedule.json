@@ -1,0 +1,11 @@
+{
+  "issued": 366,
+  "scored_origins": {
+    "4": 366,
+    "96": 365,
+    "672": 359
+  },
+  "evaluated_through": "2025-04-30 23:45:00",
+  "origin_source": "reserved_test_core.schedule",
+  "test_archive_sha256": "0bcceb8444d1f11be00b736c4f55e0b6fefb3e3c0265648379a012c7d447204c"
+}

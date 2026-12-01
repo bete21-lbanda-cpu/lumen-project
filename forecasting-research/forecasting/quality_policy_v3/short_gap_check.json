@@ -1,0 +1,70 @@
+{
+  "scope": "First fold training data only, before 2021-11-01",
+  "seed": 20261028,
+  "coverage": "All seven weekdays and all 24 hours represented",
+  "method": "Hide the next 1, 2 or 4 known readings after an issue time; estimates use only readings at or before that issue time",
+  "qualification": "Descriptive artificial gaps on reliable training sections. It does not prove performance on real recording failures or select the final forecasting model.",
+  "results": [
+    {
+      "method": "carry_forward",
+      "gap_steps": 1,
+      "gap_minutes": 15,
+      "artificial_gaps": 3100,
+      "observations": 3100,
+      "mae_mw": 0.4554546952179677,
+      "rmse_mw": 0.6804233720514649,
+      "mean_bias_mw": -0.010169332417645187
+    },
+    {
+      "method": "previous_week",
+      "gap_steps": 1,
+      "gap_minutes": 15,
+      "artificial_gaps": 3100,
+      "observations": 3100,
+      "mae_mw": 2.025619828431871,
+      "rmse_mw": 3.4152907214483443,
+      "mean_bias_mw": -0.012235400484580645
+    },
+    {
+      "method": "carry_forward",
+      "gap_steps": 2,
+      "gap_minutes": 30,
+      "artificial_gaps": 3100,
+      "observations": 6200,
+      "mae_mw": 0.6256756085454516,
+      "rmse_mw": 0.958791385251654,
+      "mean_bias_mw": 0.0030630028468386908
+    },
+    {
+      "method": "previous_week",
+      "gap_steps": 2,
+      "gap_minutes": 30,
+      "artificial_gaps": 3100,
+      "observations": 6200,
+      "mae_mw": 2.019423817915871,
+      "rmse_mw": 3.405932066768285,
+      "mean_bias_mw": -0.005610443865548358
+    },
+    {
+      "method": "carry_forward",
+      "gap_steps": 4,
+      "gap_minutes": 60,
+      "artificial_gaps": 3100,
+      "observations": 12400,
+      "mae_mw": 0.9663863476013468,
+      "rmse_mw": 1.5378710291532225,
+      "mean_bias_mw": 0.03608489503428224
+    },
+    {
+      "method": "previous_week",
+      "gap_steps": 4,
+      "gap_minutes": 60,
+      "artificial_gaps": 3100,
+      "observations": 12400,
+      "mae_mw": 2.016759339872492,
+      "rmse_mw": 3.3959528293488566,
+      "mean_bias_mw": 0.008626390025266136
+    }
+  ],
+  "final_test_scored": false
+}

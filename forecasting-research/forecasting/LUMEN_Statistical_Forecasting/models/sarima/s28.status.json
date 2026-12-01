@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Rose Bay 132_11kV",
+  "station_index": 28,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.10713760001817718,
+  "fit_process_cpu_seconds": 0.109375,
+  "single_issue_inference_seconds": 0.05101490000379272,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17630,
+  "artifact": "models\\sarima\\s28.json",
+  "artifact_sha256": "71e9db4d029fc7eb4636dcebf36d48ccc211341a050d497eef79877e7b915227",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 163932,
+  "span_steps": 175391,
+  "fit_tuples": 161912,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

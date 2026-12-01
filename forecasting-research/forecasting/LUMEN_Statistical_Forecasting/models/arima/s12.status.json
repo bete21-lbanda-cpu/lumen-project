@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Hornsby 132_11kV",
+  "station_index": 12,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.05469370001810603,
+  "fit_process_cpu_seconds": 0.0625,
+  "single_issue_inference_seconds": 0.050150199997005984,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17698,
+  "artifact": "models\\arima\\s12.json",
+  "artifact_sha256": "62f5c51251f8e1962079adee4d2e843cd69fb2db0cb639fe879f0bc554a4e5df",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165043,
+  "span_steps": 175391,
+  "fit_tuples": 164977,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

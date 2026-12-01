@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Campsie 33_11kV",
+  "station_index": 3,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.08422450002399273,
+  "fit_process_cpu_seconds": 0.09375,
+  "single_issue_inference_seconds": 0.0418956000066828,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17558,
+  "artifact": "models\\sarima\\s03.json",
+  "artifact_sha256": "f6d87b1a76d44b32b15a4193c14bc46bdf5ab3a5deae3a4645e5148d96fcd5f0",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 166488,
+  "span_steps": 175391,
+  "fit_tuples": 164326,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

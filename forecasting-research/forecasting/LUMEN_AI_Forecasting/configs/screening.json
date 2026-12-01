@@ -1,0 +1,81 @@
+{
+  "origin": "2023-06-30 23:45",
+  "rule": "Fastest fit within 5% of the lowest mean MAE across horizon prefixes",
+  "models": {
+    "extra_trees": {
+      "selected": 0,
+      "candidates": [
+        {
+          "candidate": 0,
+          "mean_mae_mw": 2.1044382060086857,
+          "fit_seconds": 48.39936630000011
+        },
+        {
+          "candidate": 1,
+          "mean_mae_mw": 2.2076566167255884,
+          "fit_seconds": 97.62866829999257
+        }
+      ]
+    },
+    "random_forest": {
+      "selected": 0,
+      "candidates": [
+        {
+          "candidate": 0,
+          "mean_mae_mw": 2.171588576977612,
+          "fit_seconds": 43.626183499989565
+        },
+        {
+          "candidate": 1,
+          "mean_mae_mw": 2.228528598543777,
+          "fit_seconds": 112.30752300002496
+        }
+      ]
+    },
+    "xgboost": {
+      "selected": 0,
+      "candidates": [
+        {
+          "candidate": 0,
+          "mean_mae_mw": 2.227442314772196,
+          "fit_seconds": 8.21060699998634
+        },
+        {
+          "candidate": 1,
+          "mean_mae_mw": 2.23723386824131,
+          "fit_seconds": 10.784059800003888
+        }
+      ]
+    },
+    "lstm": {
+      "selected": 0,
+      "candidates": [
+        {
+          "candidate": 0,
+          "mean_mae_mw": 2.3662575502060315,
+          "fit_seconds": 15.744174999999814
+        },
+        {
+          "candidate": 1,
+          "mean_mae_mw": 2.320897044547864,
+          "fit_seconds": 74.91111220000312
+        }
+      ]
+    },
+    "transformer": {
+      "selected": 0,
+      "candidates": [
+        {
+          "candidate": 0,
+          "mean_mae_mw": 2.3047258013839365,
+          "fit_seconds": 30.833279299986316
+        },
+        {
+          "candidate": 1,
+          "mean_mae_mw": 2.443799143087154,
+          "fit_seconds": 267.9904083000147
+        }
+      ]
+    }
+  }
+}

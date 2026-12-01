@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Mosman 132_11kV",
+  "station_index": 20,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.04165100000682287,
+  "fit_process_cpu_seconds": 0.03125,
+  "single_issue_inference_seconds": 0.03858420002507046,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17687,
+  "artifact": "models\\arima\\s20.json",
+  "artifact_sha256": "aea543ae5eb7342d992df2d71db488d18070e5c53165da7dce14c784ebf1d0c0",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165235,
+  "span_steps": 175391,
+  "fit_tuples": 165173,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

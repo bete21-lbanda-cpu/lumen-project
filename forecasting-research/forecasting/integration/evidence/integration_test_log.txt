@@ -1,0 +1,17 @@
+MAX_REFERENCE_DIFFERENCE_MW 5.684341886080802e-14
+PASSED_UNITTEST_COUNT 9
+CLI_JSON_AND_ISOLATED_DEPENDENCIES_VERIFIED
+test_01_load_every_family_and_reference_at_two_issues (test_integration.TestIntegration.test_01_load_every_family_and_reference_at_two_issues) ... ok
+test_02_expected_models_all_horizons_time_alignment_and_schema (test_integration.TestIntegration.test_02_expected_models_all_horizons_time_alignment_and_schema) ... ok
+test_03_statistical_state_uses_post_endpoint_readings (test_integration.TestIntegration.test_03_statistical_state_uses_post_endpoint_readings) ... ok
+test_04_missing_readings_eligible_station_only_and_no_partial_total (test_integration.TestIntegration.test_04_missing_readings_eligible_station_only_and_no_partial_total) ... ok
+test_05_verified_boundary_of_168_observations (test_integration.TestIntegration.test_05_verified_boundary_of_168_observations) ... ok
+test_06_labeled_fallback_requires_complete_alternative (test_integration.TestIntegration.test_06_labeled_fallback_requires_complete_alternative) ... ok
+test_07_input_contract_and_missing_state_replay (test_integration.TestIntegration.test_07_input_contract_and_missing_state_replay) ... ok
+test_08_adapter_roundtrip_reversed_columns_and_archived_issue (test_integration.TestIntegration.test_08_adapter_roundtrip_reversed_columns_and_archived_issue) ... ok
+test_09_registry_hashes_reject_tampering (test_integration.TestIntegration.test_09_registry_hashes_reject_tampering) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 46.902s
+
+OK

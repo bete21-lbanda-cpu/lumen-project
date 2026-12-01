@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Bankstown 132_11kV",
+  "station_index": 1,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.045130399987101555,
+  "fit_process_cpu_seconds": 0.046875,
+  "single_issue_inference_seconds": 0.03822509999736212,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17058,
+  "artifact": "models\\arima\\s01.json",
+  "artifact_sha256": "e994148d413179336ca59a346fef5ca478c2bfb5055b7495be6657774de73db2",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 173172,
+  "span_steps": 175391,
+  "fit_tuples": 173125,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

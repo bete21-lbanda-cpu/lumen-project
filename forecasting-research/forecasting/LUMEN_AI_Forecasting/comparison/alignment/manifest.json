@@ -1,0 +1,64 @@
+{
+  "horizons": [
+    {
+      "horizon": 4,
+      "origins": 366,
+      "shape": [
+        366,
+        4,
+        31
+      ],
+      "mask_file": "axes_masks_h4.npz",
+      "ai_only_common_counts": {
+        "observed_points": 44196,
+        "complete_observed_curves": 44128,
+        "complete_quality_curves": 44128
+      }
+    },
+    {
+      "horizon": 96,
+      "origins": 365,
+      "shape": [
+        365,
+        96,
+        31
+      ],
+      "mask_file": "axes_masks_h96.npz",
+      "ai_only_common_counts": {
+        "observed_points": 1057405,
+        "complete_observed_curves": 1024320,
+        "complete_quality_curves": 1024320
+      }
+    },
+    {
+      "horizon": 672,
+      "origins": 359,
+      "shape": [
+        359,
+        672,
+        31
+      ],
+      "mask_file": "axes_masks_h672.npz",
+      "ai_only_common_counts": {
+        "observed_points": 7291267,
+        "complete_observed_curves": 6012384,
+        "complete_quality_curves": 6012384
+      }
+    }
+  ],
+  "ai_families": [
+    "extra_trees",
+    "random_forest",
+    "xgboost",
+    "lstm",
+    "transformer"
+  ],
+  "statistical_families": [
+    "ets",
+    "arima",
+    "sarima",
+    "sarimax",
+    "prophet"
+  ],
+  "status": "aligned_ai_evidence_awaiting_five_statistical_paths"
+}

@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Pennant Hills 132_11kV",
+  "station_index": 24,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.042642899992642924,
+  "fit_process_cpu_seconds": 0.046875,
+  "single_issue_inference_seconds": 0.04171109999879263,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17725,
+  "artifact": "models\\arima\\s24.json",
+  "artifact_sha256": "6f0a95e9b0186535c291639c692381927f2eed3d725b0c6b12443cbc85dec775",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165606,
+  "span_steps": 175391,
+  "fit_tuples": 165540,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

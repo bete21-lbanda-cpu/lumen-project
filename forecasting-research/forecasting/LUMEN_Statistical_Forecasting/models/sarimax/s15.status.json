@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Mascot 33_11kV",
+  "station_index": 15,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 11
+    }
+  ],
+  "fitting_seconds": 1.05053940002108,
+  "fit_process_cpu_seconds": 1.046875,
+  "single_issue_inference_seconds": 0.19649060000665486,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 18046,
+  "artifact": "models\\sarimax\\s15.json",
+  "artifact_sha256": "a8d2a206a3bfe2ee138d1065da4bdbdffa7397c27509c8a5d97a123801b76d02",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165185,
+  "span_steps": 175391,
+  "fit_tuples": 163056,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

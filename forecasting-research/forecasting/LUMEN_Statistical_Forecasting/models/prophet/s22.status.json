@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "North Sydney 132_11kV",
+  "station_index": 22,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 133,
+      "budget": 500,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.132443600014085,
+  "fit_process_cpu_seconds": 0.90625,
+  "single_issue_inference_seconds": 0.356721899996046,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25045,
+  "artifact": "models\\prophet\\s22.json",
+  "artifact_sha256": "1578870bc433720c064a20ba96aa6fd668d8a84d7e2ec117df62b430931d7c31",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 161948,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

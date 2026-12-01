@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Narrabeen 33_11kV",
+  "station_index": 21,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 9
+    }
+  ],
+  "fitting_seconds": 0.8785690999939106,
+  "fit_process_cpu_seconds": 0.859375,
+  "single_issue_inference_seconds": 0.21232859999872744,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17634,
+  "artifact": "models\\sarimax\\s21.json",
+  "artifact_sha256": "fd01a7959c4e47f68871cf592fdd7f84dae01914e987054e08320037c925f984",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 163171,
+  "span_steps": 175391,
+  "fit_tuples": 160899,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

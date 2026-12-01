@@ -1,0 +1,5 @@
+final extra_trees 105.7
+final random_forest 102.52
+final xgboost 9.95
+final lstm 30.34
+final transformer 42.42

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\tests\check_integrity.py", line 44, in <module>
+    main()
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\tests\check_integrity.py", line 32, in main
+    exact(before,after,f'{family} no future demand effect')
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_Statistical_Forecasting\src\common.py", line 56, in exact
+    raise ValueError('Canonical alignment failed: '+name)
+ValueError: Canonical alignment failed: sarimax no future demand effect

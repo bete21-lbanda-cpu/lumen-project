@@ -1,0 +1,16 @@
+{'development': {'start': '2019-05-01 00:15:00', 'end': '2024-04-30 23:45:00', 'shape': [175391, 31], 'missing': 171364, 'negative': 22, 'duplicate_timestamps': 0, 'missing_timestamps': 0}}
+pilot 2023-09-30 23:45 extra_trees_0 15.15
+pilot 2023-09-30 23:45 random_forest_0 9.01
+pilot 2023-09-30 23:45 xgboost_0 4.23
+pilot 2023-09-30 23:45 lstm_0 14.06
+pilot 2023-09-30 23:45 transformer_0 9.98
+validation 2023-06-30 23:45 extra_trees_0 48.4
+validation 2023-06-30 23:45 extra_trees_1 97.63
+validation 2023-06-30 23:45 random_forest_0 43.63
+validation 2023-06-30 23:45 random_forest_1 112.31
+validation 2023-06-30 23:45 xgboost_0 8.21
+validation 2023-06-30 23:45 xgboost_1 10.78
+validation 2023-06-30 23:45 lstm_0 15.74
+validation 2023-06-30 23:45 lstm_1 74.91
+validation 2023-06-30 23:45 transformer_0 30.83
+validation 2023-06-30 23:45 transformer_1 267.99

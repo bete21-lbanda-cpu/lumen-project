@@ -1,0 +1,1091 @@
+{
+  "artifacts": [
+    {
+      "family": "ets",
+      "station": "Auburn 33_11kV",
+      "file": "models\\ets\\s00.state.json",
+      "sha256": "14d753023d99b0c2cd51efc9b6f6275addd67f73e4a19845383ea52b214587d1",
+      "max_absolute_difference_mw": 5.329070518200751e-15
+    },
+    {
+      "family": "ets",
+      "station": "Bankstown 132_11kV",
+      "file": "models\\ets\\s01.state.json",
+      "sha256": "a292cac2282fb0afd1fa8b7745ef4429d77d319b893f5e7769d02a5bca3c6463",
+      "max_absolute_difference_mw": 2.1316282072803006e-14
+    },
+    {
+      "family": "ets",
+      "station": "Blakehurst 33_11kV",
+      "file": "models\\ets\\s02.state.json",
+      "sha256": "776e5718688ec7b281a0b36d495d3be8bb945fdfda5226c11cec6d084c260195",
+      "max_absolute_difference_mw": 6.217248937900877e-15
+    },
+    {
+      "family": "ets",
+      "station": "Campsie 33_11kV",
+      "file": "models\\ets\\s03.state.json",
+      "sha256": "6b82f4c83c874c7acc2afa8b00c0934ee0d01c37c63e4708be6dba64c864968f",
+      "max_absolute_difference_mw": 2.842170943040401e-14
+    },
+    {
+      "family": "ets",
+      "station": "Castle Cove 132_11kV",
+      "file": "models\\ets\\s04.state.json",
+      "sha256": "86a1ae71d9afcbee31726eb1f11806bd4f435091ad0ce5104b508c5be083509a",
+      "max_absolute_difference_mw": 1.7763568394002505e-14
+    },
+    {
+      "family": "ets",
+      "station": "City South 132_11kV",
+      "file": "models\\ets\\s05.state.json",
+      "sha256": "e55b9993085ff8ca019868c67150891385767705b6c444d1094bac6260272c01",
+      "max_absolute_difference_mw": 5.684341886080802e-14
+    },
+    {
+      "family": "ets",
+      "station": "Clovelly 132_11kV",
+      "file": "models\\ets\\s06.state.json",
+      "sha256": "ebe813e96c55cbffb616fa72a54f5b4aa74bdead55c317f3c3d973d69cf64ece",
+      "max_absolute_difference_mw": 2.1316282072803006e-14
+    },
+    {
+      "family": "ets",
+      "station": "Cronulla 132_11kV",
+      "file": "models\\ets\\s07.state.json",
+      "sha256": "4cec5a369d69f899d7e0857a7843f3b2a949a372d066d2be2f0c100d23b88b80",
+      "max_absolute_difference_mw": 1.0658141036401503e-14
+    },
+    {
+      "family": "ets",
+      "station": "Crows Nest 132_11kV",
+      "file": "models\\ets\\s08.state.json",
+      "sha256": "433b3f2655e80952f9970d78cfd24c6229145ac1f4858f9b2615b28aa87c529b",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "ets",
+      "station": "Dalley St 132_11kV",
+      "file": "models\\ets\\s09.state.json",
+      "sha256": "0af8d30582580f7a325ec722453171e58c0fea2b95fa0e6653532d49c153f005",
+      "max_absolute_difference_mw": 1.4210854715202004e-14
+    },
+    {
+      "family": "ets",
+      "station": "Dee Why West 33_11kV",
+      "file": "models\\ets\\s10.state.json",
+      "sha256": "64e01a94e069abc30c063a1588ef481de121fb0cee2ca3689f584b63f765e8f5",
+      "max_absolute_difference_mw": 5.329070518200751e-15
+    },
+    {
+      "family": "ets",
+      "station": "Gore Hill 33_11kV",
+      "file": "models\\ets\\s11.state.json",
+      "sha256": "a4c977b96fa17dbfdaa51b2f070e490e5da366c2bc136d08092980b569f813a5",
+      "max_absolute_difference_mw": 1.0658141036401503e-14
+    },
+    {
+      "family": "ets",
+      "station": "Hornsby 132_11kV",
+      "file": "models\\ets\\s12.state.json",
+      "sha256": "fe6767e4e8a7dc70495c6324bd8472a7f8cdb252cedba133cfb7e26c6fa5d581",
+      "max_absolute_difference_mw": 1.4210854715202004e-14
+    },
+    {
+      "family": "ets",
+      "station": "Killarney 33_11kV",
+      "file": "models\\ets\\s13.state.json",
+      "sha256": "519ddac7f8a0705977011614df2bf8dc60285b0ba88346db011b05f466fb8718",
+      "max_absolute_difference_mw": 9.769962616701378e-15
+    },
+    {
+      "family": "ets",
+      "station": "Maroubra 132_11kV",
+      "file": "models\\ets\\s14.state.json",
+      "sha256": "caf17580002eb38e0c640e2e2390547380fc231f73aac40edffb868ad185491b",
+      "max_absolute_difference_mw": 1.4210854715202004e-14
+    },
+    {
+      "family": "ets",
+      "station": "Mascot 33_11kV",
+      "file": "models\\ets\\s15.state.json",
+      "sha256": "20ca34554e32c08bdab8a7509fc5876dda1e585be41cee240752d954aa93da5d",
+      "max_absolute_difference_mw": 2.1316282072803006e-14
+    },
+    {
+      "family": "ets",
+      "station": "Meadowbank 132_11kV",
+      "file": "models\\ets\\s16.state.json",
+      "sha256": "e446b310ff1fbb3ad849fd2d69a968c138440c6c9613bcebf8ad9901ac90fa1f",
+      "max_absolute_difference_mw": 2.4868995751603507e-14
+    },
+    {
+      "family": "ets",
+      "station": "Menai 132_11kV",
+      "file": "models\\ets\\s17.state.json",
+      "sha256": "2eb36aa8cdb38485e77219dc9b2979c849ad106058bb2610334696ebaecea48a",
+      "max_absolute_difference_mw": 1.7763568394002505e-14
+    },
+    {
+      "family": "ets",
+      "station": "Miranda 33_11kV",
+      "file": "models\\ets\\s18.state.json",
+      "sha256": "cb3a070be548c12720fe3e721e036f33c298c0fa6e4b3093154db88a44df8313",
+      "max_absolute_difference_mw": 1.0658141036401503e-14
+    },
+    {
+      "family": "ets",
+      "station": "Mortdale 33_11kV",
+      "file": "models\\ets\\s19.state.json",
+      "sha256": "8cd1e9ac2f4eef6479ec1a6156ad82ed3ba3179eb7810935ee52725dc613f089",
+      "max_absolute_difference_mw": 1.0658141036401503e-14
+    },
+    {
+      "family": "ets",
+      "station": "Mosman 132_11kV",
+      "file": "models\\ets\\s20.state.json",
+      "sha256": "200c0c2c162d4289287d7b9bd6033ac5e900af712194915674e558f2aedc5add",
+      "max_absolute_difference_mw": 1.4210854715202004e-14
+    },
+    {
+      "family": "ets",
+      "station": "Narrabeen 33_11kV",
+      "file": "models\\ets\\s21.state.json",
+      "sha256": "732580aca6c4032efd22fc84c06fd0c1abbf58da32ff99924c8bd6d419eb5344",
+      "max_absolute_difference_mw": 2.6645352591003757e-15
+    },
+    {
+      "family": "ets",
+      "station": "North Sydney 132_11kV",
+      "file": "models\\ets\\s22.state.json",
+      "sha256": "46aedcfdb4e90eb3b6e6c26aff256418c7f0728b53ae0dbffde9e694cb9ea690",
+      "max_absolute_difference_mw": 1.0658141036401503e-14
+    },
+    {
+      "family": "ets",
+      "station": "Paddington 33_11kV",
+      "file": "models\\ets\\s23.state.json",
+      "sha256": "63a8e1fd3bc5dc2101743a69cec213b0a94bdcd4a79da2d1d770f0e0ba479f3d",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "ets",
+      "station": "Pennant Hills 132_11kV",
+      "file": "models\\ets\\s24.state.json",
+      "sha256": "86595c0cc30dba8972ad6fa0718f32da8c48f3553576a0de8515e2fce5ea574a",
+      "max_absolute_difference_mw": 1.7763568394002505e-14
+    },
+    {
+      "family": "ets",
+      "station": "Potts Hill 132_11kV",
+      "file": "models\\ets\\s25.state.json",
+      "sha256": "e8139e54385239027d58695497d50c7cad584c12bb3b801afb2ddcd6009e10a5",
+      "max_absolute_difference_mw": 1.7763568394002505e-14
+    },
+    {
+      "family": "ets",
+      "station": "Pymble 33_11kV",
+      "file": "models\\ets\\s26.state.json",
+      "sha256": "6f67c7cc4f8b963857dedf704a080094e40e6857f0acf83101178ebe61d617e6",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "ets",
+      "station": "Revesby 132_11kV",
+      "file": "models\\ets\\s27.state.json",
+      "sha256": "69c42f8076cb9adb0eb3f219c5c43096afa579074f4992d27994b47f8cfe8879",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "ets",
+      "station": "Rose Bay 132_11kV",
+      "file": "models\\ets\\s28.state.json",
+      "sha256": "b5a69098c02716e8e922a6367bbf3bfbf8640a278a51937273d6d16eb1327afc",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "ets",
+      "station": "Strathfield South 132_11kV",
+      "file": "models\\ets\\s29.state.json",
+      "sha256": "3d3b58d5a8af96d522e91f88dafa7203e67d80caf3c1e997f2654acc86081ac9",
+      "max_absolute_difference_mw": 8.881784197001252e-15
+    },
+    {
+      "family": "ets",
+      "station": "Waverley 132_11kV",
+      "file": "models\\ets\\s30.state.json",
+      "sha256": "a4a0a2091a68d51c7d342311175d47b2a96e916726b027301449834a1b4d4622",
+      "max_absolute_difference_mw": 1.4210854715202004e-14
+    },
+    {
+      "family": "arima",
+      "station": "Auburn 33_11kV",
+      "file": "models\\arima\\s00.state.json",
+      "sha256": "c44eba461d7d0d72ae6efd77ff8283e43c22844bafa5e5d646eaa8e018c8963d",
+      "max_absolute_difference_mw": 1.7763568394002505e-15
+    },
+    {
+      "family": "arima",
+      "station": "Bankstown 132_11kV",
+      "file": "models\\arima\\s01.state.json",
+      "sha256": "c7889182c3e4e95fa3eb491fb56676cceaf6d180506fb221aef7d20fe1e174d5",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Blakehurst 33_11kV",
+      "file": "models\\arima\\s02.state.json",
+      "sha256": "601692c27dc6b259ecdfbf7c9957088329a9d00b33ab4f7c50f105099d37d5cf",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Campsie 33_11kV",
+      "file": "models\\arima\\s03.state.json",
+      "sha256": "6823516064c22effcdf2f29c0b5a93d7a076808c7694432bca0e5f6bcc45d9d5",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Castle Cove 132_11kV",
+      "file": "models\\arima\\s04.state.json",
+      "sha256": "e75329e19ab2ae41fbeaea970ae64804546608ea0b5dc077e16cb4eb48c4107b",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "arima",
+      "station": "City South 132_11kV",
+      "file": "models\\arima\\s05.state.json",
+      "sha256": "99cf1832d13842af0e19f0f1d0e618c69fda98f912d12053db6b66a5f6b4f685",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "arima",
+      "station": "Clovelly 132_11kV",
+      "file": "models\\arima\\s06.state.json",
+      "sha256": "fb1a0adae8c919048049bccf4654165d87cb8a90b5b65867793c062cc31fb865",
+      "max_absolute_difference_mw": 8.881784197001252e-15
+    },
+    {
+      "family": "arima",
+      "station": "Cronulla 132_11kV",
+      "file": "models\\arima\\s07.state.json",
+      "sha256": "4fd64aa0d1ae0410869ede3259767517775e56816f2bb2118b874d50c4ecfcfb",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "arima",
+      "station": "Crows Nest 132_11kV",
+      "file": "models\\arima\\s08.state.json",
+      "sha256": "223ddd9dd348463a49a3d300802dadb597339c3f24f4b5d832b57b4357ff5831",
+      "max_absolute_difference_mw": 5.329070518200751e-15
+    },
+    {
+      "family": "arima",
+      "station": "Dalley St 132_11kV",
+      "file": "models\\arima\\s09.state.json",
+      "sha256": "d6edd693c8313a73ccc950df9b223eccc8ad0f22e07a4c67a214b24697491eaf",
+      "max_absolute_difference_mw": 1.3322676295501878e-15
+    },
+    {
+      "family": "arima",
+      "station": "Dee Why West 33_11kV",
+      "file": "models\\arima\\s10.state.json",
+      "sha256": "ecf158a8d2492b06865e7716e78afe6c8b900f492d323d652890ade8c7845d11",
+      "max_absolute_difference_mw": 1.7763568394002505e-15
+    },
+    {
+      "family": "arima",
+      "station": "Gore Hill 33_11kV",
+      "file": "models\\arima\\s11.state.json",
+      "sha256": "ef043a9fdfb1bb8946eabc8847b3e63fe7077a653e1788979b7c0fc5b24e2eaf",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Hornsby 132_11kV",
+      "file": "models\\arima\\s12.state.json",
+      "sha256": "e8df04473c3395224b8c79182a4312a8facb6bb760cf548a32da8fab5ef4dc5d",
+      "max_absolute_difference_mw": 1.0658141036401503e-14
+    },
+    {
+      "family": "arima",
+      "station": "Killarney 33_11kV",
+      "file": "models\\arima\\s13.state.json",
+      "sha256": "79585b05867be751fd33a015e17d66d95a7addd595829efea175c36bdd44661a",
+      "max_absolute_difference_mw": 1.7763568394002505e-15
+    },
+    {
+      "family": "arima",
+      "station": "Maroubra 132_11kV",
+      "file": "models\\arima\\s14.state.json",
+      "sha256": "97f4d0332cd3a77f3a7f8cf4a3700eaefd35595d1215bae7f768e3cf51668d99",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "arima",
+      "station": "Mascot 33_11kV",
+      "file": "models\\arima\\s15.state.json",
+      "sha256": "b017c50cbbe6241b2fd573f2cf5bc97342e209b755cae4a999e03374021c66f7",
+      "max_absolute_difference_mw": 5.329070518200751e-15
+    },
+    {
+      "family": "arima",
+      "station": "Meadowbank 132_11kV",
+      "file": "models\\arima\\s16.state.json",
+      "sha256": "54ffdddb2665a5c3be3297f16d217eee733e59e0e9724fbbe421e85f2c7b9b2f",
+      "max_absolute_difference_mw": 1.0658141036401503e-14
+    },
+    {
+      "family": "arima",
+      "station": "Menai 132_11kV",
+      "file": "models\\arima\\s17.state.json",
+      "sha256": "70a98b143f361dbed07fee7809ecc0e7813b25f5fed5075bdef0f101badbb918",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Miranda 33_11kV",
+      "file": "models\\arima\\s18.state.json",
+      "sha256": "7095a87d4ecd6d05e6a3caa690755ab06a9f1ac2698b94b00f3d8433bc16327a",
+      "max_absolute_difference_mw": 1.7763568394002505e-15
+    },
+    {
+      "family": "arima",
+      "station": "Mortdale 33_11kV",
+      "file": "models\\arima\\s19.state.json",
+      "sha256": "b1f4606d639eefa543d400f3b39f185374c232ee2af98d58418d0e81ca22da84",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Mosman 132_11kV",
+      "file": "models\\arima\\s20.state.json",
+      "sha256": "505b8a6fdf7af8d8f909f489dbb611423c142699b4634dcdf94fd7a38e790703",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Narrabeen 33_11kV",
+      "file": "models\\arima\\s21.state.json",
+      "sha256": "2a595607565631bce07c10af92049b3f23e48a7642d2b75c5a1ec41dc989c2b7",
+      "max_absolute_difference_mw": 1.7763568394002505e-15
+    },
+    {
+      "family": "arima",
+      "station": "North Sydney 132_11kV",
+      "file": "models\\arima\\s22.state.json",
+      "sha256": "ced2e75630ff78adadbb875e1dd71c8123f827998d1e9fc628d605ae3983ed42",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "arima",
+      "station": "Paddington 33_11kV",
+      "file": "models\\arima\\s23.state.json",
+      "sha256": "ba0a0ee78d50ab9fa63dd826e3e01987204e409bb9b317f78dc2379860952c28",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Pennant Hills 132_11kV",
+      "file": "models\\arima\\s24.state.json",
+      "sha256": "76265dc871a469eef9cb289b6fe1141f6aebcbc49ee3d9065115ca4392d69a83",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Potts Hill 132_11kV",
+      "file": "models\\arima\\s25.state.json",
+      "sha256": "2b67d20e17fdbf8cd269456b01e7f0d39c894112bcc05f651ca26163bf20c4af",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "arima",
+      "station": "Pymble 33_11kV",
+      "file": "models\\arima\\s26.state.json",
+      "sha256": "77289b3387c9ab0ab6c401972d18ecb9551af3828e8af817f8a4c90bc985264d",
+      "max_absolute_difference_mw": 5.329070518200751e-15
+    },
+    {
+      "family": "arima",
+      "station": "Revesby 132_11kV",
+      "file": "models\\arima\\s27.state.json",
+      "sha256": "3b7c54c3da69806da34c9c2eff164080d0fefbf9660b32c40f92a7ecd509e857",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Rose Bay 132_11kV",
+      "file": "models\\arima\\s28.state.json",
+      "sha256": "306719b856811f021a60e4fe1a4056103c78fd11dcc26b280b90618de871d394",
+      "max_absolute_difference_mw": 5.329070518200751e-15
+    },
+    {
+      "family": "arima",
+      "station": "Strathfield South 132_11kV",
+      "file": "models\\arima\\s29.state.json",
+      "sha256": "f924431e9479a3ffeb8b22cf6f9a3cc17fb149be1fdad439c3d4828311316698",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "arima",
+      "station": "Waverley 132_11kV",
+      "file": "models\\arima\\s30.state.json",
+      "sha256": "de60cf2fe7761ca5c60b621bc520ad067568a1a96042c19b6ce1747d46a24447",
+      "max_absolute_difference_mw": 5.329070518200751e-15
+    },
+    {
+      "family": "sarima",
+      "station": "Auburn 33_11kV",
+      "file": "models\\sarima\\s00.state.json",
+      "sha256": "5bf71611cdd906bcbc71109b47d838271c9e553805806575a181146b68a718eb",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Bankstown 132_11kV",
+      "file": "models\\sarima\\s01.state.json",
+      "sha256": "d12887668b3780a5bd366588c95171b780dcea0d8eccc1ae9ecc4f32a0f9ac06",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Blakehurst 33_11kV",
+      "file": "models\\sarima\\s02.state.json",
+      "sha256": "894e6158e677eca5a7b6bde0da53d09b3115fba1052b57994f6984b567a7befa",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Campsie 33_11kV",
+      "file": "models\\sarima\\s03.state.json",
+      "sha256": "698b2445f5545fde02f014dd48677761998c340754a66df12a571460f3a9083f",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Castle Cove 132_11kV",
+      "file": "models\\sarima\\s04.state.json",
+      "sha256": "a6581ce15095e8b29dfac987e7a179b54642d91492c27fa13c8abb4335b97985",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "City South 132_11kV",
+      "file": "models\\sarima\\s05.state.json",
+      "sha256": "66350aefca18ed665828c5be9d11235822e379139a756e0d69f5e35a67b940de",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Clovelly 132_11kV",
+      "file": "models\\sarima\\s06.state.json",
+      "sha256": "b45be73302123133668805ddb5d6f20c78fffb93b790ec789d12983da957d22c",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Cronulla 132_11kV",
+      "file": "models\\sarima\\s07.state.json",
+      "sha256": "1bbd8e926f819f2c1356d9461aa8c46b497f30c9b5faa2caf7ba37212d43a1f7",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Crows Nest 132_11kV",
+      "file": "models\\sarima\\s08.state.json",
+      "sha256": "4086337a9b5a01837d85900c4e4148a14a31ca38cb075c3184eb3e3001c3ea5c",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Dalley St 132_11kV",
+      "file": "models\\sarima\\s09.state.json",
+      "sha256": "ee8ad6724aa8a65a7a52a4373433fd0754e411d6f99ca09caf1a6e10702679f5",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Dee Why West 33_11kV",
+      "file": "models\\sarima\\s10.state.json",
+      "sha256": "3eda24406eb193bcb6f31c38adf04be6b776c815f8eab35d842f548bb7a2b12c",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Gore Hill 33_11kV",
+      "file": "models\\sarima\\s11.state.json",
+      "sha256": "e0eb657b3d57de4a3a4539c1dd6ffe08221729e51e93bc5cf9da3040b6aa7b29",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Hornsby 132_11kV",
+      "file": "models\\sarima\\s12.state.json",
+      "sha256": "3b389e5289ef6b7f695aae3744a9b5a5bf8d581c5cdeebcebd3f1e99431befbf",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Killarney 33_11kV",
+      "file": "models\\sarima\\s13.state.json",
+      "sha256": "2bbeb835ee70a68ad425d50ac9d23182142504c20662d33b0b7d55867a90f890",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Maroubra 132_11kV",
+      "file": "models\\sarima\\s14.state.json",
+      "sha256": "c942e6eb345a701917ed256d0ce3f11d4436d796d025184a325a11dee96a44ab",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Mascot 33_11kV",
+      "file": "models\\sarima\\s15.state.json",
+      "sha256": "10471f675f94e18567b6c653859a093256112d40553b83c16fc56ef9aee2c291",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Meadowbank 132_11kV",
+      "file": "models\\sarima\\s16.state.json",
+      "sha256": "9ec9a1243443cc7c55077e9a956d61e953b203a020ab529a942daf089fed93d0",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Menai 132_11kV",
+      "file": "models\\sarima\\s17.state.json",
+      "sha256": "93a69b50552a63e09173e033011dd514d3a6da3561986630539dc28eaf46f1bb",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Miranda 33_11kV",
+      "file": "models\\sarima\\s18.state.json",
+      "sha256": "21a9e5a1839a01957f401182ed0b7dd102ec491ed97d084483c0a1ada0c2db2c",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Mortdale 33_11kV",
+      "file": "models\\sarima\\s19.state.json",
+      "sha256": "20af59675df80c615f0beed17c590c3d4287783bfc4919d7ca16c9f9a392ca98",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Mosman 132_11kV",
+      "file": "models\\sarima\\s20.state.json",
+      "sha256": "f9f029a6261cc51c4f1fab442aa5575f6e335a9e607ba70bb2fc2793e153a7b3",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Narrabeen 33_11kV",
+      "file": "models\\sarima\\s21.state.json",
+      "sha256": "c4190098e9cf8229e0ea51c1cdbc6aaddeeb7e6d9f5a9b1fe734ff5ea9a5f3f8",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "North Sydney 132_11kV",
+      "file": "models\\sarima\\s22.state.json",
+      "sha256": "ff93339ebf5dfcf488ae89ae897bf72f85cba72680555682d36ebfe294c80d79",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Paddington 33_11kV",
+      "file": "models\\sarima\\s23.state.json",
+      "sha256": "63a7d3d0af7a3d0a1fa4f9f6a330392b8d38cb8617235a99247e4d810279bfdb",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Pennant Hills 132_11kV",
+      "file": "models\\sarima\\s24.state.json",
+      "sha256": "af52040252c44997de0797b6b7093614dde35503c661b4b3fa935dfa21633584",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Potts Hill 132_11kV",
+      "file": "models\\sarima\\s25.state.json",
+      "sha256": "dc4404c4f9f6924a114a186b109c99b6ca805a09b7801254caad622373a28ef2",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Pymble 33_11kV",
+      "file": "models\\sarima\\s26.state.json",
+      "sha256": "80dd1a677a369adb15c46a86957bd7751587f3d4089fa3eb479513aed23f45aa",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Revesby 132_11kV",
+      "file": "models\\sarima\\s27.state.json",
+      "sha256": "7e44c267bc2dc6d2760ebafb96e5bae568401ae2808bd975608dbd48096e94c9",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Rose Bay 132_11kV",
+      "file": "models\\sarima\\s28.state.json",
+      "sha256": "cc2e10ae075fe1b0c71a56ef6e6f3f3851aa580ca79ad2732b86be54fddc427e",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Strathfield South 132_11kV",
+      "file": "models\\sarima\\s29.state.json",
+      "sha256": "3568cb9b6cf14ff0a2ad1a0066124666fd35ee3b25c1c0a0b32a51bccfc75eea",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarima",
+      "station": "Waverley 132_11kV",
+      "file": "models\\sarima\\s30.state.json",
+      "sha256": "02f702730e66cc30dce1a7dc3680205cb97e05be79ba20bf20715be280e56fcf",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "sarimax",
+      "station": "Auburn 33_11kV",
+      "file": "models\\sarimax\\s00.state.json",
+      "sha256": "e261b5c679fbd403cf9ee02ff1c63b15a5a57a0ef5f645277c70e4b644d8bef3",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Bankstown 132_11kV",
+      "file": "models\\sarimax\\s01.state.json",
+      "sha256": "064bd1d0b880b09f5128471e16d550b2df5902d9f4e63c4185971fd45b0c908a",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Blakehurst 33_11kV",
+      "file": "models\\sarimax\\s02.state.json",
+      "sha256": "d84e02e86e586255515699086355b04aab83f96887992c7947a07169ba8f8027",
+      "max_absolute_difference_mw": 1.7763568394002505e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Campsie 33_11kV",
+      "file": "models\\sarimax\\s03.state.json",
+      "sha256": "ef4bc208f953b380e4b0d38cd3f6bf46c20ca220532af46bb88a5caab00797ab",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Castle Cove 132_11kV",
+      "file": "models\\sarimax\\s04.state.json",
+      "sha256": "225a9b597c5b80348f491c7f132f592f076db6db3545c82f20aad4f6b9c7cbf3",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "City South 132_11kV",
+      "file": "models\\sarimax\\s05.state.json",
+      "sha256": "0a2bafd4728e9c214d35cbd60b3a64bbbcb1f110b7815026dfcadb1d394fd53f",
+      "max_absolute_difference_mw": 1.4210854715202004e-14
+    },
+    {
+      "family": "sarimax",
+      "station": "Clovelly 132_11kV",
+      "file": "models\\sarimax\\s06.state.json",
+      "sha256": "05a7ba47ff99ceba643d8780a68d7dd79b70afae2c86766168a87c847b418708",
+      "max_absolute_difference_mw": 1.0658141036401503e-14
+    },
+    {
+      "family": "sarimax",
+      "station": "Cronulla 132_11kV",
+      "file": "models\\sarimax\\s07.state.json",
+      "sha256": "dcd91b1090dff60b5e4449adb50f80ba0ec239c24cf7b755a5bd30e5a0232da4",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Crows Nest 132_11kV",
+      "file": "models\\sarimax\\s08.state.json",
+      "sha256": "44a9972d4a5d254e9e1c5d56b5a1e857691ca0ca9da32f61782eb26132437ad2",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Dalley St 132_11kV",
+      "file": "models\\sarimax\\s09.state.json",
+      "sha256": "0b4f70b4d02c3ccbb96717f0573f92451a001141fb96336381c404fcfc3382ca",
+      "max_absolute_difference_mw": 3.375077994860476e-14
+    },
+    {
+      "family": "sarimax",
+      "station": "Dee Why West 33_11kV",
+      "file": "models\\sarimax\\s10.state.json",
+      "sha256": "9198b4d24dae911da786f701124dcec99ec6ef3da086ce3b1246861a6a5a900c",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Gore Hill 33_11kV",
+      "file": "models\\sarimax\\s11.state.json",
+      "sha256": "efe6593210b29abcb6843bdf0e7837d79ff03b2f1315344389000d4516854a19",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Hornsby 132_11kV",
+      "file": "models\\sarimax\\s12.state.json",
+      "sha256": "d5b9d74df3e12f6805265f0abe1a113f57d626c34cc2cabdf020b59e58a1c834",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Killarney 33_11kV",
+      "file": "models\\sarimax\\s13.state.json",
+      "sha256": "3b1636aec09a19193c744d73a6718c381cb199138a278f2bb89ca2fb5a067a26",
+      "max_absolute_difference_mw": 1.7763568394002505e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Maroubra 132_11kV",
+      "file": "models\\sarimax\\s14.state.json",
+      "sha256": "d41e9acbd593536d06604349743d9aa173409fe074af2174a2060d96817f7f1e",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Mascot 33_11kV",
+      "file": "models\\sarimax\\s15.state.json",
+      "sha256": "05630b865d2054d6b0007fa53de290f678e8c57891b52237c1d1120d770764cc",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Meadowbank 132_11kV",
+      "file": "models\\sarimax\\s16.state.json",
+      "sha256": "989992a317f313639721390f3bf3bcc050588abf6edb974decac7ad6e23cf581",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Menai 132_11kV",
+      "file": "models\\sarimax\\s17.state.json",
+      "sha256": "19494a5abdccf177a0beecf11b1711614ec1d8d4b817386378d2e454c58a9311",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Miranda 33_11kV",
+      "file": "models\\sarimax\\s18.state.json",
+      "sha256": "17d91768542deaedfdecaa8b7aad70cfaf86653c242e0e2cb2e5dce04828cf72",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Mortdale 33_11kV",
+      "file": "models\\sarimax\\s19.state.json",
+      "sha256": "62e795d22e5072fadec0ef369c214b59074392b5ea68709e4b5124d7aa37da3d",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Mosman 132_11kV",
+      "file": "models\\sarimax\\s20.state.json",
+      "sha256": "53c58612bf582f23b7909343180c51b2f1155c8e0a0366bee6ab44af24bdff75",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Narrabeen 33_11kV",
+      "file": "models\\sarimax\\s21.state.json",
+      "sha256": "b4ab79fcbdd6325723cf7cbf9dd4dceb1c5bf5fac56464863475942f9b6da1e7",
+      "max_absolute_difference_mw": 1.7763568394002505e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "North Sydney 132_11kV",
+      "file": "models\\sarimax\\s22.state.json",
+      "sha256": "7d93381be36681863e6e187633986c8a7ce6f8893e677806faf3e98059dbdc73",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Paddington 33_11kV",
+      "file": "models\\sarimax\\s23.state.json",
+      "sha256": "c3639040455c13181d430becb8776d970cf7e22dce4cd60d8dec8944716f1aba",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Pennant Hills 132_11kV",
+      "file": "models\\sarimax\\s24.state.json",
+      "sha256": "8838a4ccf486cf205c5a536e312387a23acf41c5469a2b04eba1c8134c842414",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Potts Hill 132_11kV",
+      "file": "models\\sarimax\\s25.state.json",
+      "sha256": "6dc5e29376f9e9e786644b3dac658396d5dc29da1dd1f6bbf75a9602fe04f2d6",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Pymble 33_11kV",
+      "file": "models\\sarimax\\s26.state.json",
+      "sha256": "c7acd5f8972a88cf30f9bd7de9503d4b7bb8f33e0b3ec5a353205450da39bdcc",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Revesby 132_11kV",
+      "file": "models\\sarimax\\s27.state.json",
+      "sha256": "ab312467fb19c95c91c3713dfce1678fb7b0df608180c3685ba86120c397ac9d",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Rose Bay 132_11kV",
+      "file": "models\\sarimax\\s28.state.json",
+      "sha256": "1454461959a0c5dc2078d2ec890daa82645047687e33db7c3cfe6b1f37336f81",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Strathfield South 132_11kV",
+      "file": "models\\sarimax\\s29.state.json",
+      "sha256": "3a7eb0802e081f4b73b1bf56ca05ea20acc89941d0d5e926487081fd9fbd6034",
+      "max_absolute_difference_mw": 3.552713678800501e-15
+    },
+    {
+      "family": "sarimax",
+      "station": "Waverley 132_11kV",
+      "file": "models\\sarimax\\s30.state.json",
+      "sha256": "cfcb13a46d1b3e7c2982a0a7d4fb229d458adb676d15b6d21d9bf4d46c505ddf",
+      "max_absolute_difference_mw": 7.105427357601002e-15
+    },
+    {
+      "family": "prophet",
+      "station": "Auburn 33_11kV",
+      "file": "models\\prophet\\s00.state.json",
+      "sha256": "2ae816c3419bb73ce467f1585301324613f911ea52b3468b4d6a7411980300de",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Bankstown 132_11kV",
+      "file": "models\\prophet\\s01.state.json",
+      "sha256": "05c216596f2e72ee78717ef3aa6685dc3fd920087e00b9729886f0af31ba1e72",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Blakehurst 33_11kV",
+      "file": "models\\prophet\\s02.state.json",
+      "sha256": "deb5898284e9ddaa81386a4130025808455405bd6f75e4d0760d7f58cfe1d760",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Campsie 33_11kV",
+      "file": "models\\prophet\\s03.state.json",
+      "sha256": "0bb57f5460d7a2c8e7328af7885e4aec0bcccdb7bdf7b425102099834ce918c2",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Castle Cove 132_11kV",
+      "file": "models\\prophet\\s04.state.json",
+      "sha256": "74791cf74420eb09f86cc33d51ace35c67ae62408b71188d2291eeee78e041c1",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "City South 132_11kV",
+      "file": "models\\prophet\\s05.state.json",
+      "sha256": "b95ccbe2678d417a2f36a74d81c2b42c96cbf4a6ce093d075395078497d0c49e",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Clovelly 132_11kV",
+      "file": "models\\prophet\\s06.state.json",
+      "sha256": "7d447a6e76f86b0c2a3cb2cc2a338ab3d7e7c6dcf1b8b715841a5ef14b4f88fe",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Cronulla 132_11kV",
+      "file": "models\\prophet\\s07.state.json",
+      "sha256": "1f32998271b60f59a7cd55e0552d3e2f6ad1eef08684fbd7c4ca6fb20162bcec",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Crows Nest 132_11kV",
+      "file": "models\\prophet\\s08.state.json",
+      "sha256": "7edbc1713b6f645e9622376dc0127993c0ff6670c7f69bc83f631dcc209a8a36",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Dalley St 132_11kV",
+      "file": "models\\prophet\\s09.state.json",
+      "sha256": "b9bcb526a0029d549878336c21dd8f932f761da2957602ec8873f44df60280c6",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Dee Why West 33_11kV",
+      "file": "models\\prophet\\s10.state.json",
+      "sha256": "126257b19a3a135de5fc9a8be0c2a176db682c24a0b3ea9ee8d92756e27e2288",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Gore Hill 33_11kV",
+      "file": "models\\prophet\\s11.state.json",
+      "sha256": "8292718037da1178747f998a3b7a545df3179b685867c60d4292fb6d17135c14",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Hornsby 132_11kV",
+      "file": "models\\prophet\\s12.state.json",
+      "sha256": "fe7658cc7760648c6506e7a5c431459e4b6dfce9362bceb7d47ae893dcac04b8",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Killarney 33_11kV",
+      "file": "models\\prophet\\s13.state.json",
+      "sha256": "125c41a69b7d68ac5570f89a4664dba9d34b81306b105d2266165239e0655e92",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Maroubra 132_11kV",
+      "file": "models\\prophet\\s14.state.json",
+      "sha256": "5b1b666e9bdf06834ff12d1e894e34d5dca92d9908ee7caebe14d40401289f46",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Mascot 33_11kV",
+      "file": "models\\prophet\\s15.state.json",
+      "sha256": "cdbaf4ea3e164e948062f1dbb5785faa2356a6bc03f377c1c8d9703b36e7238c",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Meadowbank 132_11kV",
+      "file": "models\\prophet\\s16.state.json",
+      "sha256": "b9e29936a885f0fa2bb0a64faadaf2f475a84c67deabd69bac7293764b1aef5f",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Menai 132_11kV",
+      "file": "models\\prophet\\s17.state.json",
+      "sha256": "a85a7e59b7749012b86a5612ab006ace676082d760df16267760dd4192867b20",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Miranda 33_11kV",
+      "file": "models\\prophet\\s18.state.json",
+      "sha256": "a8b1daab180aa0042e8d7010f4efe6b6efc9906558eaf6fcae540103abcdde84",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Mortdale 33_11kV",
+      "file": "models\\prophet\\s19.state.json",
+      "sha256": "be8a0c3707750ef08bd3584d3be7f3f9c48b8ddbb01a35882426d8267f360ea8",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Mosman 132_11kV",
+      "file": "models\\prophet\\s20.state.json",
+      "sha256": "9e6579ee6bb8af6d72cfd5e184a0fba33f7bfd1b1108be080cbc389f221476c2",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Narrabeen 33_11kV",
+      "file": "models\\prophet\\s21.state.json",
+      "sha256": "e22d0bdeb90c1b8cbc58e3b84fc78ea7fad501da2276030ddff7c578bc710552",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "North Sydney 132_11kV",
+      "file": "models\\prophet\\s22.state.json",
+      "sha256": "d99b7cc55bc7bbe3397aa3021543d0848b457b1f53ca4fbe22edc21ff4f911f1",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Paddington 33_11kV",
+      "file": "models\\prophet\\s23.state.json",
+      "sha256": "75805b11f53160f43c4d812782678ad2374bfee47b05a502fcdbf205fb3cc358",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Pennant Hills 132_11kV",
+      "file": "models\\prophet\\s24.state.json",
+      "sha256": "3a44f0b83e1c9fb97335f5c18bf5270c87b53cb5a0f59d14b78c1dd8f7d28ca2",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Potts Hill 132_11kV",
+      "file": "models\\prophet\\s25.state.json",
+      "sha256": "279402bd64023a0279a6c1d83e81732178bda7aeafdd214a02e6b13460916898",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Pymble 33_11kV",
+      "file": "models\\prophet\\s26.state.json",
+      "sha256": "faee113ecfe206f46f854d78e1d178641c83a22dcd08b1200ca06bb1baa529b6",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Revesby 132_11kV",
+      "file": "models\\prophet\\s27.state.json",
+      "sha256": "5b533cb875a164af43cd790aadd9558269091d0577a1a539f68c729684529814",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Rose Bay 132_11kV",
+      "file": "models\\prophet\\s28.state.json",
+      "sha256": "de14d0265fba18a48e0a709218e98b467a3def28459fe499c44c0718cef1f1a9",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Strathfield South 132_11kV",
+      "file": "models\\prophet\\s29.state.json",
+      "sha256": "024b136113a74a3e3d29aeef18a49d1b3c0501b63318f7e4ed8e2a48c888bed5",
+      "max_absolute_difference_mw": 0.0
+    },
+    {
+      "family": "prophet",
+      "station": "Waverley 132_11kV",
+      "file": "models\\prophet\\s30.state.json",
+      "sha256": "0505a024b6a0f661248d5edb35e3aa42c6c292d70f675a47dd813097f9e34a86",
+      "max_absolute_difference_mw": 0.0
+    }
+  ],
+  "absolute_tolerance_mw": 1e-08,
+  "relative_tolerance": 1e-09
+}

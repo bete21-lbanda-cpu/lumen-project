@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Narrabeen 33_11kV",
+  "station_index": 21,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "evaluations": 130
+    }
+  ],
+  "fitting_seconds": 0.3078244000207633,
+  "fit_process_cpu_seconds": 0.3125,
+  "single_issue_inference_seconds": 0.03523690000292845,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 19667,
+  "artifact": "models\\ets\\s21.json",
+  "artifact_sha256": "e4b0f39abf7eef63f145849d6a1b90d5e1306747f7fb4862be6f2516a238c4b6",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 163171,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

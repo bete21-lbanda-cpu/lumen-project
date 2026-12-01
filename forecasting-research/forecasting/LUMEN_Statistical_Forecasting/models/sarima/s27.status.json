@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Revesby 132_11kV",
+  "station_index": 27,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.16654850001214072,
+  "fit_process_cpu_seconds": 0.109375,
+  "single_issue_inference_seconds": 0.055206599994562566,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17685,
+  "artifact": "models\\sarima\\s27.json",
+  "artifact_sha256": "d0f6f2dbb9df25a74003d5e1fa0105c96fd5a45e1f9121768ad7cc82a19b0895",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165393,
+  "span_steps": 175391,
+  "fit_tuples": 163392,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

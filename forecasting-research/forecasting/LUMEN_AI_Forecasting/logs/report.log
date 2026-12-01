@@ -1,0 +1,12 @@
+Matplotlib is building the font cache; this may take a moment.
+Traceback (most recent call last):
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_AI_Forecasting\runner.py", line 414, in <module>
+    main()
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_AI_Forecasting\runner.py", line 411, in main
+    generate()
+  File "/home/RESEARCH_USER\Desktop\PROJECT\load_forecasting\LUMEN_AI_Forecasting\report.py", line 88, in generate
+    start=pd.Timestamp(z['origins'][i])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/tslibs/timestamps.pyx", line 2738, in pandas._libs.tslibs.timestamps.Timestamp.__new__
+  File "pandas/_libs/tslibs/conversion.pyx", line 367, in pandas._libs.tslibs.conversion.convert_to_tsobject
+TypeError: Expected str, got numpy.str_

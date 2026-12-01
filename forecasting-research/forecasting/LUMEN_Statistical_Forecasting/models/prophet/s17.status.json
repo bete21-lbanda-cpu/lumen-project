@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Menai 132_11kV",
+  "station_index": 17,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 356,
+      "budget": 500,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.2369527000118978,
+  "fit_process_cpu_seconds": 1.03125,
+  "single_issue_inference_seconds": 0.2732802999962587,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25076,
+  "artifact": "models\\prophet\\s17.json",
+  "artifact_sha256": "9b89dcdefa5df47cc33fd43cf4a9a6429fc778b6127c045e9e3080ec34b39f45",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164463,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

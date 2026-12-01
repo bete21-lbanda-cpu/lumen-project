@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "City South 132_11kV",
+  "station_index": 5,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "evaluations": 240
+    }
+  ],
+  "fitting_seconds": 0.6878736999933608,
+  "fit_process_cpu_seconds": 0.6875,
+  "single_issue_inference_seconds": 0.039015700021991506,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 19702,
+  "artifact": "models\\ets\\s05.json",
+  "artifact_sha256": "46f40a6a8eea6dce6885fdd921f9f9dd82cd6991db1e39da2cc96822918e34c9",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165139,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

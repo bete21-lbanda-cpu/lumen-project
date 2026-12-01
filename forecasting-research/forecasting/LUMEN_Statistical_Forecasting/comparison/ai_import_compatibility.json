@@ -1,0 +1,26 @@
+{
+  "4": {
+    "accepted_by_original_ai_importer": true,
+    "shape": [
+      366,
+      4,
+      31
+    ]
+  },
+  "96": {
+    "accepted_by_original_ai_importer": true,
+    "shape": [
+      365,
+      96,
+      31
+    ]
+  },
+  "672": {
+    "accepted_by_original_ai_importer": true,
+    "shape": [
+      359,
+      672,
+      31
+    ]
+  }
+}

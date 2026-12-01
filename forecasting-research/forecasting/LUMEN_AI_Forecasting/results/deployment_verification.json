@@ -1,0 +1,42 @@
+{
+  "extra_trees": {
+    "shape": [
+      672,
+      31
+    ],
+    "max_absolute_difference_mw": 0.0,
+    "station_order_normalized": true
+  },
+  "random_forest": {
+    "shape": [
+      672,
+      31
+    ],
+    "max_absolute_difference_mw": 0.0,
+    "station_order_normalized": true
+  },
+  "xgboost": {
+    "shape": [
+      672,
+      31
+    ],
+    "max_absolute_difference_mw": 0.0,
+    "station_order_normalized": true
+  },
+  "lstm": {
+    "shape": [
+      672,
+      31
+    ],
+    "max_absolute_difference_mw": 3.814697265625e-06,
+    "station_order_normalized": true
+  },
+  "transformer": {
+    "shape": [
+      672,
+      31
+    ],
+    "max_absolute_difference_mw": 3.814697265625e-06,
+    "station_order_normalized": true
+  }
+}

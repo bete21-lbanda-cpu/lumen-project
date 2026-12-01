@@ -1,0 +1,123 @@
+{
+  "name": "transformer",
+  "config": {
+    "context": 96,
+    "width": 24,
+    "layers": 1,
+    "dropout": 0.1,
+    "lr": 0.002,
+    "batch": 96,
+    "epochs": 8
+  },
+  "training_origins_and_stations": 4200,
+  "observed_training_targets": 2736768,
+  "inner_validation_pairs": 600,
+  "inner_validation_from": "2024-02-26 00:00:00",
+  "training_seconds": 25.037074299994856,
+  "process_peak_rss_mb": 1255.77734375,
+  "device": "cpu",
+  "rounds": 8,
+  "loss": [
+    {
+      "training_loss": 0.2704109919843018,
+      "validation_loss": 0.16937791503588656
+    },
+    {
+      "training_loss": 0.14127063857315675,
+      "validation_loss": 0.12956703602702413
+    },
+    {
+      "training_loss": 0.12001316436121583,
+      "validation_loss": 0.12362808547731212
+    },
+    {
+      "training_loss": 0.11686074678619662,
+      "validation_loss": 0.12455674425759239
+    },
+    {
+      "training_loss": 0.11531137301351614,
+      "validation_loss": 0.12322323697477282
+    },
+    {
+      "training_loss": 0.11451788486343951,
+      "validation_loss": 0.12309277742858075
+    },
+    {
+      "training_loss": 0.11377338181100621,
+      "validation_loss": 0.12111048267183075
+    },
+    {
+      "training_loss": 0.11328295671023954,
+      "validation_loss": 0.12063738004368842
+    }
+  ],
+  "fit_through": "2024-03-31 23:45:00",
+  "inference_seconds": 0.010221999982604757,
+  "model_bytes": 122846,
+  "station_names": [
+    "Auburn 33_11kV",
+    "Bankstown 132_11kV",
+    "Blakehurst 33_11kV",
+    "Campsie 33_11kV",
+    "Castle Cove 132_11kV",
+    "City South 132_11kV",
+    "Clovelly 132_11kV",
+    "Cronulla 132_11kV",
+    "Crows Nest 132_11kV",
+    "Dalley St 132_11kV",
+    "Dee Why West 33_11kV",
+    "Gore Hill 33_11kV",
+    "Hornsby 132_11kV",
+    "Killarney 33_11kV",
+    "Maroubra 132_11kV",
+    "Mascot 33_11kV",
+    "Meadowbank 132_11kV",
+    "Menai 132_11kV",
+    "Miranda 33_11kV",
+    "Mortdale 33_11kV",
+    "Mosman 132_11kV",
+    "Narrabeen 33_11kV",
+    "North Sydney 132_11kV",
+    "Paddington 33_11kV",
+    "Pennant Hills 132_11kV",
+    "Potts Hill 132_11kV",
+    "Pymble 33_11kV",
+    "Revesby 132_11kV",
+    "Rose Bay 132_11kV",
+    "Strathfield South 132_11kV",
+    "Waverley 132_11kV"
+  ],
+  "scale_mw": [
+    10.17650032043457,
+    19.289831161499023,
+    8.361479759216309,
+    28.5339298248291,
+    23.44820213317871,
+    42.61587142944336,
+    21.781469345092773,
+    19.550100326538086,
+    19.690500259399414,
+    16.409969329833984,
+    16.368534088134766,
+    23.42009735107422,
+    30.89175033569336,
+    4.845630168914795,
+    25.050809860229492,
+    17.211809158325195,
+    29.440189361572266,
+    14.106289863586426,
+    12.897114753723145,
+    16.092439651489258,
+    30.592130661010742,
+    5.257530212402344,
+    25.863019943237305,
+    17.482200622558594,
+    24.281410217285156,
+    19.921852111816406,
+    12.447999954223633,
+    15.188570022583008,
+    19.193910598754883,
+    11.030449867248535,
+    17.154260635375977
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Killarney 33_11kV",
+  "station_index": 13,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "evaluations": 200
+    }
+  ],
+  "fitting_seconds": 0.47027499999967404,
+  "fit_process_cpu_seconds": 0.46875,
+  "single_issue_inference_seconds": 0.038522499991813675,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 19708,
+  "artifact": "models\\ets\\s13.json",
+  "artifact_sha256": "b1f5edb6a96cfa8dcba4e4a4795cefbf3c0445b8bfc12a233a2a4fa78cd94fbb",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164631,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

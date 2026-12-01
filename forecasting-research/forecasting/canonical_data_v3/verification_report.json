@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "publisher_files_checked": 155,
+  "independent_source_point_checks": 1364,
+  "method": "CSV reader and datetime parsing independent of the pandas source builder",
+  "station_count": 31,
+  "final_test_scored": false
+}

@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Gore Hill 33_11kV",
+  "station_index": 11,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.0937223999935668,
+  "fit_process_cpu_seconds": 0.09375,
+  "single_issue_inference_seconds": 0.04315509999287315,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17592,
+  "artifact": "models\\sarima\\s11.json",
+  "artifact_sha256": "3692f9a3c6ccfab8b135bf8c1bd2c80ee2887a38cdf0cf664fbe60e84c005e02",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 166810,
+  "span_steps": 175391,
+  "fit_tuples": 164778,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

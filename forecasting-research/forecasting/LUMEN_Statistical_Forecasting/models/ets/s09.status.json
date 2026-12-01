@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Dalley St 132_11kV",
+  "station_index": 9,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "evaluations": 270
+    }
+  ],
+  "fitting_seconds": 0.7684880000015255,
+  "fit_process_cpu_seconds": 0.765625,
+  "single_issue_inference_seconds": 0.047068399988347664,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 19879,
+  "artifact": "models\\ets\\s09.json",
+  "artifact_sha256": "c9afa165fe0f0cedacee49e60854a4762e631be102f97944478a24c0be836253",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164913,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

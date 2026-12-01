@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Cronulla 132_11kV",
+  "station_index": 7,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.08011949999490753,
+  "fit_process_cpu_seconds": 0.078125,
+  "single_issue_inference_seconds": 0.04120040000998415,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17601,
+  "artifact": "models\\sarima\\s07.json",
+  "artifact_sha256": "8d290e557db02bbc59afb7c55e1f33dc314774997e0cc4846b670c27b5dc7203",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165133,
+  "span_steps": 175391,
+  "fit_tuples": 163042,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

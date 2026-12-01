@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Miranda 33_11kV",
+  "station_index": 18,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 152,
+      "budget": 500,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.1570608000038192,
+  "fit_process_cpu_seconds": 0.984375,
+  "single_issue_inference_seconds": 0.32391969999298453,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25117,
+  "artifact": "models\\prophet\\s18.json",
+  "artifact_sha256": "41401817e07e70be51d34c74d85cfb2f8f7287a89cf50ab055de470771c10056",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 166701,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

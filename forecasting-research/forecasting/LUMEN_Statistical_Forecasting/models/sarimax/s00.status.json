@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Auburn 33_11kV",
+  "station_index": 0,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 9
+    }
+  ],
+  "fitting_seconds": 0.8235734999761917,
+  "fit_process_cpu_seconds": 0.828125,
+  "single_issue_inference_seconds": 0.20643240000936203,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17884,
+  "artifact": "models\\sarimax\\s00.json",
+  "artifact_sha256": "f5fa5214e895cb07631b0d34f988a04e0fce8fe12b1d221f60dc8824aebec098",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165139,
+  "span_steps": 175391,
+  "fit_tuples": 163011,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

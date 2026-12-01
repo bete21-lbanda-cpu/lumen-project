@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Castle Cove 132_11kV",
+  "station_index": 4,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 9
+    }
+  ],
+  "fitting_seconds": 0.8665392000111751,
+  "fit_process_cpu_seconds": 0.828125,
+  "single_issue_inference_seconds": 0.2890792000107467,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 18027,
+  "artifact": "models\\sarimax\\s04.json",
+  "artifact_sha256": "12dff2612b3b5b1b309ac62e6b1d5da1c6c9a2bb3265d83e50b85d9f2ee868fa",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165090,
+  "span_steps": 175391,
+  "fit_tuples": 162909,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "bootstrap_lengths": [
+    7,
+    14,
+    28
+  ],
+  "primary_length": 14,
+  "bootstrap_replicates": 19999,
+  "moving_blocks": "noncircular; truncate last sampled block",
+  "seed": 57209,
+  "effect_sign": "loss of A minus loss of B",
+  "hypotheses_primary": 270,
+  "practical_reference_band_mw": 0.1
+}

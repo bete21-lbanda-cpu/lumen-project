@@ -1,0 +1,56 @@
+{
+  "experiment": "lumen_statistical_v1",
+  "layout": "issue, lead, station",
+  "horizon_steps": [
+    4,
+    96,
+    672
+  ],
+  "files": [
+    "h4.npz",
+    "h96.npz",
+    "h672.npz"
+  ],
+  "configurations": {
+    "ets": {
+      "candidate": 0,
+      "config": {
+        "damped": true
+      }
+    },
+    "arima": {
+      "candidate": 1,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    "sarima": {
+      "candidate": 1,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    "sarimax": {
+      "candidate": 0,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    "prophet": {
+      "candidate": 0,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    }
+  },
+  "note": "Weights and fitted state are referenced by the model artifact manifest. Masked predictions are NaN."
+}

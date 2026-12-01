@@ -1,0 +1,188 @@
+{
+  "origin": "2023-09-30 23:45",
+  "families": {
+    "ets": {
+      "selected_candidate": 0,
+      "variants": [
+        {
+          "candidate": 0,
+          "config": {
+            "damped": true
+          },
+          "mae_mw": {
+            "4": 0.36315380023906757,
+            "96": 1.7958505400697826,
+            "672": 1.7023726090551314
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 1.287125649787994
+        },
+        {
+          "candidate": 1,
+          "config": {
+            "damped": false
+          },
+          "mae_mw": {
+            "4": 10.954585924679119,
+            "96": 14.320628251607694,
+            "672": 29.602025309325285
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 18.292413161870698
+        }
+      ],
+      "used_common_points": true,
+      "default_due_to_no_comparable_pilot_scores": false
+    },
+    "arima": {
+      "selected_candidate": 1,
+      "variants": [
+        {
+          "candidate": 0,
+          "config": {
+            "order": [
+              2,
+              0,
+              0
+            ]
+          },
+          "mae_mw": {
+            "4": 2.1422319748494334,
+            "96": 2.508432967025532,
+            "672": 2.502339108718963
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 2.3843346835313093
+        },
+        {
+          "candidate": 1,
+          "config": {
+            "order": [
+              1,
+              1,
+              0
+            ]
+          },
+          "mae_mw": {
+            "4": 0.4766413321275535,
+            "96": 2.477376832968972,
+            "672": 2.1927782117873376
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 1.715598792294621
+        }
+      ],
+      "used_common_points": true,
+      "default_due_to_no_comparable_pilot_scores": false
+    },
+    "sarima": {
+      "selected_candidate": 1,
+      "variants": [
+        {
+          "candidate": 0,
+          "config": {
+            "p": 1,
+            "season": 96
+          },
+          "mae_mw": {
+            "4": 1.0400111420858424,
+            "96": 1.853246595905855,
+            "672": 2.1604617744980215
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 1.6845731708299063
+        },
+        {
+          "candidate": 1,
+          "config": {
+            "p": 0,
+            "season": 96
+          },
+          "mae_mw": {
+            "4": 0.3611529958236362,
+            "96": 1.3969419256631443,
+            "672": 1.4518180919376578
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 1.0699710044748127
+        }
+      ],
+      "used_common_points": true,
+      "default_due_to_no_comparable_pilot_scores": false
+    },
+    "sarimax": {
+      "selected_candidate": 0,
+      "variants": [
+        {
+          "candidate": 0,
+          "config": {
+            "p": 1,
+            "season": 96,
+            "daily_harmonics": 2,
+            "weekly_harmonics": 2
+          },
+          "mae_mw": {
+            "4": 0.9351034422270043,
+            "96": 1.2549616995272093,
+            "672": 1.7845808186892995
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 1.3248819868145043
+        },
+        {
+          "candidate": 1,
+          "config": {
+            "p": 1,
+            "season": 96,
+            "daily_harmonics": 4,
+            "weekly_harmonics": 3
+          },
+          "mae_mw": {
+            "4": 1.0042374473928786,
+            "96": 1.264063241757855,
+            "672": 1.8068342999800482
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 1.3583783297102607
+        }
+      ],
+      "used_common_points": true,
+      "default_due_to_no_comparable_pilot_scores": false
+    },
+    "prophet": {
+      "selected_candidate": 0,
+      "variants": [
+        {
+          "candidate": 0,
+          "config": {
+            "changepoint_prior_scale": 0.03,
+            "seasonality_prior_scale": 4.0
+          },
+          "mae_mw": {
+            "4": 1.5863130657596214,
+            "96": 1.2315166833080315,
+            "672": 1.1736184874415014
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 1.3304827455030515
+        },
+        {
+          "candidate": 1,
+          "config": {
+            "changepoint_prior_scale": 0.1,
+            "seasonality_prior_scale": 10.0
+          },
+          "mae_mw": {
+            "4": 1.6591802320646056,
+            "96": 1.279256017071156,
+            "672": 1.205902468607432
+          },
+          "scored_points": 2688,
+          "mean_available_mae": 1.3814462392477314
+        }
+      ],
+      "used_common_points": true,
+      "default_due_to_no_comparable_pilot_scores": false
+    }
+  }
+}

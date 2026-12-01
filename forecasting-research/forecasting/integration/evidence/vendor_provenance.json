@@ -1,0 +1,72 @@
+[
+  {
+    "original": {
+      "path": "original_verified/ai/experiment.py",
+      "sha256": "3a291c8366d7e9aebc17551e45b76abc0dcf7291efd5e647628fd36ff7f36ba8",
+      "size_bytes": 14437
+    },
+    "runtime_path": "lumen_forecast/vendor/ai/experiment.py",
+    "runtime_sha256": "90c54db0f38aecb82cfc15d5e9b593384226c1c19afd6a87c66efe8ab5e64fa1",
+    "logical_changes": "Only sibling imports are namespace-qualified where needed."
+  },
+  {
+    "original": {
+      "path": "original_verified/ai/runner.py",
+      "sha256": "4442f3af15d532cab1f067aae4a949fb03334fc1d4e93feaba902088ae9f0285",
+      "size_bytes": 21839
+    },
+    "runtime_path": "lumen_forecast/vendor/ai/runner.py",
+    "runtime_sha256": "9cd9ede343a7b38bd5c66a84a4ff7ead7420a40f5a186d36a9fb68734591c3fd",
+    "logical_changes": "Only sibling imports are namespace-qualified where needed."
+  },
+  {
+    "original": {
+      "path": "original_verified/ai/inference.py",
+      "sha256": "64c52d6b0ebabcf1a05f2f0097b07987d8b8596a252a114fa62a578ac94e081c",
+      "size_bytes": 2984
+    },
+    "runtime_path": "lumen_forecast/vendor/ai/inference.py",
+    "runtime_sha256": "ed8778d80ccb38ae46575cc5f0234eb4d2ab852507ee81092553dfd3f58ab8ea",
+    "logical_changes": "Only sibling imports are namespace-qualified where needed."
+  },
+  {
+    "original": {
+      "path": "original_verified/ai/neural.py",
+      "sha256": "891a0754231b83f4bf7bd4d751b6ad082345fc40824d197418abc1f89f02d6cf",
+      "size_bytes": 4099
+    },
+    "runtime_path": "lumen_forecast/vendor/ai/neural.py",
+    "runtime_sha256": "7457aa43e1fe40bc4d1a1694dc39bedd38788ed88c63a913e19e7d81d36750c6",
+    "logical_changes": "Only sibling imports are namespace-qualified where needed."
+  },
+  {
+    "original": {
+      "path": "original_verified/statistical/common.py",
+      "sha256": "af60548c3d308089ec96d0858b2a3d4ed2dd04da39a0169dc5a00fa9eb73a505",
+      "size_bytes": 9054
+    },
+    "runtime_path": "lumen_forecast/vendor/statistical/common.py",
+    "runtime_sha256": "35fc53cef867af5736016a2806b1aa423801133e1316861e0d6198efd678fe54",
+    "logical_changes": "Only sibling imports are namespace-qualified where needed."
+  },
+  {
+    "original": {
+      "path": "original_verified/statistical/stat_models.py",
+      "sha256": "72db526d2a556eb2da0afa5c2ce4e23eaa43141eb1754dd0ef97c2b7a7ac71fd",
+      "size_bytes": 13761
+    },
+    "runtime_path": "lumen_forecast/vendor/statistical/stat_models.py",
+    "runtime_sha256": "8fb4e6a0a4e088c1d80493d0ac2bc8153bfe055421740784e3951ebc314a8adf",
+    "logical_changes": "Only sibling imports are namespace-qualified where needed."
+  },
+  {
+    "original": {
+      "path": "original_verified/statistical/inference.py",
+      "sha256": "863aef8681b6d69c93c100e966719403097f28e3b8414c8b17cd9eae6898ee90",
+      "size_bytes": 6843
+    },
+    "runtime_path": "lumen_forecast/vendor/statistical/inference.py",
+    "runtime_sha256": "1afacb7ae29650f000788cf4d279a5b146856a619b4043e1fec15933669031f3",
+    "logical_changes": "Only sibling imports are namespace-qualified where needed."
+  }
+]

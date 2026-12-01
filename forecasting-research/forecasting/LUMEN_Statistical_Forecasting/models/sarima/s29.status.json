@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Strathfield South 132_11kV",
+  "station_index": 29,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.056845199986128137,
+  "fit_process_cpu_seconds": 0.0625,
+  "single_issue_inference_seconds": 0.041521300008753315,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17719,
+  "artifact": "models\\sarima\\s29.json",
+  "artifact_sha256": "5213eaeba06339d5f5d3eaedbaf11a58f04dea91328b6cdd69949420b91ea1a9",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2021-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 97144,
+  "span_steps": 105215,
+  "fit_tuples": 95408,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

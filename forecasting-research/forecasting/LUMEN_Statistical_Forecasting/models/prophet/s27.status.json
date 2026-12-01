@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Revesby 132_11kV",
+  "station_index": 27,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 269,
+      "budget": 500,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.201553499995498,
+  "fit_process_cpu_seconds": 0.984375,
+  "single_issue_inference_seconds": 0.2680569999793079,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25086,
+  "artifact": "models\\prophet\\s27.json",
+  "artifact_sha256": "f9590ad4fad4a928267b5f9d823da0eb6c57c401fca30dff8c84834abb8b45dc",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165393,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

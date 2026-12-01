@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Maroubra 132_11kV",
+  "station_index": 14,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.04186749999644235,
+  "fit_process_cpu_seconds": 0.046875,
+  "single_issue_inference_seconds": 0.038956500007770956,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17058,
+  "artifact": "models\\arima\\s14.json",
+  "artifact_sha256": "8d43016a9a65c15f70012c0f9967f08d7b5c52450cf8060f3711e1eb0a98652e",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165114,
+  "span_steps": 175391,
+  "fit_tuples": 165040,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

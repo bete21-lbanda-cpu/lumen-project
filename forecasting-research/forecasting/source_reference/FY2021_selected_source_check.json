@@ -1,0 +1,25 @@
+[
+  {
+    "workbook_label": "Sefton 132_11kV",
+    "publisher_station": "Strathfield South 132_11kV",
+    "compared_values": 0,
+    "exact_matches": 0,
+    "recoverable_missing": 0
+  },
+  {
+    "workbook_label": "Surry Hills 33_11kV",
+    "publisher_station": "Waverley 132_11kV",
+    "compared_values": 34844,
+    "exact_matches": 1,
+    "recoverable_missing": 0
+  },
+  {
+    "workbook_label": "Rose Bay 132_11kV",
+    "publisher_station": "Rose Bay 132_11kV",
+    "compared_values": 31868,
+    "exact_matches": 31868,
+    "recoverable_missing": 0,
+    "long_gap_source_readings": 3168,
+    "long_gap_source_observed": 0
+  }
+]

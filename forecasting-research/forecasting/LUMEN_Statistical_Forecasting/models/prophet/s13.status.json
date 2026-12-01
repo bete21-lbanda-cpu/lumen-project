@@ -1,0 +1,43 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Killarney 33_11kV",
+  "station_index": 13,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 500,
+      "budget": 500,
+      "success": false,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+    },
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 186,
+      "budget": 2000,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.5853184000006877,
+  "fit_process_cpu_seconds": 1.28125,
+  "single_issue_inference_seconds": 0.3458280999911949,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 24855,
+  "artifact": "models\\prophet\\s13.json",
+  "artifact_sha256": "a14f9727a13e5bb1976a5f09f556e2f496a3a05cb6c75e7fa40d82a93f0204d3",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164631,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

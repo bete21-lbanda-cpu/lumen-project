@@ -1,0 +1,167 @@
+{
+  "normalization": "within-horizon ten-family linear min\u2013max; tie 50; metric direction declared",
+  "criteria": {
+    "accuracy": [
+      [
+        "shared_mae_mw",
+        false
+      ],
+      [
+        "shared_rmse_mw",
+        false
+      ]
+    ],
+    "reliability_coverage": [
+      [
+        "individual_target_coverage_pct",
+        true
+      ],
+      [
+        "forecast_issue_point_availability_pct",
+        true
+      ]
+    ],
+    "station_consistency": [
+      [
+        "station_p90_relative_mae_pct",
+        false
+      ],
+      [
+        "station_relative_mae_iqr_pct",
+        false
+      ]
+    ],
+    "peak_demand": [
+      [
+        "peak_magnitude_mae_mw",
+        false
+      ],
+      [
+        "peak_timing_mae_hours",
+        false
+      ]
+    ],
+    "temporal_consistency": [
+      [
+        "month_p90_mae_mw",
+        false
+      ],
+      [
+        "month_relative_mae_iqr",
+        false
+      ]
+    ],
+    "computational_efficiency": [
+      [
+        "warm_p95_ms",
+        false
+      ],
+      [
+        "peak_working_set_mib",
+        false
+      ],
+      [
+        "deployment_artifact_size_bytes",
+        false
+      ],
+      [
+        "recalled_artifact_loading_median_ms",
+        false
+      ]
+    ],
+    "generalisation": [
+      [
+        "generalisation_proxy_loss_pct",
+        false
+      ]
+    ]
+  },
+  "proposed_weights": {
+    "accuracy": 30.0,
+    "reliability_coverage": 15.0,
+    "station_consistency": 15.0,
+    "peak_demand": 10.0,
+    "temporal_consistency": 10.0,
+    "computational_efficiency": 10.0,
+    "generalisation": 5.0,
+    "deployment_suitability": 5.0
+  },
+  "scenario_weights": {
+    "proposed_weights": [
+      30.0,
+      15.0,
+      15.0,
+      10.0,
+      10.0,
+      10.0,
+      5.0,
+      5.0
+    ],
+    "accuracy_emphasis": [
+      45,
+      12,
+      10,
+      8,
+      8,
+      7,
+      5,
+      5
+    ],
+    "peak_emphasis": [
+      23,
+      14,
+      12,
+      27,
+      9,
+      6,
+      4,
+      5
+    ],
+    "compute_emphasis": [
+      23,
+      12,
+      12,
+      8,
+      10,
+      25,
+      5,
+      5
+    ],
+    "reliability_consistency": [
+      22,
+      30,
+      18,
+      8,
+      10,
+      5,
+      2,
+      5
+    ],
+    "equal_weights": [
+      12.5,
+      12.5,
+      12.5,
+      12.5,
+      12.5,
+      12.5,
+      12.5,
+      12.5
+    ],
+    "omit_generalisation_proxy": [
+      35,
+      15,
+      15,
+      10,
+      10,
+      10,
+      0,
+      5
+    ]
+  },
+  "deployment_suitability": "Unscored; engineer assesses live adapter fit, maintainability, observability, support and operational acceptance.",
+  "generalisation": "Positive relative MAE increase from weighted development scores to FY2025: sparse development and distribution differences limit interpretation.",
+  "monthly": "At least seven scheduled issue times for temporal criterion; CSV retains all months.",
+  "scenarios": "Conditional ranks omit the 5% human criterion and rescale remaining weights. Dirichlet results are scenario frequencies, not probabilities of deployment fitness.",
+  "guard": "No new training. Results examined before weighting. Accuracy, station, peak, temporal and generalisation partly overlap.",
+  "uncertainty": "Conditional inputs use observed estimates. Final full-score intervals allow an unscored human score anywhere on 0\u2013100."
+}

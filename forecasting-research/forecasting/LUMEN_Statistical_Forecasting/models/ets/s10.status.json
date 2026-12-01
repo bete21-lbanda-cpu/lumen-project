@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Dee Why West 33_11kV",
+  "station_index": 10,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "evaluations": 205
+    }
+  ],
+  "fitting_seconds": 0.5580908000119962,
+  "fit_process_cpu_seconds": 0.5625,
+  "single_issue_inference_seconds": 0.03888899998855777,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 20020,
+  "artifact": "models\\ets\\s10.json",
+  "artifact_sha256": "9e4ad76f933ff9d44f3b484b600f0017b510fe40fb558968e243aafcb7f967b2",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165138,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

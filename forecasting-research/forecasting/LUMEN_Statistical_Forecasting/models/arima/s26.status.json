@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Pymble 33_11kV",
+  "station_index": 26,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.05930540000554174,
+  "fit_process_cpu_seconds": 0.046875,
+  "single_issue_inference_seconds": 0.054169800016097724,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17699,
+  "artifact": "models\\arima\\s26.json",
+  "artifact_sha256": "91a4d9732324a264d2f099c100803a33da1bab9e8005cc078fbee780fd21a56f",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165139,
+  "span_steps": 175391,
+  "fit_tuples": 165075,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

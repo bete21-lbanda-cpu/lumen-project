@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Potts Hill 132_11kV",
+  "station_index": 25,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "evaluations": 130
+    }
+  ],
+  "fitting_seconds": 0.391692500008503,
+  "fit_process_cpu_seconds": 0.390625,
+  "single_issue_inference_seconds": 0.048816599999554455,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 20012,
+  "artifact": "models\\ets\\s25.json",
+  "artifact_sha256": "9ff9ffe5bf812a950053ca206b8f582f6eb338c06f5c397f08d1c6c36409f01b",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165583,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

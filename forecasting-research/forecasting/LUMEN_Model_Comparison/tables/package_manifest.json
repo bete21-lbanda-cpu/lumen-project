@@ -1,0 +1,254 @@
+{
+  "files": [
+    {
+      "path": "common.py",
+      "bytes": 1059,
+      "sha256": "a069b82bb19ce57d086e5385ee1f9523140341abe73730edf4a38f9669b16590"
+    },
+    {
+      "path": "comparative_engineering_report.md",
+      "bytes": 12802,
+      "sha256": "7fbab6399517a53697f412e6a02eff0e98ddad91aa7a6384e24fb7fb73398021"
+    },
+    {
+      "path": "engineering.py",
+      "bytes": 12385,
+      "sha256": "8e1aa78b9378086f776e7fc48ab7aee8f851b8fcc16e93acff0578821fbf191f"
+    },
+    {
+      "path": "figures/decision_weight_sensitivity.png",
+      "bytes": 300649,
+      "sha256": "9b08a58929b60919c8488120f74d0a24afb6e9b6f4518cad8063a3410a8a88fa"
+    },
+    {
+      "path": "figures/decision_weight_sensitivity.svg",
+      "bytes": 154331,
+      "sha256": "bcdb36ff651ec495af10f52bee105d583ab82bc67d6e59c4a53cf10b9b8ccfd6"
+    },
+    {
+      "path": "figures/development_and_heldout.png",
+      "bytes": 176774,
+      "sha256": "ce64ac0e52dfa938eae53bdbc6480040a862ceba125f9c0dcf02bc48ca5847ed"
+    },
+    {
+      "path": "figures/development_and_heldout.svg",
+      "bytes": 78674,
+      "sha256": "8d74522fe9babc699d9be882a131410501256c8def19faee0e56de19ff3b0822"
+    },
+    {
+      "path": "figures/lead_time_mae.png",
+      "bytes": 416985,
+      "sha256": "ee5fc29e60522f848f281e25b1db5882ad5883b356ea57549afaaf8c762621c1"
+    },
+    {
+      "path": "figures/lead_time_mae.svg",
+      "bytes": 229048,
+      "sha256": "755020fc936e87dd63433673940ecb3d4032dd55ef345d5a83f5ae055e484d5f"
+    },
+    {
+      "path": "figures/monthly_mae.png",
+      "bytes": 539662,
+      "sha256": "d55c1bb9aa4f023c3b03921f84712a8117ac046c66b0fe7a1f3ec889cbd9b544"
+    },
+    {
+      "path": "figures/monthly_mae.svg",
+      "bytes": 109042,
+      "sha256": "be4cb88c17e67f5d314f0115f2ec633381f32ee64258c3f2cc23ba13291e66ef"
+    },
+    {
+      "path": "figures/paired_confidence_intervals.png",
+      "bytes": 110255,
+      "sha256": "7db08b377656d722cdad6beccdebd9a960409813a30db2342894834f4b8bcc9a"
+    },
+    {
+      "path": "figures/paired_confidence_intervals.svg",
+      "bytes": 75807,
+      "sha256": "2b7c273a8c5c39b1783190459178915aa7b3a8ad19a8d4b3401e1a9769a9bbd3"
+    },
+    {
+      "path": "figures/paired_mae_matrix.png",
+      "bytes": 266065,
+      "sha256": "3ab2a7dc5652c6ce7caab9465bd6f1d09ec785e9423b13c7fa9f1e4f2eae4cc7"
+    },
+    {
+      "path": "figures/paired_mae_matrix.svg",
+      "bytes": 151777,
+      "sha256": "63fe59f5aefb49cd62fe351a50629ee13ef265d72ea335de382dad3e9950ade8"
+    },
+    {
+      "path": "figures/peak_magnitude_timing.png",
+      "bytes": 306925,
+      "sha256": "643372ef07981fd38b278c327a3c13bfbd2f85a146430c5cc8409073fcb2a87b"
+    },
+    {
+      "path": "figures/peak_magnitude_timing.svg",
+      "bytes": 68741,
+      "sha256": "29f3eb7c4b777c5225534ebb7f6c7a03c99ff990e333ec39962a4629106e8d66"
+    },
+    {
+      "path": "figures/peak_off_peak_mae.png",
+      "bytes": 94932,
+      "sha256": "630442080b2fe6e6c12a8ab5d34c3f0b18d990fde22e5a869773a82d8f0ad3be"
+    },
+    {
+      "path": "figures/peak_off_peak_mae.svg",
+      "bytes": 75152,
+      "sha256": "bd41a2a345081722db4586696b2a0cd64e3ce7f5af6b7ac68ec4ee7c3213e6d1"
+    },
+    {
+      "path": "figures/runtime_startup_memory.png",
+      "bytes": 103175,
+      "sha256": "66e14f80e49e4481d34edcb5182ea45e4693c183f38baa2eb094fe71ee850388"
+    },
+    {
+      "path": "figures/runtime_startup_memory.svg",
+      "bytes": 63545,
+      "sha256": "504bfbb1ad7c0454674c614060cc4b0c34cbf0e0562862caa99cf6e9377b4c3d"
+    },
+    {
+      "path": "figures/runtime_warm_latency.png",
+      "bytes": 135981,
+      "sha256": "7917aa1abbec0d8524974da3c89c4d5771b158ac8ec5c30b13c8da1082b50af7"
+    },
+    {
+      "path": "figures/runtime_warm_latency.svg",
+      "bytes": 96110,
+      "sha256": "104aa33380f45b1454552ec40c34f3de5136fec461b1866d5798df33279185a5"
+    },
+    {
+      "path": "figures/station_mae_rank.png",
+      "bytes": 313807,
+      "sha256": "32708ffa272175c3392e367c442a1ba3ad27d2be9c779d0ca8d120544bdc4373"
+    },
+    {
+      "path": "figures/station_mae_rank.svg",
+      "bytes": 186649,
+      "sha256": "d402f56fef6f33ce9551182c3f92077b91ada7cafd3a06a815fa7a38e942a94d"
+    },
+    {
+      "path": "package.py",
+      "bytes": 4150,
+      "sha256": "bb8cfd3b0eb841ce8e98a62e4c8dfa999f8c139166d8cce13d6d11c83ed0357e"
+    },
+    {
+      "path": "paired_analysis.py",
+      "bytes": 9006,
+      "sha256": "13222ec6e7c48455feb8aabcaaf97e070df17fa1f2730ae77b3ffd1bb6183221"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1900,
+      "sha256": "c097181ac97ab85fa9226e84e7d2ea5decd31de868b09c6b304ef9b276f6cb96"
+    },
+    {
+      "path": "report.py",
+      "bytes": 24016,
+      "sha256": "ddeafa85fc9106f5c2ec4e9c67961f34866b9f8249ea5549bc0be68037e3c090"
+    },
+    {
+      "path": "runtime_benchmark.py",
+      "bytes": 15550,
+      "sha256": "3b41d87fcd4f680a8bdf8bae5ca33f8a8b6fe7d01d95134347f13448ba94e6b5"
+    },
+    {
+      "path": "tables/baseline_comparison.csv",
+      "bytes": 37382,
+      "sha256": "7bffa3de63e0bb5e5543e573f8e3fd6a835682d402396b82755b847884524dcd"
+    },
+    {
+      "path": "tables/confidence_intervals.csv",
+      "bytes": 255982,
+      "sha256": "3affa258eb4bb81a2f1ae6e83044610ed16735c48b6a35d3013f5a3126171574"
+    },
+    {
+      "path": "tables/decision_matrix_sensitivity.csv",
+      "bytes": 31695,
+      "sha256": "626ca9e5d24baeb963b38fd064a505f85c859c60ca1d4d5d9c299b2955ac3696"
+    },
+    {
+      "path": "tables/decision_scoring_rules.json",
+      "bytes": 3501,
+      "sha256": "ffc9f60f57d5dd83cac0d34c3a13f9f978ed7e86790429f219954aa64f4bece5"
+    },
+    {
+      "path": "tables/development_vs_independent.csv",
+      "bytes": 4868,
+      "sha256": "769cb56f9532f14da6e775ff19a8c8c2107b3d838a46fd968e10c965dcede31e"
+    },
+    {
+      "path": "tables/engineering_decision_matrix.csv",
+      "bytes": 23594,
+      "sha256": "0ab3246dc06021c5a8961bb39e3fe62671fe572b9e297848bd8f370473ddaf10"
+    },
+    {
+      "path": "tables/forecast_coverage.csv",
+      "bytes": 1490790,
+      "sha256": "1dad17c5282a2e0c8acccbcfe872140597f477669fe95f7787d6438dc76c5149"
+    },
+    {
+      "path": "tables/lead_time_analysis.csv",
+      "bytes": 5028431,
+      "sha256": "26e068201a84f40793f84f6ae19ffaf74405a3034ff6dc6ade30cc8e6e134eab"
+    },
+    {
+      "path": "tables/monthly_consistency.csv",
+      "bytes": 308993,
+      "sha256": "84358fb2918f29e3598eefe52beb9f7ba0201a70f46bee282d2a8e645ce217e7"
+    },
+    {
+      "path": "tables/origin_loss_sufficient_statistics.csv",
+      "bytes": 804131,
+      "sha256": "cb046ed21dcdca54038ac35ea78b24bc315dcba836eece999a06bb6aa0021886"
+    },
+    {
+      "path": "tables/paired_error_comparison.csv",
+      "bytes": 74100,
+      "sha256": "34f1e359b0f1f0c8ecde78edc2b7f41b1ca519a64266a8004239e0a807e92632"
+    },
+    {
+      "path": "tables/paired_inference_settings.json",
+      "bytes": 317,
+      "sha256": "412e36ec2f37902de8f7e714867c98aac984f59bdccfb18c3f06f9194767aaa5"
+    },
+    {
+      "path": "tables/peak_demand_analysis.csv",
+      "bytes": 1452831,
+      "sha256": "234a475b4a6309984a1728dfcdec578ce2ee50e192d738982f5c0bdcefb51412"
+    },
+    {
+      "path": "tables/preservation_and_validation.json",
+      "bytes": 987421,
+      "sha256": "b1f5f69598fee699f55f8f1b4ccf6eac15619aeb4acbe10a833d4f09bd0f6982"
+    },
+    {
+      "path": "tables/runtime_environment.json",
+      "bytes": 5416,
+      "sha256": "6d35c6141449e6fef3b0425bf30b9bf85957c749e7b5b209aa88fd0ec8b3f469"
+    },
+    {
+      "path": "tables/runtime_load_replicates.csv",
+      "bytes": 2601,
+      "sha256": "85f32b0ae5b7fc6a7881a4f26988711b82c61435498b0c65e49bf2af3cd3a14f"
+    },
+    {
+      "path": "tables/runtime_replicates.csv",
+      "bytes": 79089,
+      "sha256": "2b1c2f50313da74c8633d68221fcb2e6e772b8324e64b35617063064f14d67b1"
+    },
+    {
+      "path": "tables/standardised_runtime_benchmark.csv",
+      "bytes": 8474,
+      "sha256": "83bd85e4e55b44071d5d301eeadced68ec34ce6afad494a70fb3b71e78db8bd8"
+    },
+    {
+      "path": "tables/station_consistency.csv",
+      "bytes": 385126,
+      "sha256": "aa205bf72cb7543c602a4eeffef3a1384e07d675df8d8e83cfbca238b1bc3fa1"
+    },
+    {
+      "path": "tables/statistical_significance_results.csv",
+      "bytes": 438036,
+      "sha256": "74dfa2bbbb683e53e3dc4c7fd4714b9d75cc59c6ca8d3ddb13a65a0dac7fd93e"
+    }
+  ]
+}

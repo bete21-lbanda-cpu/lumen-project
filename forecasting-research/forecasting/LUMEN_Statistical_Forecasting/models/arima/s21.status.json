@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Narrabeen 33_11kV",
+  "station_index": 21,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.04703810001956299,
+  "fit_process_cpu_seconds": 0.046875,
+  "single_issue_inference_seconds": 0.04556929998216219,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17044,
+  "artifact": "models\\arima\\s21.json",
+  "artifact_sha256": "e2016d6a75b6880de1a076307232683518643b03ed2659eddfff268228267ce0",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 163171,
+  "span_steps": 175391,
+  "fit_tuples": 163099,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

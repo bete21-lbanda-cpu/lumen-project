@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Dalley St 132_11kV",
+  "station_index": 9,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.08805270001175813,
+  "fit_process_cpu_seconds": 0.09375,
+  "single_issue_inference_seconds": 0.0373775000043679,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17432,
+  "artifact": "models\\sarima\\s09.json",
+  "artifact_sha256": "2a1355ec99dec9990a64e77d19b5a83e797608eb71bae2db5b79d065d13b131d",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164913,
+  "span_steps": 175391,
+  "fit_tuples": 162793,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

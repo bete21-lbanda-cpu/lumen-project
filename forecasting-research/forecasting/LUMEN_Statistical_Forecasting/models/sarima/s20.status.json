@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Mosman 132_11kV",
+  "station_index": 20,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.11522229999536648,
+  "fit_process_cpu_seconds": 0.109375,
+  "single_issue_inference_seconds": 0.05661910001072101,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17530,
+  "artifact": "models\\sarima\\s20.json",
+  "artifact_sha256": "2ad3709edbd2599917bf198096802446c24249884cd539c870ec8a5877750ff1",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165235,
+  "span_steps": 175391,
+  "fit_tuples": 163245,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

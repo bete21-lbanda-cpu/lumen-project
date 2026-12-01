@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Pennant Hills 132_11kV",
+  "station_index": 24,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 10
+    }
+  ],
+  "fitting_seconds": 0.9538471999985632,
+  "fit_process_cpu_seconds": 0.9375,
+  "single_issue_inference_seconds": 0.18131929999799468,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17932,
+  "artifact": "models\\sarimax\\s24.json",
+  "artifact_sha256": "2a4e3ba054a77b0338882d1c5df9be09de1b78597c02636f2c4f0e2a099150f1",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165606,
+  "span_steps": 175391,
+  "fit_tuples": 163558,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

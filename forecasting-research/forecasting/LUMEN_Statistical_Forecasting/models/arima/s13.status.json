@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "arima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Killarney 33_11kV",
+  "station_index": 13,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS conditional Gaussian",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.044419299985747784,
+  "fit_process_cpu_seconds": 0.03125,
+  "single_issue_inference_seconds": 0.04467329999897629,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17035,
+  "artifact": "models\\arima\\s13.json",
+  "artifact_sha256": "1330a48ccf7f0298e1bc2a5eda3d35390347b278eec3c5c3c3e2f8fb5d2eddea",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164631,
+  "span_steps": 175391,
+  "fit_tuples": 164565,
+  "config": {
+    "order": [
+      1,
+      1,
+      0
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "periods": {
+    "development": {
+      "start": "2019-05-01 00:15:00",
+      "end": "2024-04-30 23:45:00",
+      "shape": [
+        175391,
+        31
+      ],
+      "missing": 171364,
+      "negative": 22,
+      "duplicate_timestamps": 0,
+      "missing_timestamps": 0
+    }
+  },
+  "units": "MW",
+  "timestamps": "timezone-naive Excel serial quarter-hour ticks",
+  "stations": [
+    "Auburn 33_11kV",
+    "Bankstown 132_11kV",
+    "Blakehurst 33_11kV",
+    "Campsie 33_11kV",
+    "Castle Cove 132_11kV",
+    "City South 132_11kV",
+    "Clovelly 132_11kV",
+    "Cronulla 132_11kV",
+    "Crows Nest 132_11kV",
+    "Dalley St 132_11kV",
+    "Dee Why West 33_11kV",
+    "Gore Hill 33_11kV",
+    "Hornsby 132_11kV",
+    "Killarney 33_11kV",
+    "Maroubra 132_11kV",
+    "Mascot 33_11kV",
+    "Meadowbank 132_11kV",
+    "Menai 132_11kV",
+    "Miranda 33_11kV",
+    "Mortdale 33_11kV",
+    "Mosman 132_11kV",
+    "Narrabeen 33_11kV",
+    "North Sydney 132_11kV",
+    "Paddington 33_11kV",
+    "Pennant Hills 132_11kV",
+    "Potts Hill 132_11kV",
+    "Pymble 33_11kV",
+    "Revesby 132_11kV",
+    "Rose Bay 132_11kV",
+    "Strathfield South 132_11kV",
+    "Waverley 132_11kV"
+  ],
+  "quarantined_development_cells": 205633,
+  "sha256": {
+    "canonical_data_v3\\prepared_data_cache.npz": "2808ed0468f933f39758d170ceb56e0cfcb1ca2b9053c6271865b123615adb52",
+    "quality_policy_v3\\quality_registry.npz": "af2798c2cc707403c2d983010213dc295356eb540c50fe394964fe040d31761f",
+    "source_reference\\Ausgrid_FY2020_original.zip": "974bf919c0ca62150974f10725eef7eae0794b0c1b97104d8de8b6e1b2346864",
+    "source_reference\\Ausgrid_FY2021_original.zip": "3575ecc55877600b4cd3b08ccecdbe233987e30bcd4d26a58aa3434716659287",
+    "source_reference\\Ausgrid_FY2022_original.zip": "7ba3d2ed54fe711bfdf5795ed028b511f3a9922f6685790951a992b8c290e249",
+    "source_reference\\Ausgrid_FY2023_original.zip": "21e8ecd13cea198448c134a21c460e7ac619f0852748f84f4bdabf40f3de231e",
+    "source_reference\\Ausgrid_FY2024_original.zip": "30be21ff0222b7398e225964b713f7827ca0f1f5c39f348f476b7540335cb045"
+  },
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz",
+    "logical_cpus": 8,
+    "worker_threads": 2,
+    "free_storage_bytes": 24208281600,
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "total_ram_bytes": 8391184384,
+    "available_ram_bytes": 1201541120,
+    "physical_cores": 4,
+    "display_devices": [
+      {
+        "DriverDesc": "Intel(R) UHD Graphics 620"
+      }
+    ],
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "3.0.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "xgboost": "3.4.1",
+      "torch": "2.15.0+cpu",
+      "matplotlib": "3.11.2"
+    },
+    "cuda_available": false
+  }
+}

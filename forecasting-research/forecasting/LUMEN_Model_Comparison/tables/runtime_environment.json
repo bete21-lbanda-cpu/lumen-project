@@ -1,0 +1,213 @@
+{
+  "device": "CPU",
+  "workers": "one family at a time, one logical thread per numerical backend",
+  "replicates_per_issue_horizon": 12,
+  "warmup_per_issue_horizon": 2,
+  "issues": [
+    "2024-05-30 06:00:00",
+    "2024-10-27 12:00:00",
+    "2025-03-26 18:00:00"
+  ],
+  "issue_indices": [
+    30,
+    180,
+    330
+  ],
+  "previous_issue_gap_quarter_hours": [
+    116,
+    116,
+    116
+  ],
+  "cold_start": "one fresh child per family; OS cache left as-is",
+  "storage": "same machine and disk; input arrays resident for warm requests",
+  "methodology": "Cold h672 includes full replay from saved endpoint for stateful models. Warm requests use a prior-issue resident state and replay the same new readings. All models receive the same available history; unused readings are irrelevant to some algorithms.",
+  "baseline_host": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\.venv\\Scripts\\python.exe",
+    "cpu": "Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz",
+    "cores_logical": 8,
+    "platform": "Windows-11-10.0.26100-SP0",
+    "threads": 1,
+    "free_bytes": 23260790784,
+    "ram_bytes": 8391184384,
+    "available_ram_bytes": 1438535680,
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "3.0.1",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0",
+      "prophet": "1.5.0",
+      "cmdstanpy": "1.3.2",
+      "stanio": "0.5.1",
+      "holidays": "0.109",
+      "numba": "0.68.1",
+      "llvmlite": "0.50.0",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.7.0",
+      "tqdm": "4.70.1",
+      "python-dateutil": "2.9.0.post0"
+    }
+  },
+  "backends": {
+    "ets": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      }
+    ],
+    "arima": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      }
+    ],
+    "sarima": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      }
+    ],
+    "sarimax": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      }
+    ],
+    "prophet": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      }
+    ],
+    "extra_trees": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      }
+    ],
+    "random_forest": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      }
+    ],
+    "xgboost": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp"
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      }
+    ],
+    "lstm": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libiomp"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libiomp"
+      }
+    ],
+    "transformer": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libiomp"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libiomp"
+      }
+    ]
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0",
+    "statsmodels": "0.15.0",
+    "numba": "0.68.1",
+    "prophet": "1.5.0",
+    "threadpoolctl": "3.7.0"
+  }
+}

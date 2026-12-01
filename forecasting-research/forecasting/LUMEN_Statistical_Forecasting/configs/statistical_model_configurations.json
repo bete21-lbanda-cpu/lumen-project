@@ -1,0 +1,54 @@
+{
+  "families": {
+    "ets": {
+      "candidate": 0,
+      "config": {
+        "damped": true
+      }
+    },
+    "arima": {
+      "candidate": 1,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    "sarima": {
+      "candidate": 1,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    "sarimax": {
+      "candidate": 0,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    "prophet": {
+      "candidate": 0,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    }
+  },
+  "fixed_through": "2024-04-30 23:45:00",
+  "scope": "Within-family settings fixed on development only",
+  "state_update": "Fixed coefficients. Replay only readings available by issue. No FY2025 parameter updates.",
+  "issue_schedule_source": "AI alignment manifests and NPZ axes",
+  "cutoff": "2024-05-01 00:00:00 exclusive",
+  "issue_history_threshold": "At least 168 observations in trailing 672 steps",
+  "source_fingerprints": {
+    "src\\common.py": "af60548c3d308089ec96d0858b2a3d4ed2dd04da39a0169dc5a00fa9eb73a505",
+    "src\\run.py": "f75052e6bac07319030cbcedc9b4ccfec22bc269d053ea88328d27abde479e4e",
+    "src\\stat_models.py": "72db526d2a556eb2da0afa5c2ce4e23eaa43141eb1754dd0ef97c2b7a7ac71fd"
+  }
+}

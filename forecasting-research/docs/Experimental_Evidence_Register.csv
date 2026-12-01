@@ -1,0 +1,7 @@
+evidence,path,provenance,verification
+Station FY2025 metrics and MAPE,forecasting/LUMEN_Statistical_Forecasting/comparison/fy2025/shared_metrics.csv,Final ten-family observed-target evaluation,Cross-checked selected rows
+Aggregate FY2025 metrics and peaks,forecasting/LUMEN_Aggregated_Forecasting/tables/aggregated_horizon_metrics.csv,Final 13-member common panel,Cross-checked selected rows
+Uncertainty and inference benchmark,forecasting/LUMEN_Model_Comparison/tables,Comparative workspace,Archived outputs
+Integration parity,docs/forecasting_verification.log,New run using copied code and original local demo fixtures,See exit code and test log
+Early OCR preprocessing experiment,ocr/README.md,"FYP_Final_Report_V1.pdf, section 5.2; source report retained by team",Report-level evidence only
+Later OCR benchmark and acquisition traces,ocr/README.md,Original benchmark labels and Stage 2 log files unavailable,Unverified from primary records

@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Bankstown 132_11kV",
+  "station_index": 1,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 11
+    }
+  ],
+  "fitting_seconds": 1.0903828000009526,
+  "fit_process_cpu_seconds": 1.0625,
+  "single_issue_inference_seconds": 0.22032169997692108,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 18017,
+  "artifact": "models\\sarimax\\s01.json",
+  "artifact_sha256": "0192cbe44dc948fc796993147bf121750735908f044c142259e6a3b3083c040c",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 173172,
+  "span_steps": 175391,
+  "fit_tuples": 171431,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

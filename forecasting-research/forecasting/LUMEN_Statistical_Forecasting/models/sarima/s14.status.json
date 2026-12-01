@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Maroubra 132_11kV",
+  "station_index": 14,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.14953779999632388,
+  "fit_process_cpu_seconds": 0.15625,
+  "single_issue_inference_seconds": 0.06925329999648966,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17579,
+  "artifact": "models\\sarima\\s14.json",
+  "artifact_sha256": "f2f33a361656f0a09c4b92a6f6ef02bc6a9eddc02d64a93d7fc1cdfe266bc6a4",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165114,
+  "span_steps": 175391,
+  "fit_tuples": 163003,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

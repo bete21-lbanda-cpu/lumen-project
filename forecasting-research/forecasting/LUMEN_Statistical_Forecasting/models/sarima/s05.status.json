@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "City South 132_11kV",
+  "station_index": 5,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.08339270000578836,
+  "fit_process_cpu_seconds": 0.078125,
+  "single_issue_inference_seconds": 0.03680729999905452,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17327,
+  "artifact": "models\\sarima\\s05.json",
+  "artifact_sha256": "5b7f12fba87820bf3c11c51d1b61428513e1359b1b5ca12af0cd98726b2927b4",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165139,
+  "span_steps": 175391,
+  "fit_tuples": 163053,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

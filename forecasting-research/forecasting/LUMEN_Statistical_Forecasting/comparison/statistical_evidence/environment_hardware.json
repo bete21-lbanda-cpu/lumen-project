@@ -1,0 +1,28 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\.venv\\Scripts\\python.exe",
+  "cpu": "Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz",
+  "cores_logical": 8,
+  "platform": "Windows-11-10.0.26100-SP0",
+  "threads": 1,
+  "free_bytes": 23260790784,
+  "ram_bytes": 8391184384,
+  "available_ram_bytes": 1438535680,
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "prophet": "1.5.0",
+    "cmdstanpy": "1.3.2",
+    "stanio": "0.5.1",
+    "holidays": "0.109",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0",
+    "tqdm": "4.70.1",
+    "python-dateutil": "2.9.0.post0"
+  }
+}

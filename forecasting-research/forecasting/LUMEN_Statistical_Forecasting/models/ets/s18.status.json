@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Miranda 33_11kV",
+  "station_index": 18,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "evaluations": 200
+    }
+  ],
+  "fitting_seconds": 0.5468401999969501,
+  "fit_process_cpu_seconds": 0.546875,
+  "single_issue_inference_seconds": 0.04074900000705384,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 20005,
+  "artifact": "models\\ets\\s18.json",
+  "artifact_sha256": "0d5bebf378586b702da7d6d8e4ba86d033f4f12b294c5bc9c8b5098131740f5d",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 166701,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

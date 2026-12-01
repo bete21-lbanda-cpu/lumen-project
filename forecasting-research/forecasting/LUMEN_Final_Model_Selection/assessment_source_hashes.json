@@ -1,0 +1,13 @@
+{
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Aggregated_Forecasting\\tables\\aggregate_verification.json": "23dc76079bddc3a4a301940c44d798e8d52342eff6a178c8eee81d249c9f70fc",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Aggregated_Forecasting\\tables\\aggregated_horizon_metrics.csv": "9ace2ba3dd69f2e253e43f0ef05bba8135040408be27f580937afda08ff86d17",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Aggregated_Forecasting\\tables\\error_cancellation_analysis.csv": "dcf8fb4a1f3c1ce6615d305cd20661bfe67c9b2bf37359da2553440138d27e5a",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Aggregated_Forecasting\\aggregated_forecast_predictions.npz": "15674d61756cb92a036a94433504561ea6ec9ab3868095f4150786af4d117b66",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Statistical_Forecasting\\comparison\\fy2025\\shared_metrics.csv": "5c5dc4693dc192f20b0fa21c8c755fd9b342e8d65fb58e6b3658f6d86c12b041",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Model_Comparison\\tables\\paired_error_comparison.csv": "34f1e359b0f1f0c8ecde78edc2b7f41b1ca519a64266a8004239e0a807e92632",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Model_Comparison\\tables\\statistical_significance_results.csv": "74dfa2bbbb683e53e3dc4c7fd4714b9d75cc59c6ca8d3ddb13a65a0dac7fd93e",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Model_Comparison\\tables\\standardised_runtime_benchmark.csv": "83bd85e4e55b44071d5d301eeadced68ec34ce6afad494a70fb3b71e78db8bd8",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Model_Comparison\\tables\\development_vs_independent.csv": "769cb56f9532f14da6e775ff19a8c8c2107b3d838a46fd968e10c965dcede31e",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Model_Comparison\\tables\\engineering_decision_matrix.csv": "0ab3246dc06021c5a8961bb39e3fe62671fe572b9e297848bd8f370473ddaf10",
+  "C:\\Users\\Admin\\Desktop\\PROJECT\\load_forecasting\\LUMEN_Model_Comparison\\tables\\decision_matrix_sensitivity.csv": "626ca9e5d24baeb963b38fd064a505f85c859c60ca1d4d5d9c299b2955ac3696"
+}

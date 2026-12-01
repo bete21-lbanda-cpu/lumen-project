@@ -1,0 +1,13 @@
+scope,panel,model,steps,approved,mae_mw,rmse_mw,mape_pct,wape_pct,scored_points,mape_positive_points,source
+Individual,all_ten_families,sarimax,4,yes,0.6564678561913369,1.1411131191837307,5.194740594088852,3.4239989014775833,44196,44180,forecasting/LUMEN_Statistical_Forecasting/comparison/fy2025/shared_metrics.csv
+Individual,all_ten_families,xgboost,4,no,1.047980226682699,1.659651572149675,9.740693607494235,5.466045459940895,44196,44180,forecasting/LUMEN_Statistical_Forecasting/comparison/fy2025/shared_metrics.csv
+Individual,all_ten_families,sarimax,96,no,1.944038521408021,2.956988209556045,15.384783229399618,10.129480348754381,1057405,1057135,forecasting/LUMEN_Statistical_Forecasting/comparison/fy2025/shared_metrics.csv
+Individual,all_ten_families,xgboost,96,yes,1.6012902117650634,2.617784752744326,13.1811722461697,8.343578357171143,1057405,1057135,forecasting/LUMEN_Statistical_Forecasting/comparison/fy2025/shared_metrics.csv
+Individual,all_ten_families,sarimax,672,no,3.0325537941682748,4.327635171402142,25.34783656753578,15.770296694774476,7291267,7289362,forecasting/LUMEN_Statistical_Forecasting/comparison/fy2025/shared_metrics.csv
+Individual,all_ten_families,xgboost,672,yes,1.997138800751024,3.1748606717634242,15.793489254616189,10.38579150320658,7291267,7289362,forecasting/LUMEN_Statistical_Forecasting/comparison/fy2025/shared_metrics.csv
+Combined 31,matched_all_13,sarimax,4,yes,12.520312443740181,18.578354975357353,2.1247106407505116,2.102999855073297,1354,1354,forecasting/LUMEN_Aggregated_Forecasting/tables/aggregated_horizon_metrics.csv
+Combined 31,matched_all_13,xgboost,4,no,22.959996375183245,33.627899898938736,3.8562449369964518,3.856522691942478,1354,1354,forecasting/LUMEN_Aggregated_Forecasting/tables/aggregated_horizon_metrics.csv
+Combined 31,matched_all_13,sarimax,96,no,46.200721208340326,64.15656203703917,7.950056803709813,7.772325093117,32358,32358,forecasting/LUMEN_Aggregated_Forecasting/tables/aggregated_horizon_metrics.csv
+Combined 31,matched_all_13,xgboost,96,yes,37.90465914763828,58.039339692941795,6.293380424253102,6.3766825654239385,32358,32358,forecasting/LUMEN_Aggregated_Forecasting/tables/aggregated_horizon_metrics.csv
+Combined 31,matched_all_13,sarimax,672,no,73.28707476044238,95.44875350777839,12.738559572180685,12.321602058213465,221614,221614,forecasting/LUMEN_Aggregated_Forecasting/tables/aggregated_horizon_metrics.csv
+Combined 31,matched_all_13,xgboost,672,yes,50.472711198587284,74.2613877975125,8.35974075783809,8.485870997320905,221614,221614,forecasting/LUMEN_Aggregated_Forecasting/tables/aggregated_horizon_metrics.csv

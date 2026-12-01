@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Miranda 33_11kV",
+  "station_index": 18,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.11266549999709241,
+  "fit_process_cpu_seconds": 0.109375,
+  "single_issue_inference_seconds": 0.05678559999796562,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17662,
+  "artifact": "models\\sarima\\s18.json",
+  "artifact_sha256": "087ce0f6cd56ccdb8601906111f64c5bc061dc3eb8b03fc95b4b36a2af560d40",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 166701,
+  "span_steps": 175391,
+  "fit_tuples": 164562,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}

@@ -1,0 +1,5541 @@
+{
+  "station_artifacts": [
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Auburn 33_11kV",
+      "station_index": 0,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 140
+        }
+      ],
+      "fitting_seconds": 0.335329300025478,
+      "fit_process_cpu_seconds": 0.328125,
+      "single_issue_inference_seconds": 0.03475890000117943,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19892,
+      "artifact": "models\\ets\\s00.json",
+      "artifact_sha256": "7e4632824a4d7e5e14bfd9d354973893efe79741d176a1dbaaa419dba1d977d3",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Bankstown 132_11kV",
+      "station_index": 1,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "evaluations": 235
+        }
+      ],
+      "fitting_seconds": 0.5518598000053316,
+      "fit_process_cpu_seconds": 0.546875,
+      "single_issue_inference_seconds": 0.035371200006920844,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20038,
+      "artifact": "models\\ets\\s01.json",
+      "artifact_sha256": "c5c81f52b146d7d2ba308960719a01dc0a194af41ecd87d97b65b3d7521e7f12",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 173172,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Blakehurst 33_11kV",
+      "station_index": 2,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 190
+        }
+      ],
+      "fitting_seconds": 0.43713299999944866,
+      "fit_process_cpu_seconds": 0.4375,
+      "single_issue_inference_seconds": 0.036554899998009205,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19728,
+      "artifact": "models\\ets\\s02.json",
+      "artifact_sha256": "244ca7abf8996d40fac4cb42069ab40f7f5fac5a9d2c7c453235327badc184da",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165134,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Campsie 33_11kV",
+      "station_index": 3,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 240
+        }
+      ],
+      "fitting_seconds": 0.5948976000072435,
+      "fit_process_cpu_seconds": 0.546875,
+      "single_issue_inference_seconds": 0.04820670001208782,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19979,
+      "artifact": "models\\ets\\s03.json",
+      "artifact_sha256": "051497f503e2befab53017e2558148461c7a53bd1c6af02d7cfcf2268d066fe2",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166488,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Castle Cove 132_11kV",
+      "station_index": 4,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 115
+        }
+      ],
+      "fitting_seconds": 0.3596038999967277,
+      "fit_process_cpu_seconds": 0.359375,
+      "single_issue_inference_seconds": 0.054027599981054664,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19947,
+      "artifact": "models\\ets\\s04.json",
+      "artifact_sha256": "397740f981ce35069187b17a0cf85f44012162aabe2e2f1570847130b1afe5d7",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165090,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "City South 132_11kV",
+      "station_index": 5,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 240
+        }
+      ],
+      "fitting_seconds": 0.6878736999933608,
+      "fit_process_cpu_seconds": 0.6875,
+      "single_issue_inference_seconds": 0.039015700021991506,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19702,
+      "artifact": "models\\ets\\s05.json",
+      "artifact_sha256": "46f40a6a8eea6dce6885fdd921f9f9dd82cd6991db1e39da2cc96822918e34c9",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Clovelly 132_11kV",
+      "station_index": 6,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 215
+        }
+      ],
+      "fitting_seconds": 0.4976078000036068,
+      "fit_process_cpu_seconds": 0.5,
+      "single_issue_inference_seconds": 0.03727299999445677,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20001,
+      "artifact": "models\\ets\\s06.json",
+      "artifact_sha256": "f8ea79b0425f5a1dcef685c854aa52bf6e8a7d756b78b33ce29685f3f74b148c",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164728,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Cronulla 132_11kV",
+      "station_index": 7,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 195
+        }
+      ],
+      "fitting_seconds": 0.4366266999859363,
+      "fit_process_cpu_seconds": 0.4375,
+      "single_issue_inference_seconds": 0.03539269999600947,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20026,
+      "artifact": "models\\ets\\s07.json",
+      "artifact_sha256": "cf08273ef42188f1c79245905a303ef14e7479fdf0f60d5cd2da6175048582d9",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165133,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Crows Nest 132_11kV",
+      "station_index": 8,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "evaluations": 275
+        }
+      ],
+      "fitting_seconds": 0.6216871000069659,
+      "fit_process_cpu_seconds": 0.625,
+      "single_issue_inference_seconds": 0.033797799987951294,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19974,
+      "artifact": "models\\ets\\s08.json",
+      "artifact_sha256": "21b649843eab40e1c905f48309c0f9db701c3192ed5a16b09e22bcc6441ba5f5",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166661,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dalley St 132_11kV",
+      "station_index": 9,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 270
+        }
+      ],
+      "fitting_seconds": 0.7684880000015255,
+      "fit_process_cpu_seconds": 0.765625,
+      "single_issue_inference_seconds": 0.047068399988347664,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19879,
+      "artifact": "models\\ets\\s09.json",
+      "artifact_sha256": "c9afa165fe0f0cedacee49e60854a4762e631be102f97944478a24c0be836253",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164913,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dee Why West 33_11kV",
+      "station_index": 10,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 205
+        }
+      ],
+      "fitting_seconds": 0.5580908000119962,
+      "fit_process_cpu_seconds": 0.5625,
+      "single_issue_inference_seconds": 0.03888899998855777,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20020,
+      "artifact": "models\\ets\\s10.json",
+      "artifact_sha256": "9e4ad76f933ff9d44f3b484b600f0017b510fe40fb558968e243aafcb7f967b2",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165138,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Gore Hill 33_11kV",
+      "station_index": 11,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 110
+        }
+      ],
+      "fitting_seconds": 0.27791459998115897,
+      "fit_process_cpu_seconds": 0.25,
+      "single_issue_inference_seconds": 0.03401040000608191,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19987,
+      "artifact": "models\\ets\\s11.json",
+      "artifact_sha256": "88775c23d025f62ba919b3b018bf142a2180803f873e92961d43f30a7b464449",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166810,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Hornsby 132_11kV",
+      "station_index": 12,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 165
+        }
+      ],
+      "fitting_seconds": 0.42171049999888055,
+      "fit_process_cpu_seconds": 0.421875,
+      "single_issue_inference_seconds": 0.039461800013668835,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19919,
+      "artifact": "models\\ets\\s12.json",
+      "artifact_sha256": "c60f3c9025955972befb7ad2ab94c4f8b39d79bb1a69d80541f61f93ad5735c6",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165043,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Killarney 33_11kV",
+      "station_index": 13,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 200
+        }
+      ],
+      "fitting_seconds": 0.47027499999967404,
+      "fit_process_cpu_seconds": 0.46875,
+      "single_issue_inference_seconds": 0.038522499991813675,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19708,
+      "artifact": "models\\ets\\s13.json",
+      "artifact_sha256": "b1f5edb6a96cfa8dcba4e4a4795cefbf3c0445b8bfc12a233a2a4fa78cd94fbb",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164631,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Maroubra 132_11kV",
+      "station_index": 14,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 195
+        }
+      ],
+      "fitting_seconds": 0.45786880000378005,
+      "fit_process_cpu_seconds": 0.453125,
+      "single_issue_inference_seconds": 0.03537470000446774,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19975,
+      "artifact": "models\\ets\\s14.json",
+      "artifact_sha256": "c87cf4ccb725350d592e0a0c94081f1380949964de8f7043d82bc676d2c89a14",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165114,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mascot 33_11kV",
+      "station_index": 15,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 280
+        }
+      ],
+      "fitting_seconds": 0.6244605999963824,
+      "fit_process_cpu_seconds": 0.625,
+      "single_issue_inference_seconds": 0.035242100013419986,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19964,
+      "artifact": "models\\ets\\s15.json",
+      "artifact_sha256": "9367dc09da4a61b47f3bae4783dcd419e7bb8207143a41e53f97795529fec3b9",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165185,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Meadowbank 132_11kV",
+      "station_index": 16,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 290
+        }
+      ],
+      "fitting_seconds": 0.6575862000172492,
+      "fit_process_cpu_seconds": 0.640625,
+      "single_issue_inference_seconds": 0.06299750000471249,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20049,
+      "artifact": "models\\ets\\s16.json",
+      "artifact_sha256": "6da739317ef64d7806da97e88af2887a8ffa2d4435c09cc89ebf5b4b7829313a",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Menai 132_11kV",
+      "station_index": 17,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 185
+        }
+      ],
+      "fitting_seconds": 0.5646094999974594,
+      "fit_process_cpu_seconds": 0.546875,
+      "single_issue_inference_seconds": 0.04704419997869991,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20083,
+      "artifact": "models\\ets\\s17.json",
+      "artifact_sha256": "7ab373ab7ebb4b5c2c0066a09060052ea4ffa65beb4db582d94496b83db8748f",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164463,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Miranda 33_11kV",
+      "station_index": 18,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "evaluations": 200
+        }
+      ],
+      "fitting_seconds": 0.5468401999969501,
+      "fit_process_cpu_seconds": 0.546875,
+      "single_issue_inference_seconds": 0.04074900000705384,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20005,
+      "artifact": "models\\ets\\s18.json",
+      "artifact_sha256": "0d5bebf378586b702da7d6d8e4ba86d033f4f12b294c5bc9c8b5098131740f5d",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166701,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mortdale 33_11kV",
+      "station_index": 19,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 180
+        }
+      ],
+      "fitting_seconds": 0.43366849998710677,
+      "fit_process_cpu_seconds": 0.4375,
+      "single_issue_inference_seconds": 0.03593290000571869,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20008,
+      "artifact": "models\\ets\\s19.json",
+      "artifact_sha256": "f84fcd5ee92f94fcdf5e01f374611b1978dfe4cd148bb52ae9415c410f5574e9",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165059,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mosman 132_11kV",
+      "station_index": 20,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 230
+        }
+      ],
+      "fitting_seconds": 0.5321925000171177,
+      "fit_process_cpu_seconds": 0.53125,
+      "single_issue_inference_seconds": 0.03664440001011826,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19965,
+      "artifact": "models\\ets\\s20.json",
+      "artifact_sha256": "39428cb61240e73f9291bc10c5bd5dd77b0e07bddfc1cbcee117279d26b4e2a7",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165235,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Narrabeen 33_11kV",
+      "station_index": 21,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "evaluations": 130
+        }
+      ],
+      "fitting_seconds": 0.3078244000207633,
+      "fit_process_cpu_seconds": 0.3125,
+      "single_issue_inference_seconds": 0.03523690000292845,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19667,
+      "artifact": "models\\ets\\s21.json",
+      "artifact_sha256": "e4b0f39abf7eef63f145849d6a1b90d5e1306747f7fb4862be6f2516a238c4b6",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163171,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "North Sydney 132_11kV",
+      "station_index": 22,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 180
+        }
+      ],
+      "fitting_seconds": 0.45087299999431707,
+      "fit_process_cpu_seconds": 0.4375,
+      "single_issue_inference_seconds": 0.05851480001001619,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20051,
+      "artifact": "models\\ets\\s22.json",
+      "artifact_sha256": "b7bab9d360f1b92ed5c4b9b6e7fd3f4f5549346c787acc1256f99140721cf4d0",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 161948,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Paddington 33_11kV",
+      "station_index": 23,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 180
+        }
+      ],
+      "fitting_seconds": 0.6990968000027351,
+      "fit_process_cpu_seconds": 0.546875,
+      "single_issue_inference_seconds": 0.06349640002008528,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20029,
+      "artifact": "models\\ets\\s23.json",
+      "artifact_sha256": "aba9187eb1375ec957dc726585012829589a0608a702f6f81c72e87c9b89ea67",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165117,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pennant Hills 132_11kV",
+      "station_index": 24,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 240
+        }
+      ],
+      "fitting_seconds": 0.7509801000123844,
+      "fit_process_cpu_seconds": 0.75,
+      "single_issue_inference_seconds": 0.04556699999375269,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19989,
+      "artifact": "models\\ets\\s24.json",
+      "artifact_sha256": "fd8e6158db50622ac11f77d524eaae925951d319baa955714b2d646b80aa367a",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165606,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Potts Hill 132_11kV",
+      "station_index": 25,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 130
+        }
+      ],
+      "fitting_seconds": 0.391692500008503,
+      "fit_process_cpu_seconds": 0.390625,
+      "single_issue_inference_seconds": 0.048816599999554455,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20012,
+      "artifact": "models\\ets\\s25.json",
+      "artifact_sha256": "9ff9ffe5bf812a950053ca206b8f582f6eb338c06f5c397f08d1c6c36409f01b",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165583,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pymble 33_11kV",
+      "station_index": 26,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 270
+        }
+      ],
+      "fitting_seconds": 0.785847899998771,
+      "fit_process_cpu_seconds": 0.796875,
+      "single_issue_inference_seconds": 0.04683490001480095,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20033,
+      "artifact": "models\\ets\\s26.json",
+      "artifact_sha256": "00240e449129a96f97c3637cb235000816fc711c1f7190713d7150ef016a8bf0",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Revesby 132_11kV",
+      "station_index": 27,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 190
+        }
+      ],
+      "fitting_seconds": 0.6563407999929041,
+      "fit_process_cpu_seconds": 0.546875,
+      "single_issue_inference_seconds": 0.07181180000770837,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19962,
+      "artifact": "models\\ets\\s27.json",
+      "artifact_sha256": "8b5f7cc6d149258cccf34186a8148d6d2c1725b00007aa4fc9511a7ffdc2c3cb",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165393,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Rose Bay 132_11kV",
+      "station_index": 28,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 135
+        }
+      ],
+      "fitting_seconds": 0.5114199000236113,
+      "fit_process_cpu_seconds": 0.5,
+      "single_issue_inference_seconds": 0.0552492999995593,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19958,
+      "artifact": "models\\ets\\s28.json",
+      "artifact_sha256": "f23fe5a0f8516591f9c0c77d8a50d9687f4d34d8904fd89f03537a864650ee0f",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163932,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Strathfield South 132_11kV",
+      "station_index": 29,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 95
+        }
+      ],
+      "fitting_seconds": 0.2643940999987535,
+      "fit_process_cpu_seconds": 0.21875,
+      "single_issue_inference_seconds": 0.05093150000902824,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 20183,
+      "artifact": "models\\ets\\s29.json",
+      "artifact_sha256": "d11e26dfccf62b3f094bf4f34a811cae998d296ff2703f90ea8a30390c401159",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2021-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 97144,
+      "span_steps": 105215,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "ets",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Waverley 132_11kV",
+      "station_index": 30,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "L-BFGS-B",
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "evaluations": 225
+        }
+      ],
+      "fitting_seconds": 0.8333200000051875,
+      "fit_process_cpu_seconds": 0.765625,
+      "single_issue_inference_seconds": 0.056069300015224144,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 19932,
+      "artifact": "models\\ets\\s30.json",
+      "artifact_sha256": "a29822281d2d357faf736b7af3bcaf3f06b5ae62ac557b7e64168bf341eeec6f",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166976,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "damped": true
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Auburn 33_11kV",
+      "station_index": 0,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.044438400014769286,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.03972760000033304,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17030,
+      "artifact": "models\\arima\\s00.json",
+      "artifact_sha256": "6d269459589751a6ce0a0b269774402e6129ffd5819945eb16fe5bdb58028cfa",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 165075,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Bankstown 132_11kV",
+      "station_index": 1,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.045130399987101555,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.03822509999736212,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17058,
+      "artifact": "models\\arima\\s01.json",
+      "artifact_sha256": "e994148d413179336ca59a346fef5ca478c2bfb5055b7495be6657774de73db2",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 173172,
+      "span_steps": 175391,
+      "fit_tuples": 173125,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Blakehurst 33_11kV",
+      "station_index": 2,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.04302410001400858,
+      "fit_process_cpu_seconds": 0.03125,
+      "single_issue_inference_seconds": 0.03934059999301098,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17035,
+      "artifact": "models\\arima\\s02.json",
+      "artifact_sha256": "cb43761427ee00bd099083a0ff5f96a2cb859c5a069a24ed34a6be88d143329f",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165134,
+      "span_steps": 175391,
+      "fit_tuples": 165060,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Campsie 33_11kV",
+      "station_index": 3,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.04274259999510832,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.03873090000706725,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17701,
+      "artifact": "models\\arima\\s03.json",
+      "artifact_sha256": "3736c9de6d9d02af6ff3d958390ff5557dc3605820cdc577480793fdf80f12ef",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166488,
+      "span_steps": 175391,
+      "fit_tuples": 166418,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Castle Cove 132_11kV",
+      "station_index": 4,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.04415810000500642,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.039240799989784136,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17706,
+      "artifact": "models\\arima\\s04.json",
+      "artifact_sha256": "c1e20492740751b893023ca9b02471207b0d967f21744142a8fbd8bd1f99a2f8",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165090,
+      "span_steps": 175391,
+      "fit_tuples": 165022,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "City South 132_11kV",
+      "station_index": 5,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.043125800002599135,
+      "fit_process_cpu_seconds": 0.03125,
+      "single_issue_inference_seconds": 0.05767280000145547,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17705,
+      "artifact": "models\\arima\\s05.json",
+      "artifact_sha256": "a5d13028b006da50434264897a01e79d0f7c9dba6e430f373896f3ec9777cc53",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 165075,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Clovelly 132_11kV",
+      "station_index": 6,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.05859420000342652,
+      "fit_process_cpu_seconds": 0.0625,
+      "single_issue_inference_seconds": 0.054036299989093095,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17060,
+      "artifact": "models\\arima\\s06.json",
+      "artifact_sha256": "daadf1c68e4fdd08a2053aa7a7fee3948744565e1a5237d20e1b1a691cf16f9b",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164728,
+      "span_steps": 175391,
+      "fit_tuples": 164654,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Cronulla 132_11kV",
+      "station_index": 7,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.05359550000866875,
+      "fit_process_cpu_seconds": 0.0625,
+      "single_issue_inference_seconds": 0.05162749998271465,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17703,
+      "artifact": "models\\arima\\s07.json",
+      "artifact_sha256": "d901a4931b64b97d115f57dc97087e89de934215feabfa9ff20a193e13e686f7",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165133,
+      "span_steps": 175391,
+      "fit_tuples": 165060,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Crows Nest 132_11kV",
+      "station_index": 8,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.0665212000021711,
+      "fit_process_cpu_seconds": 0.078125,
+      "single_issue_inference_seconds": 0.057408599997870624,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17703,
+      "artifact": "models\\arima\\s08.json",
+      "artifact_sha256": "26056cebcd9184f8f6c1756727e16eef181b5126bc6b70618aa6deeaa4e131c8",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166661,
+      "span_steps": 175391,
+      "fit_tuples": 166607,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dalley St 132_11kV",
+      "station_index": 9,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.06389970000600442,
+      "fit_process_cpu_seconds": 0.0625,
+      "single_issue_inference_seconds": 0.05445339999278076,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17670,
+      "artifact": "models\\arima\\s09.json",
+      "artifact_sha256": "7bf222cbd0b862516debd171fba983851b4a70059a6520e58c1b6ec7b0e897da",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164913,
+      "span_steps": 175391,
+      "fit_tuples": 164845,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dee Why West 33_11kV",
+      "station_index": 10,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.056027599988738075,
+      "fit_process_cpu_seconds": 0.0625,
+      "single_issue_inference_seconds": 0.05371099998592399,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17072,
+      "artifact": "models\\arima\\s10.json",
+      "artifact_sha256": "bc4e9cf16e1e2f2233b57f09a36ed101805fda40ca33636917ec5a097428e930",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165138,
+      "span_steps": 175391,
+      "fit_tuples": 165072,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Gore Hill 33_11kV",
+      "station_index": 11,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.06414980001864024,
+      "fit_process_cpu_seconds": 0.0625,
+      "single_issue_inference_seconds": 0.06006899999920279,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17711,
+      "artifact": "models\\arima\\s11.json",
+      "artifact_sha256": "e5a72568565d8af2a7e56d46204cb2930bfeebdf1e0afa66b5d0881ebadf5e27",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166810,
+      "span_steps": 175391,
+      "fit_tuples": 166760,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Hornsby 132_11kV",
+      "station_index": 12,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.05469370001810603,
+      "fit_process_cpu_seconds": 0.0625,
+      "single_issue_inference_seconds": 0.050150199997005984,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17698,
+      "artifact": "models\\arima\\s12.json",
+      "artifact_sha256": "62f5c51251f8e1962079adee4d2e843cd69fb2db0cb639fe879f0bc554a4e5df",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165043,
+      "span_steps": 175391,
+      "fit_tuples": 164977,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Killarney 33_11kV",
+      "station_index": 13,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.044419299985747784,
+      "fit_process_cpu_seconds": 0.03125,
+      "single_issue_inference_seconds": 0.04467329999897629,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17035,
+      "artifact": "models\\arima\\s13.json",
+      "artifact_sha256": "1330a48ccf7f0298e1bc2a5eda3d35390347b278eec3c5c3c3e2f8fb5d2eddea",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164631,
+      "span_steps": 175391,
+      "fit_tuples": 164565,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Maroubra 132_11kV",
+      "station_index": 14,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.04186749999644235,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.038956500007770956,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17058,
+      "artifact": "models\\arima\\s14.json",
+      "artifact_sha256": "8d43016a9a65c15f70012c0f9967f08d7b5c52450cf8060f3711e1eb0a98652e",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165114,
+      "span_steps": 175391,
+      "fit_tuples": 165040,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mascot 33_11kV",
+      "station_index": 15,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.042312300007324666,
+      "fit_process_cpu_seconds": 0.03125,
+      "single_issue_inference_seconds": 0.03828740000608377,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17044,
+      "artifact": "models\\arima\\s15.json",
+      "artifact_sha256": "1fb6f12f8b89e91713ba016f9796978d0944d79c4390d9b4c217a3752b9d4184",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165185,
+      "span_steps": 175391,
+      "fit_tuples": 165062,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Meadowbank 132_11kV",
+      "station_index": 16,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.040692799986572936,
+      "fit_process_cpu_seconds": 0.03125,
+      "single_issue_inference_seconds": 0.03722080000443384,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17703,
+      "artifact": "models\\arima\\s16.json",
+      "artifact_sha256": "c0c59890fcb2cc6d05ec2272414c153e4ed2840b93581a5ac8b074acc3573bcb",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 165075,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Menai 132_11kV",
+      "station_index": 17,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.04807920000166632,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.04041090002283454,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17697,
+      "artifact": "models\\arima\\s17.json",
+      "artifact_sha256": "567e455de7377b7a1815307d5398e2b3741cc607da26b22c61fbb10cdafe4b3a",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164463,
+      "span_steps": 175391,
+      "fit_tuples": 164388,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Miranda 33_11kV",
+      "station_index": 18,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.045063499972457066,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.039445700007490814,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17691,
+      "artifact": "models\\arima\\s18.json",
+      "artifact_sha256": "65b591a510bc877b37dc904070e6801871610892f96c09269553bc50f3c5b61c",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166701,
+      "span_steps": 175391,
+      "fit_tuples": 166614,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mortdale 33_11kV",
+      "station_index": 19,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.04179560000193305,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.03927159999147989,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17702,
+      "artifact": "models\\arima\\s19.json",
+      "artifact_sha256": "6063e5620cf25cc8f6aa9c4614e515c623e69da56be04ea45bb4331514b7f871",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165059,
+      "span_steps": 175391,
+      "fit_tuples": 164987,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mosman 132_11kV",
+      "station_index": 20,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.04165100000682287,
+      "fit_process_cpu_seconds": 0.03125,
+      "single_issue_inference_seconds": 0.03858420002507046,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17687,
+      "artifact": "models\\arima\\s20.json",
+      "artifact_sha256": "aea543ae5eb7342d992df2d71db488d18070e5c53165da7dce14c784ebf1d0c0",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165235,
+      "span_steps": 175391,
+      "fit_tuples": 165173,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Narrabeen 33_11kV",
+      "station_index": 21,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.04703810001956299,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.04556929998216219,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17044,
+      "artifact": "models\\arima\\s21.json",
+      "artifact_sha256": "e2016d6a75b6880de1a076307232683518643b03ed2659eddfff268228267ce0",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163171,
+      "span_steps": 175391,
+      "fit_tuples": 163099,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "North Sydney 132_11kV",
+      "station_index": 22,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.044404599990230054,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.044302199996309355,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17707,
+      "artifact": "models\\arima\\s22.json",
+      "artifact_sha256": "b9f40c703e609cd1804fa2de37387f39ea5a5a9dc1617bb951bc7304d6c1a18c",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 161948,
+      "span_steps": 175391,
+      "fit_tuples": 161890,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Paddington 33_11kV",
+      "station_index": 23,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.047271300019929186,
+      "fit_process_cpu_seconds": 0.0625,
+      "single_issue_inference_seconds": 0.040184999990742654,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17710,
+      "artifact": "models\\arima\\s23.json",
+      "artifact_sha256": "9c83e27c8caf558524c7ba21298822d181a7c4cbc4ad988ccc026bd723a24fbd",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165117,
+      "span_steps": 175391,
+      "fit_tuples": 165049,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pennant Hills 132_11kV",
+      "station_index": 24,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.042642899992642924,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.04171109999879263,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17725,
+      "artifact": "models\\arima\\s24.json",
+      "artifact_sha256": "6f0a95e9b0186535c291639c692381927f2eed3d725b0c6b12443cbc85dec775",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165606,
+      "span_steps": 175391,
+      "fit_tuples": 165540,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Potts Hill 132_11kV",
+      "station_index": 25,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.04180300000007264,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.040807099983794615,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17053,
+      "artifact": "models\\arima\\s25.json",
+      "artifact_sha256": "8a9163ab831813198e0d3a301e862486907b8bb663a0fab4c297fca00ed03880",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165583,
+      "span_steps": 175391,
+      "fit_tuples": 165523,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pymble 33_11kV",
+      "station_index": 26,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.05930540000554174,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.054169800016097724,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17699,
+      "artifact": "models\\arima\\s26.json",
+      "artifact_sha256": "91a4d9732324a264d2f099c100803a33da1bab9e8005cc078fbee780fd21a56f",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 165075,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Revesby 132_11kV",
+      "station_index": 27,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.05406379999476485,
+      "fit_process_cpu_seconds": 0.03125,
+      "single_issue_inference_seconds": 0.058235400007106364,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17047,
+      "artifact": "models\\arima\\s27.json",
+      "artifact_sha256": "7cb413727fb4663be76cf3bebb8c44ff74232f0134698306babd3351025d1418",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165393,
+      "span_steps": 175391,
+      "fit_tuples": 165308,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Rose Bay 132_11kV",
+      "station_index": 28,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.06029990001115948,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.05463420000160113,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17703,
+      "artifact": "models\\arima\\s28.json",
+      "artifact_sha256": "a7289190215fade929585192ce296ac8b8bd2fc1d8dddbbbe23dcf219d64b91c",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163932,
+      "span_steps": 175391,
+      "fit_tuples": 163878,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Strathfield South 132_11kV",
+      "station_index": 29,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.03450049998355098,
+      "fit_process_cpu_seconds": 0.03125,
+      "single_issue_inference_seconds": 0.052342699986184016,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17715,
+      "artifact": "models\\arima\\s29.json",
+      "artifact_sha256": "e041ef25e24b54fa651d284e1df795e18dc8f632b8e3b5795a803088bc853a6a",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2021-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 97144,
+      "span_steps": 105215,
+      "fit_tuples": 97104,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "arima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Waverley 132_11kV",
+      "station_index": 30,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS conditional Gaussian",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.06034469997393899,
+      "fit_process_cpu_seconds": 0.046875,
+      "single_issue_inference_seconds": 0.05584479999379255,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17709,
+      "artifact": "models\\arima\\s30.json",
+      "artifact_sha256": "5493f91c9c299b4ba3bef480f4b868bdc1ced7c6774c569c3e76810dfb6aebc4",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166976,
+      "span_steps": 175391,
+      "fit_tuples": 166924,
+      "config": {
+        "order": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Auburn 33_11kV",
+      "station_index": 0,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.10599050001474097,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.053813900012755767,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17666,
+      "artifact": "models\\sarima\\s00.json",
+      "artifact_sha256": "e2cd3c9c0b79c7fa56c7de06df5c17386a7fdade156da3413cc5c346555d0f43",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 163053,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Bankstown 132_11kV",
+      "station_index": 1,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.10236339998664334,
+      "fit_process_cpu_seconds": 0.09375,
+      "single_issue_inference_seconds": 0.04548650002107024,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17611,
+      "artifact": "models\\sarima\\s01.json",
+      "artifact_sha256": "aadbc6f4e2ebc4367e4b03c40ac28194255220775fc7d6afe259d3c3ad5cdbb6",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 173172,
+      "span_steps": 175391,
+      "fit_tuples": 171461,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Blakehurst 33_11kV",
+      "station_index": 2,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.08947039998020045,
+      "fit_process_cpu_seconds": 0.078125,
+      "single_issue_inference_seconds": 0.037390499986940995,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17193,
+      "artifact": "models\\sarima\\s02.json",
+      "artifact_sha256": "d4251ee89f19b4a12c3f6f5138a3285f9be65193b1b48f6124f4d3722179e453",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165134,
+      "span_steps": 175391,
+      "fit_tuples": 163043,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Campsie 33_11kV",
+      "station_index": 3,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.08422450002399273,
+      "fit_process_cpu_seconds": 0.09375,
+      "single_issue_inference_seconds": 0.0418956000066828,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17558,
+      "artifact": "models\\sarima\\s03.json",
+      "artifact_sha256": "f6d87b1a76d44b32b15a4193c14bc46bdf5ab3a5deae3a4645e5148d96fcd5f0",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166488,
+      "span_steps": 175391,
+      "fit_tuples": 164326,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Castle Cove 132_11kV",
+      "station_index": 4,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.08572919998550788,
+      "fit_process_cpu_seconds": 0.09375,
+      "single_issue_inference_seconds": 0.038596400001551956,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17589,
+      "artifact": "models\\sarima\\s04.json",
+      "artifact_sha256": "ed0b58ca658c21893dc16c0c9f93cfa58efb369a8c5a4c3494f2c3a457d0a361",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165090,
+      "span_steps": 175391,
+      "fit_tuples": 162955,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "City South 132_11kV",
+      "station_index": 5,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.08339270000578836,
+      "fit_process_cpu_seconds": 0.078125,
+      "single_issue_inference_seconds": 0.03680729999905452,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17327,
+      "artifact": "models\\sarima\\s05.json",
+      "artifact_sha256": "5b7f12fba87820bf3c11c51d1b61428513e1359b1b5ca12af0cd98726b2927b4",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 163053,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Clovelly 132_11kV",
+      "station_index": 6,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.08021810001810081,
+      "fit_process_cpu_seconds": 0.078125,
+      "single_issue_inference_seconds": 0.034569699986604974,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17617,
+      "artifact": "models\\sarima\\s06.json",
+      "artifact_sha256": "ef36ec056a6b11557c6637901343f53dd97ceb69e6c6e03e9526521367c8e2b4",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164728,
+      "span_steps": 175391,
+      "fit_tuples": 162533,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Cronulla 132_11kV",
+      "station_index": 7,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.08011949999490753,
+      "fit_process_cpu_seconds": 0.078125,
+      "single_issue_inference_seconds": 0.04120040000998415,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17601,
+      "artifact": "models\\sarima\\s07.json",
+      "artifact_sha256": "8d290e557db02bbc59afb7c55e1f33dc314774997e0cc4846b670c27b5dc7203",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165133,
+      "span_steps": 175391,
+      "fit_tuples": 163042,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Crows Nest 132_11kV",
+      "station_index": 8,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.08814710000297055,
+      "fit_process_cpu_seconds": 0.078125,
+      "single_issue_inference_seconds": 0.03633329999865964,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17633,
+      "artifact": "models\\sarima\\s08.json",
+      "artifact_sha256": "0ebdf40485af7be2c48d06fbe6eb074da6a6628ccfe94c01fef22e795444ba77",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166661,
+      "span_steps": 175391,
+      "fit_tuples": 164577,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dalley St 132_11kV",
+      "station_index": 9,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.08805270001175813,
+      "fit_process_cpu_seconds": 0.09375,
+      "single_issue_inference_seconds": 0.0373775000043679,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17432,
+      "artifact": "models\\sarima\\s09.json",
+      "artifact_sha256": "2a1355ec99dec9990a64e77d19b5a83e797608eb71bae2db5b79d065d13b131d",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164913,
+      "span_steps": 175391,
+      "fit_tuples": 162793,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dee Why West 33_11kV",
+      "station_index": 10,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.08700759999919683,
+      "fit_process_cpu_seconds": 0.078125,
+      "single_issue_inference_seconds": 0.04148620000341907,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17632,
+      "artifact": "models\\sarima\\s10.json",
+      "artifact_sha256": "0f197ccf0562c2d2255bf5c091b918101efe40929e671b90b78e776c7a6a17fa",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165138,
+      "span_steps": 175391,
+      "fit_tuples": 163051,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Gore Hill 33_11kV",
+      "station_index": 11,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.0937223999935668,
+      "fit_process_cpu_seconds": 0.09375,
+      "single_issue_inference_seconds": 0.04315509999287315,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17592,
+      "artifact": "models\\sarima\\s11.json",
+      "artifact_sha256": "3692f9a3c6ccfab8b135bf8c1bd2c80ee2887a38cdf0cf664fbe60e84c005e02",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166810,
+      "span_steps": 175391,
+      "fit_tuples": 164778,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Hornsby 132_11kV",
+      "station_index": 12,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.14851110000745393,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.08559380000224337,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17523,
+      "artifact": "models\\sarima\\s12.json",
+      "artifact_sha256": "5608ff17b4d2b3656914ae21c506517ddf77bb6311d325c1bd30e7666510c5ba",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165043,
+      "span_steps": 175391,
+      "fit_tuples": 162861,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Killarney 33_11kV",
+      "station_index": 13,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.1620561000017915,
+      "fit_process_cpu_seconds": 0.09375,
+      "single_issue_inference_seconds": 0.0677989000105299,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17201,
+      "artifact": "models\\sarima\\s13.json",
+      "artifact_sha256": "27d0903cffea8aa360ea216ef63b3e924f6d2cafc320f207b7f52e21f351a09c",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164631,
+      "span_steps": 175391,
+      "fit_tuples": 162449,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Maroubra 132_11kV",
+      "station_index": 14,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.14953779999632388,
+      "fit_process_cpu_seconds": 0.15625,
+      "single_issue_inference_seconds": 0.06925329999648966,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17579,
+      "artifact": "models\\sarima\\s14.json",
+      "artifact_sha256": "f2f33a361656f0a09c4b92a6f6ef02bc6a9eddc02d64a93d7fc1cdfe266bc6a4",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165114,
+      "span_steps": 175391,
+      "fit_tuples": 163003,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mascot 33_11kV",
+      "station_index": 15,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.2156748000124935,
+      "fit_process_cpu_seconds": 0.125,
+      "single_issue_inference_seconds": 0.06581629998981953,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17645,
+      "artifact": "models\\sarima\\s15.json",
+      "artifact_sha256": "9635b95862c96292926d2d1875cdd3ad4cb08099c96c6b20d4619ab13df08aa2",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165185,
+      "span_steps": 175391,
+      "fit_tuples": 163152,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Meadowbank 132_11kV",
+      "station_index": 16,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.12315230001695454,
+      "fit_process_cpu_seconds": 0.125,
+      "single_issue_inference_seconds": 0.05708469997625798,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17567,
+      "artifact": "models\\sarima\\s16.json",
+      "artifact_sha256": "7caedfaf0d9a5080430794bbb433bde0a29ff714b57da523cdfb4aed7f106e96",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 163053,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Menai 132_11kV",
+      "station_index": 17,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.12259650000487454,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.05507729999953881,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17681,
+      "artifact": "models\\sarima\\s17.json",
+      "artifact_sha256": "1a3157538f2430f4e9afaeb2a0ac4c19e7fd38f91dd25d26926e5ee3d74b0a91",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164463,
+      "span_steps": 175391,
+      "fit_tuples": 162180,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Miranda 33_11kV",
+      "station_index": 18,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.11266549999709241,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.05678559999796562,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17662,
+      "artifact": "models\\sarima\\s18.json",
+      "artifact_sha256": "087ce0f6cd56ccdb8601906111f64c5bc061dc3eb8b03fc95b4b36a2af560d40",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166701,
+      "span_steps": 175391,
+      "fit_tuples": 164562,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mortdale 33_11kV",
+      "station_index": 19,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.1202614999783691,
+      "fit_process_cpu_seconds": 0.125,
+      "single_issue_inference_seconds": 0.05599860000074841,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17680,
+      "artifact": "models\\sarima\\s19.json",
+      "artifact_sha256": "56417fa6cf10ced90634187e7482502a3a0e2a9636fa5e193ab660eea7b79815",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165059,
+      "span_steps": 175391,
+      "fit_tuples": 162910,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mosman 132_11kV",
+      "station_index": 20,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.11522229999536648,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.05661910001072101,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17530,
+      "artifact": "models\\sarima\\s20.json",
+      "artifact_sha256": "2ad3709edbd2599917bf198096802446c24249884cd539c870ec8a5877750ff1",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165235,
+      "span_steps": 175391,
+      "fit_tuples": 163245,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Narrabeen 33_11kV",
+      "station_index": 21,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.10766770000918768,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.047863899992080405,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17203,
+      "artifact": "models\\sarima\\s21.json",
+      "artifact_sha256": "a9e2562911358a738715e4a577bbbc61998bab7a048bdabe6b2a1d04320bb1cd",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163171,
+      "span_steps": 175391,
+      "fit_tuples": 160948,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "North Sydney 132_11kV",
+      "station_index": 22,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.10514030000194907,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.05263280001236126,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17537,
+      "artifact": "models\\sarima\\s22.json",
+      "artifact_sha256": "9b9e5dc4c9b0864f897a2790efebb93426f544a02f7bba79000b2bf8b766d27e",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 161948,
+      "span_steps": 175391,
+      "fit_tuples": 159666,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Paddington 33_11kV",
+      "station_index": 23,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.10364519999711774,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.04971999998087995,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17678,
+      "artifact": "models\\sarima\\s23.json",
+      "artifact_sha256": "15587cbe7dd2beafaa4065c9774298566ef8443de34e3e0ed3823a41dd505f72",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165117,
+      "span_steps": 175391,
+      "fit_tuples": 163009,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pennant Hills 132_11kV",
+      "station_index": 24,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.11711240001022816,
+      "fit_process_cpu_seconds": 0.125,
+      "single_issue_inference_seconds": 0.048941300017759204,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17602,
+      "artifact": "models\\sarima\\s24.json",
+      "artifact_sha256": "d8f5096154ba7e7eb67f61e33515a82a8662f6cf8e6b1364888491dce650cace",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165606,
+      "span_steps": 175391,
+      "fit_tuples": 163603,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Potts Hill 132_11kV",
+      "station_index": 25,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.11433489999035373,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.04268240000237711,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17570,
+      "artifact": "models\\sarima\\s25.json",
+      "artifact_sha256": "5b3134d12f7f56e778643f2949c46e044932d6c8dd32389f7b4c7be74c47533f",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165583,
+      "span_steps": 175391,
+      "fit_tuples": 163413,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pymble 33_11kV",
+      "station_index": 26,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.11639169999398291,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.05073299998184666,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17721,
+      "artifact": "models\\sarima\\s26.json",
+      "artifact_sha256": "630d0a59d19b41f354d228819b16be855ffbd3b587c8dbfb2a30ec0fa92b75b9",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 163053,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Revesby 132_11kV",
+      "station_index": 27,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.16654850001214072,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.055206599994562566,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17685,
+      "artifact": "models\\sarima\\s27.json",
+      "artifact_sha256": "d0f6f2dbb9df25a74003d5e1fa0105c96fd5a45e1f9121768ad7cc82a19b0895",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165393,
+      "span_steps": 175391,
+      "fit_tuples": 163392,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Rose Bay 132_11kV",
+      "station_index": 28,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.10713760001817718,
+      "fit_process_cpu_seconds": 0.109375,
+      "single_issue_inference_seconds": 0.05101490000379272,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17630,
+      "artifact": "models\\sarima\\s28.json",
+      "artifact_sha256": "71e9db4d029fc7eb4636dcebf36d48ccc211341a050d497eef79877e7b915227",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163932,
+      "span_steps": 175391,
+      "fit_tuples": 161912,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Strathfield South 132_11kV",
+      "station_index": 29,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.056845199986128137,
+      "fit_process_cpu_seconds": 0.0625,
+      "single_issue_inference_seconds": 0.041521300008753315,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17719,
+      "artifact": "models\\sarima\\s29.json",
+      "artifact_sha256": "5213eaeba06339d5f5d3eaedbaf11a58f04dea91328b6cdd69949420b91ea1a9",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2021-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 97144,
+      "span_steps": 105215,
+      "fit_tuples": 95408,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarima",
+      "candidate": 1,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Waverley 132_11kV",
+      "station_index": 30,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Statsmodels OLS bounded seasonal AR",
+          "success": true
+        }
+      ],
+      "fitting_seconds": 0.11172310000983998,
+      "fit_process_cpu_seconds": 0.125,
+      "single_issue_inference_seconds": 0.05000879999715835,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17619,
+      "artifact": "models\\sarima\\s30.json",
+      "artifact_sha256": "9fa08f1dec2b39a7a4e81761b7fd0ce9b07f6171447bd8e12af96ba1aa7940be",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166976,
+      "span_steps": 175391,
+      "fit_tuples": 164918,
+      "config": {
+        "p": 0,
+        "season": 96
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Auburn 33_11kV",
+      "station_index": 0,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 9
+        }
+      ],
+      "fitting_seconds": 0.8235734999761917,
+      "fit_process_cpu_seconds": 0.828125,
+      "single_issue_inference_seconds": 0.20643240000936203,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17884,
+      "artifact": "models\\sarimax\\s00.json",
+      "artifact_sha256": "f5fa5214e895cb07631b0d34f988a04e0fce8fe12b1d221f60dc8824aebec098",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 163011,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Bankstown 132_11kV",
+      "station_index": 1,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 11
+        }
+      ],
+      "fitting_seconds": 1.0903828000009526,
+      "fit_process_cpu_seconds": 1.0625,
+      "single_issue_inference_seconds": 0.22032169997692108,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18017,
+      "artifact": "models\\sarimax\\s01.json",
+      "artifact_sha256": "0192cbe44dc948fc796993147bf121750735908f044c142259e6a3b3083c040c",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 173172,
+      "span_steps": 175391,
+      "fit_tuples": 171431,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Blakehurst 33_11kV",
+      "station_index": 2,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 1.0397985000163317,
+      "fit_process_cpu_seconds": 1.046875,
+      "single_issue_inference_seconds": 0.2237481000192929,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17715,
+      "artifact": "models\\sarimax\\s02.json",
+      "artifact_sha256": "73c9b18859a48acd179cb01cbbc2b96d951b731b272846d0600e876a675f3a8c",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165134,
+      "span_steps": 175391,
+      "fit_tuples": 162991,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Campsie 33_11kV",
+      "station_index": 3,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9053655000170693,
+      "fit_process_cpu_seconds": 0.875,
+      "single_issue_inference_seconds": 0.2006540000147652,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17937,
+      "artifact": "models\\sarimax\\s03.json",
+      "artifact_sha256": "9f792330b53260ef174e71dfc37b4d0887c434b36553c39830a7a9baddb428df",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166488,
+      "span_steps": 175391,
+      "fit_tuples": 164279,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Castle Cove 132_11kV",
+      "station_index": 4,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 9
+        }
+      ],
+      "fitting_seconds": 0.8665392000111751,
+      "fit_process_cpu_seconds": 0.828125,
+      "single_issue_inference_seconds": 0.2890792000107467,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18027,
+      "artifact": "models\\sarimax\\s04.json",
+      "artifact_sha256": "12dff2612b3b5b1b309ac62e6b1d5da1c6c9a2bb3265d83e50b85d9f2ee868fa",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165090,
+      "span_steps": 175391,
+      "fit_tuples": 162909,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "City South 132_11kV",
+      "station_index": 5,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 1.0997981000109576,
+      "fit_process_cpu_seconds": 1.09375,
+      "single_issue_inference_seconds": 0.21061670000199229,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17768,
+      "artifact": "models\\sarimax\\s05.json",
+      "artifact_sha256": "25391a557a9cd2a5e9170be2d3734fae827fe676be06ef830ec23ca1bd9326e1",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 163011,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Clovelly 132_11kV",
+      "station_index": 6,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 11
+        }
+      ],
+      "fitting_seconds": 1.0410312000021804,
+      "fit_process_cpu_seconds": 1.015625,
+      "single_issue_inference_seconds": 0.2115955000044778,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18025,
+      "artifact": "models\\sarimax\\s06.json",
+      "artifact_sha256": "b5ccec2d8639e6bcbd06db1e681a90603d8a36e57c17eddedbadbca912a88bbe",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164728,
+      "span_steps": 175391,
+      "fit_tuples": 162482,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Cronulla 132_11kV",
+      "station_index": 7,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9249251000001095,
+      "fit_process_cpu_seconds": 0.921875,
+      "single_issue_inference_seconds": 0.19437779998406768,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18018,
+      "artifact": "models\\sarimax\\s07.json",
+      "artifact_sha256": "0605fee858b1a95f6270d7605d6c861bde9f65409c85b18964bdc5ec42f1638c",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165133,
+      "span_steps": 175391,
+      "fit_tuples": 162991,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Crows Nest 132_11kV",
+      "station_index": 8,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.8801158999849577,
+      "fit_process_cpu_seconds": 0.875,
+      "single_issue_inference_seconds": 0.14950699999462813,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18030,
+      "artifact": "models\\sarimax\\s08.json",
+      "artifact_sha256": "84ee182ab87e1b4670f1b4b3866a7c459d8e7feff2a443a00274fed11eac05e3",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166661,
+      "span_steps": 175391,
+      "fit_tuples": 164544,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dalley St 132_11kV",
+      "station_index": 9,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 13
+        }
+      ],
+      "fitting_seconds": 1.1380345999787096,
+      "fit_process_cpu_seconds": 1.109375,
+      "single_issue_inference_seconds": 0.21123570000054315,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17925,
+      "artifact": "models\\sarimax\\s09.json",
+      "artifact_sha256": "099bb470a93434039efb1af56c7702335d942b80bb7cd02fe7db3627085a5ed7",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164913,
+      "span_steps": 175391,
+      "fit_tuples": 162748,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dee Why West 33_11kV",
+      "station_index": 10,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9379938999773003,
+      "fit_process_cpu_seconds": 0.9375,
+      "single_issue_inference_seconds": 0.21126600002753548,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18048,
+      "artifact": "models\\sarimax\\s10.json",
+      "artifact_sha256": "5ca0b63ce2faabb9728784107d4a81dd9efe0de3ce74b1b9d66e0ae83f158d71",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165138,
+      "span_steps": 175391,
+      "fit_tuples": 163007,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Gore Hill 33_11kV",
+      "station_index": 11,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 8
+        }
+      ],
+      "fitting_seconds": 0.8189372000051662,
+      "fit_process_cpu_seconds": 0.796875,
+      "single_issue_inference_seconds": 0.21210619999328628,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17982,
+      "artifact": "models\\sarimax\\s11.json",
+      "artifact_sha256": "995b38d542415bf2a4aaaff7459ddfa88ca298b33b01c2ff4e6642a0269f2017",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166810,
+      "span_steps": 175391,
+      "fit_tuples": 164749,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Hornsby 132_11kV",
+      "station_index": 12,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9861701999907382,
+      "fit_process_cpu_seconds": 0.984375,
+      "single_issue_inference_seconds": 0.211860000010347,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17857,
+      "artifact": "models\\sarimax\\s12.json",
+      "artifact_sha256": "9dbd51543663c7d97c92412f4637865eb0c01eeedcaf68998730cad5db36cb6b",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165043,
+      "span_steps": 175391,
+      "fit_tuples": 162818,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Killarney 33_11kV",
+      "station_index": 13,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 9
+        }
+      ],
+      "fitting_seconds": 0.9576967000029981,
+      "fit_process_cpu_seconds": 0.9375,
+      "single_issue_inference_seconds": 0.2575924000120722,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17646,
+      "artifact": "models\\sarimax\\s13.json",
+      "artifact_sha256": "fe171ea62bac21faee230be6aafbb5b12ee13b841747789c0d26f64bb4b9a04b",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164631,
+      "span_steps": 175391,
+      "fit_tuples": 162406,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Maroubra 132_11kV",
+      "station_index": 14,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 9
+        }
+      ],
+      "fitting_seconds": 1.039412700018147,
+      "fit_process_cpu_seconds": 1.015625,
+      "single_issue_inference_seconds": 0.21353129998897202,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17978,
+      "artifact": "models\\sarimax\\s14.json",
+      "artifact_sha256": "73aa7f8c0284a64f164b603ce982912c801ac9947d89f33625475a76607540f7",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165114,
+      "span_steps": 175391,
+      "fit_tuples": 162951,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mascot 33_11kV",
+      "station_index": 15,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 11
+        }
+      ],
+      "fitting_seconds": 1.05053940002108,
+      "fit_process_cpu_seconds": 1.046875,
+      "single_issue_inference_seconds": 0.19649060000665486,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18046,
+      "artifact": "models\\sarimax\\s15.json",
+      "artifact_sha256": "a8d2a206a3bfe2ee138d1065da4bdbdffa7397c27509c8a5d97a123801b76d02",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165185,
+      "span_steps": 175391,
+      "fit_tuples": 163056,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Meadowbank 132_11kV",
+      "station_index": 16,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9902244999830145,
+      "fit_process_cpu_seconds": 0.96875,
+      "single_issue_inference_seconds": 0.21931169999879785,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17913,
+      "artifact": "models\\sarimax\\s16.json",
+      "artifact_sha256": "94377f64f145357e04070879f5a68dbc88b3c94e724741238d76427bf83c003d",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 163011,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Menai 132_11kV",
+      "station_index": 17,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 9
+        }
+      ],
+      "fitting_seconds": 0.8753487999783829,
+      "fit_process_cpu_seconds": 0.875,
+      "single_issue_inference_seconds": 0.20178030000533909,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18058,
+      "artifact": "models\\sarimax\\s17.json",
+      "artifact_sha256": "73f4590bf832d59d8549b53d3c081858be44d9b74531f8af183e8efe3103d5e7",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164463,
+      "span_steps": 175391,
+      "fit_tuples": 162130,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Miranda 33_11kV",
+      "station_index": 18,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 9
+        }
+      ],
+      "fitting_seconds": 0.9710884999949485,
+      "fit_process_cpu_seconds": 0.96875,
+      "single_issue_inference_seconds": 0.21111030000611208,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17990,
+      "artifact": "models\\sarimax\\s18.json",
+      "artifact_sha256": "8f492837e37b06a98b437fbf6f83e5bc78cfb461992af9a8fe1cea86c8fb74d4",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166701,
+      "span_steps": 175391,
+      "fit_tuples": 164498,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mortdale 33_11kV",
+      "station_index": 19,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9894221999857109,
+      "fit_process_cpu_seconds": 0.984375,
+      "single_issue_inference_seconds": 0.2008780000032857,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18065,
+      "artifact": "models\\sarimax\\s19.json",
+      "artifact_sha256": "e568d954aae51b9da115d7a7c4b9fc4ac145fb9613245694d74c2c8b5af6def1",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165059,
+      "span_steps": 175391,
+      "fit_tuples": 162861,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mosman 132_11kV",
+      "station_index": 20,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9799473999883048,
+      "fit_process_cpu_seconds": 0.9375,
+      "single_issue_inference_seconds": 0.14997260001837276,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17898,
+      "artifact": "models\\sarimax\\s20.json",
+      "artifact_sha256": "90cc1df0022965be3d668183b1bec4cf9f62dd663b3f45deca29dfec80c3dd19",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165235,
+      "span_steps": 175391,
+      "fit_tuples": 163204,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Narrabeen 33_11kV",
+      "station_index": 21,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 9
+        }
+      ],
+      "fitting_seconds": 0.8785690999939106,
+      "fit_process_cpu_seconds": 0.859375,
+      "single_issue_inference_seconds": 0.21232859999872744,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17634,
+      "artifact": "models\\sarimax\\s21.json",
+      "artifact_sha256": "fd01a7959c4e47f68871cf592fdd7f84dae01914e987054e08320037c925f984",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163171,
+      "span_steps": 175391,
+      "fit_tuples": 160899,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "North Sydney 132_11kV",
+      "station_index": 22,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9212685999809764,
+      "fit_process_cpu_seconds": 0.90625,
+      "single_issue_inference_seconds": 0.19398559999535792,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17920,
+      "artifact": "models\\sarimax\\s22.json",
+      "artifact_sha256": "a4df77912a2c4cc0c1c32917cd583c33150390ffd3f7e81b07ce48461b504a27",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 161948,
+      "span_steps": 175391,
+      "fit_tuples": 159632,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Paddington 33_11kV",
+      "station_index": 23,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.8531157000106759,
+      "fit_process_cpu_seconds": 0.84375,
+      "single_issue_inference_seconds": 0.22051339998142794,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18022,
+      "artifact": "models\\sarimax\\s23.json",
+      "artifact_sha256": "b28fbb3473226d6070e6b6e5463002171a55525f51470a54ad0cc88105efd92a",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165117,
+      "span_steps": 175391,
+      "fit_tuples": 162963,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pennant Hills 132_11kV",
+      "station_index": 24,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9538471999985632,
+      "fit_process_cpu_seconds": 0.9375,
+      "single_issue_inference_seconds": 0.18131929999799468,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17932,
+      "artifact": "models\\sarimax\\s24.json",
+      "artifact_sha256": "2a4e3ba054a77b0338882d1c5df9be09de1b78597c02636f2c4f0e2a099150f1",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165606,
+      "span_steps": 175391,
+      "fit_tuples": 163558,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Potts Hill 132_11kV",
+      "station_index": 25,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.8978877000045031,
+      "fit_process_cpu_seconds": 0.890625,
+      "single_issue_inference_seconds": 0.19096820001141168,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18008,
+      "artifact": "models\\sarimax\\s25.json",
+      "artifact_sha256": "6dc4f2e113fbcee8f25ed1a7a220adbc529137c64da0c917c41ac48c187a9cb3",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165583,
+      "span_steps": 175391,
+      "fit_tuples": 163375,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pymble 33_11kV",
+      "station_index": 26,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.9521619000006467,
+      "fit_process_cpu_seconds": 0.921875,
+      "single_issue_inference_seconds": 0.21274210000410676,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18030,
+      "artifact": "models\\sarimax\\s26.json",
+      "artifact_sha256": "7fb9b99bbcb5e431f6406186993d827e485ec99d18175281b75e32c669c089be",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": 163011,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Revesby 132_11kV",
+      "station_index": 27,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 9
+        }
+      ],
+      "fitting_seconds": 0.8583421999937855,
+      "fit_process_cpu_seconds": 0.828125,
+      "single_issue_inference_seconds": 0.20435149999684654,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18056,
+      "artifact": "models\\sarimax\\s27.json",
+      "artifact_sha256": "145e28c0d096dcc23c2e874ef67ce9f9f71c9c3e4e00b4dfa378e303cf97aea6",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165393,
+      "span_steps": 175391,
+      "fit_tuples": 163332,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Rose Bay 132_11kV",
+      "station_index": 28,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 0.8696739000151865,
+      "fit_process_cpu_seconds": 0.84375,
+      "single_issue_inference_seconds": 0.20481819999986328,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 18018,
+      "artifact": "models\\sarimax\\s28.json",
+      "artifact_sha256": "8365a00c13f4b6ce678b3ffeb4c384e2cf0c6994bffe4df7835c16438580350b",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163932,
+      "span_steps": 175391,
+      "fit_tuples": 161878,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Strathfield South 132_11kV",
+      "station_index": 29,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 11
+        }
+      ],
+      "fitting_seconds": 0.5030153999978211,
+      "fit_process_cpu_seconds": 0.484375,
+      "single_issue_inference_seconds": 0.20849039999302477,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17946,
+      "artifact": "models\\sarimax\\s29.json",
+      "artifact_sha256": "690816cea924c7d10e7b64ae1936e710d21bf086fe4ea1306463c3e3d544ff79",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2021-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 97144,
+      "span_steps": 105215,
+      "fit_tuples": 95386,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "sarimax",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Waverley 132_11kV",
+      "station_index": 30,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "Sparse conditional Gaussian, analytic Jacobian",
+          "success": true,
+          "evaluations": 10
+        }
+      ],
+      "fitting_seconds": 1.1108273999998346,
+      "fit_process_cpu_seconds": 1.046875,
+      "single_issue_inference_seconds": 0.1664969999983441,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 17955,
+      "artifact": "models\\sarimax\\s30.json",
+      "artifact_sha256": "267ac54a9dcbf1a87831d0c478884cc3c9fa3f70b94b11ca4a22d45364e77614",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166976,
+      "span_steps": 175391,
+      "fit_tuples": 164887,
+      "config": {
+        "p": 1,
+        "season": 96,
+        "daily_harmonics": 2,
+        "weekly_harmonics": 2
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Auburn 33_11kV",
+      "station_index": 0,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 263,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.1823559000040404,
+      "fit_process_cpu_seconds": 1.015625,
+      "single_issue_inference_seconds": 0.33453980000922456,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25022,
+      "artifact": "models\\prophet\\s00.json",
+      "artifact_sha256": "21af2cffb2b9824ba388b9c8188033afbf67ec120a64f4357632b38708c33954",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Bankstown 132_11kV",
+      "station_index": 1,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 233,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.4154505000042263,
+      "fit_process_cpu_seconds": 1.203125,
+      "single_issue_inference_seconds": 0.33217840001452714,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25154,
+      "artifact": "models\\prophet\\s01.json",
+      "artifact_sha256": "4460922656bb709c0050cda18be50f2f32c8adb0f1e95775f59816e35c831ec7",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 173172,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Blakehurst 33_11kV",
+      "station_index": 2,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 566,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.5524016999988817,
+      "fit_process_cpu_seconds": 1.3125,
+      "single_issue_inference_seconds": 0.3288924000225961,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 24837,
+      "artifact": "models\\prophet\\s02.json",
+      "artifact_sha256": "e09a884bc01168e9de81ff45f9e6f87ae7e53077642d04d218d3a6f68c221370",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165134,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Campsie 33_11kV",
+      "station_index": 3,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 287,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 0.8941745000192896,
+      "fit_process_cpu_seconds": 0.78125,
+      "single_issue_inference_seconds": 0.1724392999894917,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25074,
+      "artifact": "models\\prophet\\s03.json",
+      "artifact_sha256": "c4646111128d2d45732dd0aea5d029a578a7d64b58e507ab52039175cc61ef0e",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166488,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Castle Cove 132_11kV",
+      "station_index": 4,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 172,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.4103384999907576,
+      "fit_process_cpu_seconds": 1.203125,
+      "single_issue_inference_seconds": 0.2968651999835856,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25164,
+      "artifact": "models\\prophet\\s04.json",
+      "artifact_sha256": "a5148e68d38e8ec66a23b03019ac0d3eb0a397227088a2753644494a72555f54",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165090,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "City South 132_11kV",
+      "station_index": 5,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 42,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.3504931000061333,
+      "fit_process_cpu_seconds": 1.140625,
+      "single_issue_inference_seconds": 0.3232107999792788,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 24930,
+      "artifact": "models\\prophet\\s05.json",
+      "artifact_sha256": "8ef0184fc5df6cb2ca12f839450b5acb7f426b91645bab968eb352752d5e2c37",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Clovelly 132_11kV",
+      "station_index": 6,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 388,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.4406312000064645,
+      "fit_process_cpu_seconds": 1.234375,
+      "single_issue_inference_seconds": 0.19521760000498034,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25178,
+      "artifact": "models\\prophet\\s06.json",
+      "artifact_sha256": "9f4d31b3b74f4c0baf4586d421b270c382a204d95b4db7c647e8d1edaed49168",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164728,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Cronulla 132_11kV",
+      "station_index": 7,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 92,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.2611121000081766,
+      "fit_process_cpu_seconds": 1.078125,
+      "single_issue_inference_seconds": 0.23661019999417476,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25131,
+      "artifact": "models\\prophet\\s07.json",
+      "artifact_sha256": "9a570b258d77df1469134fdfe5294ae557c2ac807926eebc7a0e54415b5c9958",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165133,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Crows Nest 132_11kV",
+      "station_index": 8,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 924,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.490173700003652,
+      "fit_process_cpu_seconds": 1.328125,
+      "single_issue_inference_seconds": 0.2614893999998458,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25145,
+      "artifact": "models\\prophet\\s08.json",
+      "artifact_sha256": "7ed97b61215bd8e65db51f23a52a386b2eecde578c8e89b4495b0264536fb2fa",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166661,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dalley St 132_11kV",
+      "station_index": 9,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 386,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.2336653999809641,
+      "fit_process_cpu_seconds": 1.03125,
+      "single_issue_inference_seconds": 0.32676769999670796,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25296,
+      "artifact": "models\\prophet\\s09.json",
+      "artifact_sha256": "6b1a2251599d2f839e803517f47f73c96c579bbced2f63bc12785b679cf04b99",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164913,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Dee Why West 33_11kV",
+      "station_index": 10,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 180,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.349797100003343,
+      "fit_process_cpu_seconds": 1.171875,
+      "single_issue_inference_seconds": 0.3451437000185251,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25205,
+      "artifact": "models\\prophet\\s10.json",
+      "artifact_sha256": "8ec9cb5750d7d42ff2fc23501e44184f210a7524c4811664c317147386a6094a",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165138,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Gore Hill 33_11kV",
+      "station_index": 11,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 58,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.1183421000023372,
+      "fit_process_cpu_seconds": 0.890625,
+      "single_issue_inference_seconds": 0.24740570000722073,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25145,
+      "artifact": "models\\prophet\\s11.json",
+      "artifact_sha256": "3dca3c283ac6175e6ce69e40e092ddfa93ab62e26182431d0221984f6744deea",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166810,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Hornsby 132_11kV",
+      "station_index": 12,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 416,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.029295699991053,
+      "fit_process_cpu_seconds": 0.875,
+      "single_issue_inference_seconds": 0.6770121000008658,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25094,
+      "artifact": "models\\prophet\\s12.json",
+      "artifact_sha256": "4cc5d70e50b9767890911d325658f126443616c5357945d233cbfbdafe0bb67e",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165043,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Killarney 33_11kV",
+      "station_index": 13,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 186,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.5853184000006877,
+      "fit_process_cpu_seconds": 1.28125,
+      "single_issue_inference_seconds": 0.3458280999911949,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 24855,
+      "artifact": "models\\prophet\\s13.json",
+      "artifact_sha256": "a14f9727a13e5bb1976a5f09f556e2f496a3a05cb6c75e7fa40d82a93f0204d3",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164631,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Maroubra 132_11kV",
+      "station_index": 14,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 404,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.2749448999820743,
+      "fit_process_cpu_seconds": 1.046875,
+      "single_issue_inference_seconds": 0.36227599999983795,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25152,
+      "artifact": "models\\prophet\\s14.json",
+      "artifact_sha256": "dd87d821d56701bc061d0c2192ea5e95ffdb9c6c90c2511ebedcc6c209180c8f",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165114,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mascot 33_11kV",
+      "station_index": 15,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 347,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.3502250000019558,
+      "fit_process_cpu_seconds": 1.125,
+      "single_issue_inference_seconds": 0.23979439999675378,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25168,
+      "artifact": "models\\prophet\\s15.json",
+      "artifact_sha256": "e871071d94b7e9605bffe8248c8681f9d75c60e97140acf42c09257f917b2733",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165185,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Meadowbank 132_11kV",
+      "station_index": 16,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 297,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.4470816999964882,
+      "fit_process_cpu_seconds": 1.296875,
+      "single_issue_inference_seconds": 0.30792220000876114,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25051,
+      "artifact": "models\\prophet\\s16.json",
+      "artifact_sha256": "72d83e86cb1cdc45bdbfe799f97bb5b0119c32fe1b95ccfb73ec245b2ff77813",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Menai 132_11kV",
+      "station_index": 17,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 356,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.2369527000118978,
+      "fit_process_cpu_seconds": 1.03125,
+      "single_issue_inference_seconds": 0.2732802999962587,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25076,
+      "artifact": "models\\prophet\\s17.json",
+      "artifact_sha256": "9b89dcdefa5df47cc33fd43cf4a9a6429fc778b6127c045e9e3080ec34b39f45",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 164463,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Miranda 33_11kV",
+      "station_index": 18,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 152,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.1570608000038192,
+      "fit_process_cpu_seconds": 0.984375,
+      "single_issue_inference_seconds": 0.32391969999298453,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25117,
+      "artifact": "models\\prophet\\s18.json",
+      "artifact_sha256": "41401817e07e70be51d34c74d85cfb2f8f7287a89cf50ab055de470771c10056",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166701,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mortdale 33_11kV",
+      "station_index": 19,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 669,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.539597800001502,
+      "fit_process_cpu_seconds": 1.375,
+      "single_issue_inference_seconds": 0.24629619999905117,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25120,
+      "artifact": "models\\prophet\\s19.json",
+      "artifact_sha256": "36de714719a3e2323c875ad4c958cd120cc24ba1d70e2cbbfaa294b8a6358f26",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165059,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Mosman 132_11kV",
+      "station_index": 20,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 434,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.320244200003799,
+      "fit_process_cpu_seconds": 1.109375,
+      "single_issue_inference_seconds": 0.3519780000206083,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25051,
+      "artifact": "models\\prophet\\s20.json",
+      "artifact_sha256": "41efb9ef2818fef5b8d3d864b814d760513f8a546dae0cfd2d6474a2471e42e2",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165235,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Narrabeen 33_11kV",
+      "station_index": 21,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 356,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.190824799996335,
+      "fit_process_cpu_seconds": 0.984375,
+      "single_issue_inference_seconds": 0.34521359999780543,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 24794,
+      "artifact": "models\\prophet\\s21.json",
+      "artifact_sha256": "224fed2f3582bc371a3e157e9033b5d7fdb9055e110e35da4265a364133c70a9",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163171,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "North Sydney 132_11kV",
+      "station_index": 22,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 133,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.132443600014085,
+      "fit_process_cpu_seconds": 0.90625,
+      "single_issue_inference_seconds": 0.356721899996046,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25045,
+      "artifact": "models\\prophet\\s22.json",
+      "artifact_sha256": "1578870bc433720c064a20ba96aa6fd668d8a84d7e2ec117df62b430931d7c31",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 161948,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Paddington 33_11kV",
+      "station_index": 23,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 315,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.187156900006812,
+      "fit_process_cpu_seconds": 1.015625,
+      "single_issue_inference_seconds": 0.2714986000210047,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25180,
+      "artifact": "models\\prophet\\s23.json",
+      "artifact_sha256": "b896bce4d7ce32dc7caca9bb8bc8062a9dba5d45c6677b311088fe217496963a",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165117,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pennant Hills 132_11kV",
+      "station_index": 24,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 361,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.1639635000028647,
+      "fit_process_cpu_seconds": 1.015625,
+      "single_issue_inference_seconds": 0.21682559998589568,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25141,
+      "artifact": "models\\prophet\\s24.json",
+      "artifact_sha256": "3573e5595e7445bf4a2acf019615ab68e82c48561fd0653d9b64537a940b9c18",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165606,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Potts Hill 132_11kV",
+      "station_index": 25,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 462,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.3034467999823391,
+      "fit_process_cpu_seconds": 1.078125,
+      "single_issue_inference_seconds": 0.21578189998399466,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25158,
+      "artifact": "models\\prophet\\s25.json",
+      "artifact_sha256": "44426b5deb0ab88ae96f71bd06170decddebe0e4a44df1e777e406e13f51c4c4",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165583,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Pymble 33_11kV",
+      "station_index": 26,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 479,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.252955700008897,
+      "fit_process_cpu_seconds": 1.140625,
+      "single_issue_inference_seconds": 0.3255183000001125,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25205,
+      "artifact": "models\\prophet\\s26.json",
+      "artifact_sha256": "3024d71963ff545b3181b5ddadc4e425d2b4b202d0c2b6ec721c377de21bcb41",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165139,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Revesby 132_11kV",
+      "station_index": 27,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 269,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.201553499995498,
+      "fit_process_cpu_seconds": 0.984375,
+      "single_issue_inference_seconds": 0.2680569999793079,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25086,
+      "artifact": "models\\prophet\\s27.json",
+      "artifact_sha256": "f9590ad4fad4a928267b5f9d823da0eb6c57c401fca30dff8c84834abb8b45dc",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 165393,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Rose Bay 132_11kV",
+      "station_index": 28,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 397,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.4242728000099305,
+      "fit_process_cpu_seconds": 1.234375,
+      "single_issue_inference_seconds": 0.33487999998033047,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25149,
+      "artifact": "models\\prophet\\s28.json",
+      "artifact_sha256": "971d2502e47b279764d33b958e31d8daf00bf1b5fd44d415a2341570e1fea7de",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 163932,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Strathfield South 132_11kV",
+      "station_index": 29,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 500,
+          "budget": 500,
+          "success": false,
+          "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+        },
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 134,
+          "budget": 2000,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 0.9529443999927025,
+      "fit_process_cpu_seconds": 0.796875,
+      "single_issue_inference_seconds": 0.29235309999785386,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25137,
+      "artifact": "models\\prophet\\s29.json",
+      "artifact_sha256": "b2a070e93d56af2293067dc33518c2b9806114b17a9f6651edfa6d154632528d",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2021-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 97144,
+      "span_steps": 105215,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    },
+    {
+      "stage": "final",
+      "family": "prophet",
+      "candidate": 0,
+      "origin": "2024-04-30 23:45:00",
+      "station": "Waverley 132_11kV",
+      "station_index": 30,
+      "status": "ok",
+      "converged": true,
+      "attempts": [
+        {
+          "method": "SciPy additive Prophet MAP",
+          "iterations": 303,
+          "budget": 500,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        }
+      ],
+      "fitting_seconds": 1.1006083999818657,
+      "fit_process_cpu_seconds": 0.9375,
+      "single_issue_inference_seconds": 0.21632219999446534,
+      "peak_process_rss_mb": 500.36328125,
+      "model_bytes": 25182,
+      "artifact": "models\\prophet\\s30.json",
+      "artifact_sha256": "7388701da18250cf08de06ed0e1f69b3bcd43611725d7fed82bd3ef733d08b79",
+      "reload_max_abs_mw": 0.0,
+      "training_start": "2019-05-01 00:15:00",
+      "training_end": "2024-04-30 23:45:00",
+      "observed": 166976,
+      "span_steps": 175391,
+      "fit_tuples": null,
+      "config": {
+        "changepoint_prior_scale": 0.03,
+        "seasonality_prior_scale": 4.0
+      }
+    }
+  ],
+  "fitted_by_family": {
+    "ets": 31,
+    "arima": 31,
+    "sarima": 31,
+    "sarimax": 31,
+    "prophet": 31
+  }
+}

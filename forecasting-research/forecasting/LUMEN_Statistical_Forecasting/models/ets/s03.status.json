@@ -1,0 +1,34 @@
+{
+  "stage": "final",
+  "family": "ets",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Campsie 33_11kV",
+  "station_index": 3,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "L-BFGS-B",
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "evaluations": 240
+    }
+  ],
+  "fitting_seconds": 0.5948976000072435,
+  "fit_process_cpu_seconds": 0.546875,
+  "single_issue_inference_seconds": 0.04820670001208782,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 19979,
+  "artifact": "models\\ets\\s03.json",
+  "artifact_sha256": "051497f503e2befab53017e2558148461c7a53bd1c6af02d7cfcf2268d066fe2",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 166488,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "damped": true
+  }
+}

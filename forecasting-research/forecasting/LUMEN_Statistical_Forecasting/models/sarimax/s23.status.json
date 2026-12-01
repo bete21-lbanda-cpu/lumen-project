@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "sarimax",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Paddington 33_11kV",
+  "station_index": 23,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Sparse conditional Gaussian, analytic Jacobian",
+      "success": true,
+      "evaluations": 10
+    }
+  ],
+  "fitting_seconds": 0.8531157000106759,
+  "fit_process_cpu_seconds": 0.84375,
+  "single_issue_inference_seconds": 0.22051339998142794,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 18022,
+  "artifact": "models\\sarimax\\s23.json",
+  "artifact_sha256": "b28fbb3473226d6070e6b6e5463002171a55525f51470a54ad0cc88105efd92a",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165117,
+  "span_steps": 175391,
+  "fit_tuples": 162963,
+  "config": {
+    "p": 1,
+    "season": 96,
+    "daily_harmonics": 2,
+    "weekly_harmonics": 2
+  }
+}

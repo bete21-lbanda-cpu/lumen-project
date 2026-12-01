@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Mosman 132_11kV",
+  "station_index": 20,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 434,
+      "budget": 500,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 1.320244200003799,
+  "fit_process_cpu_seconds": 1.109375,
+  "single_issue_inference_seconds": 0.3519780000206083,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25051,
+  "artifact": "models\\prophet\\s20.json",
+  "artifact_sha256": "41efb9ef2818fef5b8d3d864b814d760513f8a546dae0cfd2d6474a2471e42e2",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 165235,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

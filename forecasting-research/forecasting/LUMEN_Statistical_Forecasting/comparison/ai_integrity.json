@@ -1,0 +1,1325 @@
+{
+  "all_match": true,
+  "rows": [
+    {
+      "path": "canonical_data_v3\\prepared_data_cache.npz",
+      "expected": "2808ed0468f933f39758d170ceb56e0cfcb1ca2b9053c6271865b123615adb52",
+      "actual": "2808ed0468f933f39758d170ceb56e0cfcb1ca2b9053c6271865b123615adb52",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\AGENTS.md",
+      "expected": "0fdbc097505c7d67ebd997550e5ec6bf6e925c8f04378651cee604e548b6eb71",
+      "actual": "0fdbc097505c7d67ebd997550e5ec6bf6e925c8f04378651cee604e548b6eb71",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\pilot\\2023-09-30\\extra_trees_0.joblib",
+      "expected": "564eaea1c20df108b5f9a3b81000a11f67813366add392c67d150f59d6324e21",
+      "actual": "564eaea1c20df108b5f9a3b81000a11f67813366add392c67d150f59d6324e21",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\pilot\\2023-09-30\\lstm_0.pt",
+      "expected": "6e628d8a81a65975b22000d1bf3183f92ab7a119e3909966e5ef5af9437387df",
+      "actual": "6e628d8a81a65975b22000d1bf3183f92ab7a119e3909966e5ef5af9437387df",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\pilot\\2023-09-30\\random_forest_0.joblib",
+      "expected": "6d4b960f2476a01261cfe96cace1eccddbb258e3a81fd29368b362e55519eaae",
+      "actual": "6d4b960f2476a01261cfe96cace1eccddbb258e3a81fd29368b362e55519eaae",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\pilot\\2023-09-30\\transformer_0.pt",
+      "expected": "3536be013c0fe84735b366304528730e9b981ed601d86cc3966d0742c0d7de30",
+      "actual": "3536be013c0fe84735b366304528730e9b981ed601d86cc3966d0742c0d7de30",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\pilot\\2023-09-30\\xgboost_0.ubj",
+      "expected": "86d50f2b668a9288e0bb107c0e47d85dbdb8380dbde29ac72cde757ff36b30a1",
+      "actual": "86d50f2b668a9288e0bb107c0e47d85dbdb8380dbde29ac72cde757ff36b30a1",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\extra_trees_0.joblib",
+      "expected": "755871861e5ebb3cd2a8f20c57d89a5246ab3d85cd28c5dbfdc054db938f3149",
+      "actual": "755871861e5ebb3cd2a8f20c57d89a5246ab3d85cd28c5dbfdc054db938f3149",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\extra_trees_1.joblib",
+      "expected": "afaeb896daf9ecc6b05b4d33c42b7e9b71ace234725dcd09ef822fd7c3175ef9",
+      "actual": "afaeb896daf9ecc6b05b4d33c42b7e9b71ace234725dcd09ef822fd7c3175ef9",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\lstm_0.pt",
+      "expected": "700ae4739d055edacc6e0ed6c6854abcb6c6de306f9359306babb32549aa04f0",
+      "actual": "700ae4739d055edacc6e0ed6c6854abcb6c6de306f9359306babb32549aa04f0",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\lstm_1.pt",
+      "expected": "8cb97d3dc6821f3f9e02264e0bd2185b2b4c35ef60d4f9bbb2cdbe57c24174ec",
+      "actual": "8cb97d3dc6821f3f9e02264e0bd2185b2b4c35ef60d4f9bbb2cdbe57c24174ec",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\random_forest_0.joblib",
+      "expected": "1a71e17a546eaf6604af94089d63080ea75d25a91ca23f514c465d3a1ddc2df9",
+      "actual": "1a71e17a546eaf6604af94089d63080ea75d25a91ca23f514c465d3a1ddc2df9",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\random_forest_1.joblib",
+      "expected": "1cbcb610e8e6ddb64a00ee1df090d114d425cf5da29f0b9a2a88b6eb16a52f68",
+      "actual": "1cbcb610e8e6ddb64a00ee1df090d114d425cf5da29f0b9a2a88b6eb16a52f68",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\transformer_0.pt",
+      "expected": "ddd44bef79aa96bd28a580d2f6d735ac7aeb8d4372382a90b1c38428b327211f",
+      "actual": "ddd44bef79aa96bd28a580d2f6d735ac7aeb8d4372382a90b1c38428b327211f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\transformer_1.pt",
+      "expected": "5697f3cabadfd50478da50d35ee87d1664e520f0f460bfbaf2812d0fd4d42cac",
+      "actual": "5697f3cabadfd50478da50d35ee87d1664e520f0f460bfbaf2812d0fd4d42cac",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\xgboost_0.ubj",
+      "expected": "daa6ac1a8baf4cb33d74d8e01b1adda4f74682dfe7b085e12f7f59882d26128f",
+      "actual": "daa6ac1a8baf4cb33d74d8e01b1adda4f74682dfe7b085e12f7f59882d26128f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-06-30\\xgboost_1.ubj",
+      "expected": "c5255fbbd4c9d8ca1c50107707a29da10ff3ba9dc42e66682e8d109f2912a919",
+      "actual": "c5255fbbd4c9d8ca1c50107707a29da10ff3ba9dc42e66682e8d109f2912a919",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-09-30\\extra_trees_0.joblib",
+      "expected": "344cac66cbeba5f839a3ca85707c194f87802ed2a2e439dedaa5416069effc9a",
+      "actual": "344cac66cbeba5f839a3ca85707c194f87802ed2a2e439dedaa5416069effc9a",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-09-30\\lstm_0.pt",
+      "expected": "387b07860566c2318eb4880a1422d0e05f27bcab50cd78c7100445160825915e",
+      "actual": "387b07860566c2318eb4880a1422d0e05f27bcab50cd78c7100445160825915e",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-09-30\\random_forest_0.joblib",
+      "expected": "4691c04a9b82032becdd61af04f34212b9c62a894e9b32f01265f0eb35d6ad7c",
+      "actual": "4691c04a9b82032becdd61af04f34212b9c62a894e9b32f01265f0eb35d6ad7c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-09-30\\transformer_0.pt",
+      "expected": "0d0077680a131fa0d0a320b622fd5f4e41f45891812eb3a71dfe45e01de079d0",
+      "actual": "0d0077680a131fa0d0a320b622fd5f4e41f45891812eb3a71dfe45e01de079d0",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-09-30\\xgboost_0.ubj",
+      "expected": "c5569fb78700442022692919ee786cf493da9386da30035f094ae32e9e369340",
+      "actual": "c5569fb78700442022692919ee786cf493da9386da30035f094ae32e9e369340",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-12-31\\extra_trees_0.joblib",
+      "expected": "269352ec668c6f78066af1fef4d3030c6b98032a7f665c08bff7bcabfcb8a32d",
+      "actual": "269352ec668c6f78066af1fef4d3030c6b98032a7f665c08bff7bcabfcb8a32d",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-12-31\\lstm_0.pt",
+      "expected": "3f9dce512499891681d203058848d1aee57c93208007f2dc954c3ebb3ef417ce",
+      "actual": "3f9dce512499891681d203058848d1aee57c93208007f2dc954c3ebb3ef417ce",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-12-31\\random_forest_0.joblib",
+      "expected": "4e5247ba2e76b65714cbb8e625b343dc007b383dd2dd4e54ef120762d023314f",
+      "actual": "4e5247ba2e76b65714cbb8e625b343dc007b383dd2dd4e54ef120762d023314f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-12-31\\transformer_0.pt",
+      "expected": "bebc0fc409ee4ef3467f8d96a1182017b357ab77d561beea551690ae8aa70a28",
+      "actual": "bebc0fc409ee4ef3467f8d96a1182017b357ab77d561beea551690ae8aa70a28",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2023-12-31\\xgboost_0.ubj",
+      "expected": "b16aa9d73d2212e26a04005b9938858f324025af22b3148413ece080fa85044d",
+      "actual": "b16aa9d73d2212e26a04005b9938858f324025af22b3148413ece080fa85044d",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2024-03-31\\extra_trees_0.joblib",
+      "expected": "baa137368922e944659d06ab16ed0b4d715b6dcf6bb4b502dc88cc49d46e1272",
+      "actual": "baa137368922e944659d06ab16ed0b4d715b6dcf6bb4b502dc88cc49d46e1272",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2024-03-31\\lstm_0.pt",
+      "expected": "4b75016d944e1c5d8844ac61edcbcd097a96f9316c249aedb9fdd378c681be63",
+      "actual": "4b75016d944e1c5d8844ac61edcbcd097a96f9316c249aedb9fdd378c681be63",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2024-03-31\\random_forest_0.joblib",
+      "expected": "2434fd0223d72b60b45fa3583ebbc78f4ee3e0beeed2d7f9d91c2e475470e32c",
+      "actual": "2434fd0223d72b60b45fa3583ebbc78f4ee3e0beeed2d7f9d91c2e475470e32c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2024-03-31\\transformer_0.pt",
+      "expected": "5794e9aa07200c76cd8d7fc950dedad0f0ffcc6ad4a97fb4203ebac4abcd1ae2",
+      "actual": "5794e9aa07200c76cd8d7fc950dedad0f0ffcc6ad4a97fb4203ebac4abcd1ae2",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\checkpoints\\validation\\2024-03-31\\xgboost_0.ubj",
+      "expected": "2172b4ff34c7a68fce7d6e7cb934cdb12216b6829bd804744af98edba30eef3e",
+      "actual": "2172b4ff34c7a68fce7d6e7cb934cdb12216b6829bd804744af98edba30eef3e",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\comparison\\alignment\\axes_masks_h4.npz",
+      "expected": "8d206b08fd05d406a63cf9a8f62c41e23754d242a7ae11468c6a200da34ff3d4",
+      "actual": "8d206b08fd05d406a63cf9a8f62c41e23754d242a7ae11468c6a200da34ff3d4",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\comparison\\alignment\\axes_masks_h672.npz",
+      "expected": "ea7b18f49d4db407f065e349f845c8ca6e37aa1f361877a8a4e59c3d742716b9",
+      "actual": "ea7b18f49d4db407f065e349f845c8ca6e37aa1f361877a8a4e59c3d742716b9",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\comparison\\alignment\\axes_masks_h96.npz",
+      "expected": "d6eef87f91df880ac4b7a2437bb8e0fddece779ea8abd99db225428896b0c6cc",
+      "actual": "d6eef87f91df880ac4b7a2437bb8e0fddece779ea8abd99db225428896b0c6cc",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\comparison\\alignment\\manifest.json",
+      "expected": "059753b15ec4c6a261975c5855b510214a2843677b520ddc2738d70ac8fae5b8",
+      "actual": "059753b15ec4c6a261975c5855b510214a2843677b520ddc2738d70ac8fae5b8",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\COMPARISON_PROTOCOL.md",
+      "expected": "71ad1fd56c68f82f3a3a550614f261ca6431b0f72ba06a374dd99de891ed6984",
+      "actual": "71ad1fd56c68f82f3a3a550614f261ca6431b0f72ba06a374dd99de891ed6984",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\configs\\experiment.json",
+      "expected": "19c29c6e04dce77807060b2b0ae303bd74c6870c275be36560b4002b0a8d271f",
+      "actual": "19c29c6e04dce77807060b2b0ae303bd74c6870c275be36560b4002b0a8d271f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\configs\\frozen.json",
+      "expected": "cf577a13aa0d03c7748f919b497b7f03bf222912f3ac38d41999e4b952a6c0f6",
+      "actual": "cf577a13aa0d03c7748f919b497b7f03bf222912f3ac38d41999e4b952a6c0f6",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\configs\\screening.json",
+      "expected": "9365bd973cea425df933759e01890a7cc271eaa37137d85c1f8e3bfdafe52b97",
+      "actual": "9365bd973cea425df933759e01890a7cc271eaa37137d85c1f8e3bfdafe52b97",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\data\\development_manifest.json",
+      "expected": "40d023a0105b2ed147b432d77969037db7ef626a593fc1351e4a63a1ca876385",
+      "actual": "40d023a0105b2ed147b432d77969037db7ef626a593fc1351e4a63a1ca876385",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\diagnostics.py",
+      "expected": "4516a3c6a7d2a8f212f2f8ac3498a97bac2f0afcee6301038d046f5e4a9a94bc",
+      "actual": "4516a3c6a7d2a8f212f2f8ac3498a97bac2f0afcee6301038d046f5e4a9a94bc",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\experiment.py",
+      "expected": "3a291c8366d7e9aebc17551e45b76abc0dcf7291efd5e647628fd36ff7f36ba8",
+      "actual": "3a291c8366d7e9aebc17551e45b76abc0dcf7291efd5e647628fd36ff7f36ba8",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\export_comparison.py",
+      "expected": "00783fe65a6805c99cd90317c8e9c518b747cd3da83638e1f1a024ded12b1c03",
+      "actual": "00783fe65a6805c99cd90317c8e9c518b747cd3da83638e1f1a024ded12b1c03",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\export_pdf.py",
+      "expected": "18ce11df12c672e9d4c0901e1346602a97bc8e712b4e98fd484af9dce8328e95",
+      "actual": "18ce11df12c672e9d4c0901e1346602a97bc8e712b4e98fd484af9dce8328e95",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\FEATURES.md",
+      "expected": "9340c60f642dc7d70e734e3ae75c8cc759a448fb9d900af96d8c333846eb38df",
+      "actual": "9340c60f642dc7d70e734e3ae75c8cc759a448fb9d900af96d8c333846eb38df",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\actual_forecast_4.png",
+      "expected": "0fcf830ddd191a1a683a28b1a5e0c88d3846e50547d30a83260dd3dc1236de60",
+      "actual": "0fcf830ddd191a1a683a28b1a5e0c88d3846e50547d30a83260dd3dc1236de60",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\actual_forecast_4.svg",
+      "expected": "e6ead98e224e1c54c44e60141b76d915d655fdec560bfcde322d67942de25043",
+      "actual": "e6ead98e224e1c54c44e60141b76d915d655fdec560bfcde322d67942de25043",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\actual_forecast_672.png",
+      "expected": "eb5438809d51d8faf8ee7bb863572b78e8981ad6dfa623eceb7c12d1ca5d41e9",
+      "actual": "eb5438809d51d8faf8ee7bb863572b78e8981ad6dfa623eceb7c12d1ca5d41e9",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\actual_forecast_672.svg",
+      "expected": "7a0f9e042d782d2ab49da38d2f8d27a430415e09708ab5d4c42755a4275db54d",
+      "actual": "7a0f9e042d782d2ab49da38d2f8d27a430415e09708ab5d4c42755a4275db54d",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\actual_forecast_96.png",
+      "expected": "f88944a781f1ca61c2a8bd5402dba2d0cadec64c97c15f74a12fd162718fdf86",
+      "actual": "f88944a781f1ca61c2a8bd5402dba2d0cadec64c97c15f74a12fd162718fdf86",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\actual_forecast_96.svg",
+      "expected": "4e5f0d91a1bd1055c1fcacfca174eda2c0a39563afc2ac455a6132e26baef31c",
+      "actual": "4e5f0d91a1bd1055c1fcacfca174eda2c0a39563afc2ac455a6132e26baef31c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\baseline_improvement.png",
+      "expected": "ca51e8a44082acbaef7b2800a44357b99fd1770ccf7f14d88532133a2d7b755d",
+      "actual": "ca51e8a44082acbaef7b2800a44357b99fd1770ccf7f14d88532133a2d7b755d",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\baseline_improvement.svg",
+      "expected": "406988c88fd7eee24b856d8f51101b4abb0ca034c0ed0777142dfa9ed083331b",
+      "actual": "406988c88fd7eee24b856d8f51101b4abb0ca034c0ed0777142dfa9ed083331b",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\error_distribution.png",
+      "expected": "044fca0a0e15b9fc01fb8a145ca2bd44c8e6ad443e4162d38d366abfed4fa2ff",
+      "actual": "044fca0a0e15b9fc01fb8a145ca2bd44c8e6ad443e4162d38d366abfed4fa2ff",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\error_distribution.svg",
+      "expected": "5fc4fd68f99e41f82fb77ab9b4942a85e26ce23d2b2fbb5e02ba3b6e15933e43",
+      "actual": "5fc4fd68f99e41f82fb77ab9b4942a85e26ce23d2b2fbb5e02ba3b6e15933e43",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\historical_profiles.png",
+      "expected": "728d204adc1e697fa28b4a4814272a060301fd3993ee7c49e559d98f3bfa911c",
+      "actual": "728d204adc1e697fa28b4a4814272a060301fd3993ee7c49e559d98f3bfa911c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\historical_profiles.svg",
+      "expected": "a1acbaee904e1e623a2d84a7276075b0df6a2b5590800473aa3e1086bdabc641",
+      "actual": "a1acbaee904e1e623a2d84a7276075b0df6a2b5590800473aa3e1086bdabc641",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\lstm_loss.png",
+      "expected": "883d08c0be40d78d53dbf69535b49e61b68b1f53ed49c52e72ffc32a92e4ee72",
+      "actual": "883d08c0be40d78d53dbf69535b49e61b68b1f53ed49c52e72ffc32a92e4ee72",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\lstm_loss.svg",
+      "expected": "697936257f0ff8c23d44053bc192e673d550d1656a1648194f38a5f6a4563469",
+      "actual": "697936257f0ff8c23d44053bc192e673d550d1656a1648194f38a5f6a4563469",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\mae_comparison.png",
+      "expected": "c5931a473d7514af657f65592678466a8a03248abcc311564725a8e7ba12cf9f",
+      "actual": "c5931a473d7514af657f65592678466a8a03248abcc311564725a8e7ba12cf9f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\mae_comparison.svg",
+      "expected": "6f5506c45abbd6f753d2e88e7688d95e54d9a90262f42684d3c50b27163ec8b3",
+      "actual": "6f5506c45abbd6f753d2e88e7688d95e54d9a90262f42684d3c50b27163ec8b3",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\monthly_mae.png",
+      "expected": "e8d98e991b5be124e51ee6f6aa3223669a8c22ac16253b0316e65ff825e28008",
+      "actual": "e8d98e991b5be124e51ee6f6aa3223669a8c22ac16253b0316e65ff825e28008",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\monthly_mae.svg",
+      "expected": "190321743ccfc649f018e36911be1d3eeec72ffc976c573b726cb5454219fa0e",
+      "actual": "190321743ccfc649f018e36911be1d3eeec72ffc976c573b726cb5454219fa0e",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\rmse_comparison.png",
+      "expected": "9df9f41f830c717d8a5548402200e64e923dce0df755e3c2305dc174848cc8bd",
+      "actual": "9df9f41f830c717d8a5548402200e64e923dce0df755e3c2305dc174848cc8bd",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\rmse_comparison.svg",
+      "expected": "a760715e3d5cf18771a02b4823d4ed63cb7e002baa6c32557c7f2555beb52c90",
+      "actual": "a760715e3d5cf18771a02b4823d4ed63cb7e002baa6c32557c7f2555beb52c90",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\runtime.png",
+      "expected": "570f6a400d2965f747952519bea2e60bfb82bc628cd50774d2a61035261341be",
+      "actual": "570f6a400d2965f747952519bea2e60bfb82bc628cd50774d2a61035261341be",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\runtime.svg",
+      "expected": "42a16a9d1e250c8cdd3b9c76f71d4f05e1f558b29499625d603d1d89e4fd50fc",
+      "actual": "42a16a9d1e250c8cdd3b9c76f71d4f05e1f558b29499625d603d1d89e4fd50fc",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\station_error_heatmap.png",
+      "expected": "26b5cbea8dea9302db3f94726c8f7f3732da801c387772656bdc4f0c6d3a7429",
+      "actual": "26b5cbea8dea9302db3f94726c8f7f3732da801c387772656bdc4f0c6d3a7429",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\station_error_heatmap.svg",
+      "expected": "cf3c94be1249066f74df64e68cb02801d13315cdad2c89cdfd01bfde9c40e8e1",
+      "actual": "cf3c94be1249066f74df64e68cb02801d13315cdad2c89cdfd01bfde9c40e8e1",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\transformer_loss.png",
+      "expected": "422b2858467e1434cdffd9daff3a555e7695fee6002c2432c381c94801583895",
+      "actual": "422b2858467e1434cdffd9daff3a555e7695fee6002c2432c381c94801583895",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\transformer_loss.svg",
+      "expected": "bf6487f446d80fb8639143b37a6a3e400d340025762afa10b5f5d7e7418aa99d",
+      "actual": "bf6487f446d80fb8639143b37a6a3e400d340025762afa10b5f5d7e7418aa99d",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\wape_comparison.png",
+      "expected": "b9a8aa0e7b80e642be9874848049568e6a9fb73693b65098f839658abc6df6fe",
+      "actual": "b9a8aa0e7b80e642be9874848049568e6a9fb73693b65098f839658abc6df6fe",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\figures\\wape_comparison.svg",
+      "expected": "b1008059d1240f9a901cb81857989cf173219ad0837983dd5ec45c56a6bc7287",
+      "actual": "b1008059d1240f9a901cb81857989cf173219ad0837983dd5ec45c56a6bc7287",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\inference.py",
+      "expected": "64c52d6b0ebabcf1a05f2f0097b07987d8b8596a252a114fa62a578ac94e081c",
+      "actual": "64c52d6b0ebabcf1a05f2f0097b07987d8b8596a252a114fa62a578ac94e081c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\deployment_verification.log",
+      "expected": "4655c264a325e16221a75a57341b285fca3b10404d4f581da0bb100f883fa24d",
+      "actual": "4655c264a325e16221a75a57341b285fca3b10404d4f581da0bb100f883fa24d",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\diagnostics.log",
+      "expected": "2289d345f58b95d36a52bd8396d5e2ed8fe3576504aa87aee797f8c1d87388d8",
+      "actual": "2289d345f58b95d36a52bd8396d5e2ed8fe3576504aa87aee797f8c1d87388d8",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\experiment.log",
+      "expected": "92faeafd97d91ce778a66e394c7d533ba873b940c6b8292b0a99422dfbbb40b6",
+      "actual": "92faeafd97d91ce778a66e394c7d533ba873b940c6b8292b0a99422dfbbb40b6",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\experiment_resumed.log",
+      "expected": "02196cd8eb95f702becbf479b1fbf4a329f4a11f63e2299fd4853cccbabd077e",
+      "actual": "02196cd8eb95f702becbf479b1fbf4a329f4a11f63e2299fd4853cccbabd077e",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\final.log",
+      "expected": "fbd75815101dcc5768449b8c291e860d5600be4d0572fb4da91fb74011af1132",
+      "actual": "fbd75815101dcc5768449b8c291e860d5600be4d0572fb4da91fb74011af1132",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\independent_test.log",
+      "expected": "ca5b16eba4ce1ec6a0e3e134a1e8bcb247e24ecd86c0adb0f7928d4597539cc6",
+      "actual": "ca5b16eba4ce1ec6a0e3e134a1e8bcb247e24ecd86c0adb0f7928d4597539cc6",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\pdf.log",
+      "expected": "e19079ebc286f3b4cc2d23d54d7395022b1c825ef86a2018c0bb9dbfcfc2620c",
+      "actual": "e19079ebc286f3b4cc2d23d54d7395022b1c825ef86a2018c0bb9dbfcfc2620c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\pdf_retry.log",
+      "expected": "e19079ebc286f3b4cc2d23d54d7395022b1c825ef86a2018c0bb9dbfcfc2620c",
+      "actual": "e19079ebc286f3b4cc2d23d54d7395022b1c825ef86a2018c0bb9dbfcfc2620c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\report.log",
+      "expected": "90f70ec13c177409474989947a24c4cacfdee21e204538e53131090c302f83d6",
+      "actual": "90f70ec13c177409474989947a24c4cacfdee21e204538e53131090c302f83d6",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\logs\\report_retry.log",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\extra_trees\\metadata.json",
+      "expected": "6047cbb1f1b558ab494a1686b3881debf0e60ade4284f4ca282795fbd9a8807d",
+      "actual": "6047cbb1f1b558ab494a1686b3881debf0e60ade4284f4ca282795fbd9a8807d",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\extra_trees\\model.joblib",
+      "expected": "b2207737504e91d43d059efeaa34af6801b7b43a0ab4fa94140d839f06c7d995",
+      "actual": "b2207737504e91d43d059efeaa34af6801b7b43a0ab4fa94140d839f06c7d995",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\lstm\\metadata.json",
+      "expected": "d444ca3795405869e983bc0f41a2b8c461c2278a514170b2c61639831fc701bf",
+      "actual": "d444ca3795405869e983bc0f41a2b8c461c2278a514170b2c61639831fc701bf",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\lstm\\model.pt",
+      "expected": "bb55a31be095c2a80904273532e1f4f78d736caec0a2707a9480e6f1455b9d9b",
+      "actual": "bb55a31be095c2a80904273532e1f4f78d736caec0a2707a9480e6f1455b9d9b",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\random_forest\\metadata.json",
+      "expected": "9715c5685113454e44018ad1429d8a77295b03566de86383027dd6e8b476da46",
+      "actual": "9715c5685113454e44018ad1429d8a77295b03566de86383027dd6e8b476da46",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\random_forest\\model.joblib",
+      "expected": "b45040fdc29640b1a5e8f5659579c49a3bd6e429da4aa706117df01d52c41cb8",
+      "actual": "b45040fdc29640b1a5e8f5659579c49a3bd6e429da4aa706117df01d52c41cb8",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\transformer\\metadata.json",
+      "expected": "e2c179d9eb5c58ca4dea3e122c179c29ff7658219d8a7d7bb490f4b35ee881f8",
+      "actual": "e2c179d9eb5c58ca4dea3e122c179c29ff7658219d8a7d7bb490f4b35ee881f8",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\transformer\\model.pt",
+      "expected": "8454ca2ef8818b30a08a8dfd52dd5018f60742411329ed4ada0798b6e3914cbc",
+      "actual": "8454ca2ef8818b30a08a8dfd52dd5018f60742411329ed4ada0798b6e3914cbc",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\xgboost\\metadata.json",
+      "expected": "2666f277228eab8ce4c61cc8ca48fe6ce35a272e15ebc135a336110557e2cfcb",
+      "actual": "2666f277228eab8ce4c61cc8ca48fe6ce35a272e15ebc135a336110557e2cfcb",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\models\\xgboost\\model.ubj",
+      "expected": "85d6258a881160b0b3e57a51414457b462d81dc30e7795e3aa72c0e6e6d169d7",
+      "actual": "85d6258a881160b0b3e57a51414457b462d81dc30e7795e3aa72c0e6e6d169d7",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\neural.py",
+      "expected": "891a0754231b83f4bf7bd4d751b6ad082345fc40824d197418abc1f89f02d6cf",
+      "actual": "891a0754231b83f4bf7bd4d751b6ad082345fc40824d197418abc1f89f02d6cf",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\output\\pdf\\LUMEN_AI_Forecasting_Technical_Report.pdf",
+      "expected": "30eaba167b8737a1b5dd91d077e345b20a4c8f6988ced79f772584f9da9994d0",
+      "actual": "30eaba167b8737a1b5dd91d077e345b20a4c8f6988ced79f772584f9da9994d0",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\PROGRESS.md",
+      "expected": "678bd795a670e1ae6b71d5a7612c8eca56f9faa66a40bd8f4a9dabf133feda64",
+      "actual": "678bd795a670e1ae6b71d5a7612c8eca56f9faa66a40bd8f4a9dabf133feda64",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\README.md",
+      "expected": "42d54ed2316f5eb2ec565c2ebd7afb2bcd6ae0a2049711662dfb313e739ba099",
+      "actual": "42d54ed2316f5eb2ec565c2ebd7afb2bcd6ae0a2049711662dfb313e739ba099",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\report.py",
+      "expected": "6367f7a3ba0c2b8285f129c9ac0ab370bec3af767f78d07e7136cf966a0f09b7",
+      "actual": "6367f7a3ba0c2b8285f129c9ac0ab370bec3af767f78d07e7136cf966a0f09b7",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\reports\\archive\\technical_report_original.md",
+      "expected": "8cdd17afe68e589c671589a6458567dbf59a28fba8864ac7813536521be8912b",
+      "actual": "8cdd17afe68e589c671589a6458567dbf59a28fba8864ac7813536521be8912b",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\reports\\archive\\technical_report_original.pdf",
+      "expected": "0f14f9ba383febe473b95e4a8deea727eb76641194ecac76b0df615807010a2a",
+      "actual": "0f14f9ba383febe473b95e4a8deea727eb76641194ecac76b0df615807010a2a",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\reports\\technical_report.md",
+      "expected": "f586a9bf4a378c7d4db350618d1817a256643e6bc996a9ae36ad0162d92c52ee",
+      "actual": "f586a9bf4a378c7d4db350618d1817a256643e6bc996a9ae36ad0162d92c52ee",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\requirements.txt",
+      "expected": "031c32bdf2d7e8890c9868fd88e0a8a387461a5616ce814a3cd1f38e7278281c",
+      "actual": "031c32bdf2d7e8890c9868fd88e0a8a387461a5616ce814a3cd1f38e7278281c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\audit.json",
+      "expected": "6264ff166762f2a6fff3970191f03520316397a686fea1168acb526432cd09e5",
+      "actual": "6264ff166762f2a6fff3970191f03520316397a686fea1168acb526432cd09e5",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\audit_with_test.json",
+      "expected": "5e221e557853112c2ab2e216f498bde6be793d28498fd984781c957fc1504587",
+      "actual": "5e221e557853112c2ab2e216f498bde6be793d28498fd984781c957fc1504587",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\development_daily_profiles.csv",
+      "expected": "d7ae417e491a7f38898c2639510036f11e818a11f79302bd54019a0333c5ffbe",
+      "actual": "d7ae417e491a7f38898c2639510036f11e818a11f79302bd54019a0333c5ffbe",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\development_monthly_profiles.csv",
+      "expected": "2ac958f9f9c22cfb6cfde550160d2f8f44f15f61258785fea04513b63206f54c",
+      "actual": "2ac958f9f9c22cfb6cfde550160d2f8f44f15f61258785fea04513b63206f54c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\development_stations.csv",
+      "expected": "59e227d8b7e7c15afbc07523f6b3777b84589edb6ecd73b8aa5cc5f54a743a0d",
+      "actual": "59e227d8b7e7c15afbc07523f6b3777b84589edb6ecd73b8aa5cc5f54a743a0d",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\development_weekly_profiles.csv",
+      "expected": "3d675683ff257d9185f748dc4234ccf1c831b1249285fa655687335e3d2fe317",
+      "actual": "3d675683ff257d9185f748dc4234ccf1c831b1249285fa655687335e3d2fe317",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\FY2025_daily_profiles.csv",
+      "expected": "7547d7c92a845bf3bafd85ab1a08ebff0152fd45dd110a478d1d25af12e0d740",
+      "actual": "7547d7c92a845bf3bafd85ab1a08ebff0152fd45dd110a478d1d25af12e0d740",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\FY2025_monthly_profiles.csv",
+      "expected": "977acdc2c5eb9d932df5fa337a43fa5b6ac0e44dfbb2eca019756cfa108a0467",
+      "actual": "977acdc2c5eb9d932df5fa337a43fa5b6ac0e44dfbb2eca019756cfa108a0467",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\FY2025_stations.csv",
+      "expected": "673e53625f9a2e26991e9ef4426099b0e4ea44ed9bbcfcdc2d15f7b21216d042",
+      "actual": "673e53625f9a2e26991e9ef4426099b0e4ea44ed9bbcfcdc2d15f7b21216d042",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\data_quality\\FY2025_weekly_profiles.csv",
+      "expected": "9b927ea94a36ba46433a2225de2580e5752f04cfa96c349bd6a248b1af749e4c",
+      "actual": "9b927ea94a36ba46433a2225de2580e5752f04cfa96c349bd6a248b1af749e4c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\deployment_verification.json",
+      "expected": "c661e2e53fba338245a31491d95b2067396391e9384ec1ae8bf3409623047080",
+      "actual": "c661e2e53fba338245a31491d95b2067396391e9384ec1ae8bf3409623047080",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\extra_trees.json",
+      "expected": "92515ca945606820200ab0d76108588653a0ab28e9715af9560d3a1a88632197",
+      "actual": "92515ca945606820200ab0d76108588653a0ab28e9715af9560d3a1a88632197",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\extra_trees.npz",
+      "expected": "c1cf16371b352cc3f8968042863cfdb866f1e957157152e8b646436f0a6bd556",
+      "actual": "c1cf16371b352cc3f8968042863cfdb866f1e957157152e8b646436f0a6bd556",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\lstm.json",
+      "expected": "2e7958b36fb516b808d4bf8852c4ed89ca77f044cdf4062c43ff6f6076f4369e",
+      "actual": "2e7958b36fb516b808d4bf8852c4ed89ca77f044cdf4062c43ff6f6076f4369e",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\lstm.npz",
+      "expected": "aeac5d13714a9635c5d38e3f493b5b4f4c5c71dc84c060fd9d569b49e41e9855",
+      "actual": "aeac5d13714a9635c5d38e3f493b5b4f4c5c71dc84c060fd9d569b49e41e9855",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\metrics.csv",
+      "expected": "d1aa63d72c4f33173839c98b7668296f0ce31434753de0f6a422d407689dabe3",
+      "actual": "d1aa63d72c4f33173839c98b7668296f0ce31434753de0f6a422d407689dabe3",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\random_forest.json",
+      "expected": "ecb265d6f3f5d74569f3b0f73a837b1cc046f78459f81810044912e39c5fb519",
+      "actual": "ecb265d6f3f5d74569f3b0f73a837b1cc046f78459f81810044912e39c5fb519",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\random_forest.npz",
+      "expected": "600481b75c9abf2ee41ff126d9214f0d521de4b2d1acf2db120175bc416e9e29",
+      "actual": "600481b75c9abf2ee41ff126d9214f0d521de4b2d1acf2db120175bc416e9e29",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\references.npz",
+      "expected": "2856ab39f5a81b55a9bf633cd522e5c1a0e3a60d4efb1e1bdf1c3a6c26a99f8f",
+      "actual": "2856ab39f5a81b55a9bf633cd522e5c1a0e3a60d4efb1e1bdf1c3a6c26a99f8f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\schedule.json",
+      "expected": "ef36d36f6020b0709dd6d2bd67e821012d66535af3c911018b5091f4e6d5a676",
+      "actual": "ef36d36f6020b0709dd6d2bd67e821012d66535af3c911018b5091f4e6d5a676",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\statistical_schedule_check.json",
+      "expected": "3b07040c1e2f6309cc56b7254b79e1efffcfaec3872ec9bee110e39dc6a8a2b3",
+      "actual": "3b07040c1e2f6309cc56b7254b79e1efffcfaec3872ec9bee110e39dc6a8a2b3",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\transformer.json",
+      "expected": "2c95559e282183c70b3a7a6f80d4845c7a46d0cd08a13311397fffd54ee88c33",
+      "actual": "2c95559e282183c70b3a7a6f80d4845c7a46d0cd08a13311397fffd54ee88c33",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\transformer.npz",
+      "expected": "598c2187ff95facf9916a3b7a482e1499581412758d0da3d19494fc69fb7281a",
+      "actual": "598c2187ff95facf9916a3b7a482e1499581412758d0da3d19494fc69fb7281a",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\xgboost.json",
+      "expected": "25d197f600abf1f0f164de1bc9618f7ef8e4a36bc8f961bd59f0dfe15600ad35",
+      "actual": "25d197f600abf1f0f164de1bc9618f7ef8e4a36bc8f961bd59f0dfe15600ad35",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\independent_test\\xgboost.npz",
+      "expected": "355dc16a22b7b563a03192f791b70b4e000511d58b017fe700717899b053e18f",
+      "actual": "355dc16a22b7b563a03192f791b70b4e000511d58b017fe700717899b053e18f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\extra_trees_0.failure.json",
+      "expected": "1bd65dea0d5eda8c74db370c0759b1f4896c34fe60979e7c900c4cc05cea0b1f",
+      "actual": "1bd65dea0d5eda8c74db370c0759b1f4896c34fe60979e7c900c4cc05cea0b1f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\extra_trees_0.json",
+      "expected": "938650c997b39b52b29a802cbaf61962852cb426624c387486395d0a5f5e6216",
+      "actual": "938650c997b39b52b29a802cbaf61962852cb426624c387486395d0a5f5e6216",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\extra_trees_0.npz",
+      "expected": "2f20220233e2aa15f89734a824ea80b25964933cd33009d3cf925f24c7b5d75b",
+      "actual": "2f20220233e2aa15f89734a824ea80b25964933cd33009d3cf925f24c7b5d75b",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\lstm_0.json",
+      "expected": "0c93f79bd9053d60c33d858ce13044c599e7cfe91f8e3b4e8e4e081efbbd9f07",
+      "actual": "0c93f79bd9053d60c33d858ce13044c599e7cfe91f8e3b4e8e4e081efbbd9f07",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\lstm_0.npz",
+      "expected": "7cd14346ca2195f4bff83d2510cdca668864e4b078c138b59c2941207b7416f3",
+      "actual": "7cd14346ca2195f4bff83d2510cdca668864e4b078c138b59c2941207b7416f3",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\metrics.csv",
+      "expected": "b859acd6ff192f7e567143baf48eaa04642df4e560187ec03f7aaedbff8daea2",
+      "actual": "b859acd6ff192f7e567143baf48eaa04642df4e560187ec03f7aaedbff8daea2",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\random_forest_0.json",
+      "expected": "80d84935cfb9f58d474076ea487c1dbd4554ff9ab2851072161500b829f1c400",
+      "actual": "80d84935cfb9f58d474076ea487c1dbd4554ff9ab2851072161500b829f1c400",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\random_forest_0.npz",
+      "expected": "8b855f929970f62f69bd2ad5e67648f2ab8f81e168a6c880589970a9c01299cf",
+      "actual": "8b855f929970f62f69bd2ad5e67648f2ab8f81e168a6c880589970a9c01299cf",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\transformer_0.json",
+      "expected": "b58a81def72962807f345d3054a1a3655cb9fbc84cd138d597cad88a2bbeca00",
+      "actual": "b58a81def72962807f345d3054a1a3655cb9fbc84cd138d597cad88a2bbeca00",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\transformer_0.npz",
+      "expected": "2a31d19aa04d37db46149972b0f0ca0ce2831858fa07fde323184f3e5b682b1c",
+      "actual": "2a31d19aa04d37db46149972b0f0ca0ce2831858fa07fde323184f3e5b682b1c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\xgboost_0.json",
+      "expected": "7c3410ae46643dca016bccf9fad0510b92ce4bb1c1689f03c86ec60d74eea123",
+      "actual": "7c3410ae46643dca016bccf9fad0510b92ce4bb1c1689f03c86ec60d74eea123",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\2023-09-30\\xgboost_0.npz",
+      "expected": "59a2fd3b0427ef27978ef78504024824f0b0e06498f5539b4598cb2a0336ce1a",
+      "actual": "59a2fd3b0427ef27978ef78504024824f0b0e06498f5539b4598cb2a0336ce1a",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\integrity_checks.json",
+      "expected": "b6d6ea9c7f92a59b4d68c5b2fecc7191e7073c88e8850e11f7b2e329263bf507",
+      "actual": "b6d6ea9c7f92a59b4d68c5b2fecc7191e7073c88e8850e11f7b2e329263bf507",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\metrics.csv",
+      "expected": "b859acd6ff192f7e567143baf48eaa04642df4e560187ec03f7aaedbff8daea2",
+      "actual": "b859acd6ff192f7e567143baf48eaa04642df4e560187ec03f7aaedbff8daea2",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\station_specific_comparison.csv",
+      "expected": "46114ff5a753b6c8ea8877ee3fbb8444b076352f62b48981fcafded17964e98f",
+      "actual": "46114ff5a753b6c8ea8877ee3fbb8444b076352f62b48981fcafded17964e98f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\pilot\\stations.json",
+      "expected": "afac38b89bc62937ab8a8299d2def7bf069e1cb87a28d0fe70573755ed65cb54",
+      "actual": "afac38b89bc62937ab8a8299d2def7bf069e1cb87a28d0fe70573755ed65cb54",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\runtime.csv",
+      "expected": "8663a89a3826e0f084faa171b78d314244c7b225804fc4e5a2bd512be8ba4bbc",
+      "actual": "8663a89a3826e0f084faa171b78d314244c7b225804fc4e5a2bd512be8ba4bbc",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\extra_trees_0.json",
+      "expected": "e80851c31e54414d999fdba46e58b2505d3ab5b7662e8882830db08b12b0324c",
+      "actual": "e80851c31e54414d999fdba46e58b2505d3ab5b7662e8882830db08b12b0324c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\extra_trees_0.npz",
+      "expected": "954768c7eccf858aba243cc584fc46d7e6b531663d9839faab927d3ead21ef98",
+      "actual": "954768c7eccf858aba243cc584fc46d7e6b531663d9839faab927d3ead21ef98",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\extra_trees_1.json",
+      "expected": "86748d32597162794b1ed55ee8d396c81b85ddb232573891d6b1f5ae8e0e2929",
+      "actual": "86748d32597162794b1ed55ee8d396c81b85ddb232573891d6b1f5ae8e0e2929",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\extra_trees_1.npz",
+      "expected": "cbc56b9a2179c2f942af7209c7d6dccd72e99c42ce69583ca01fd54e952f7b11",
+      "actual": "cbc56b9a2179c2f942af7209c7d6dccd72e99c42ce69583ca01fd54e952f7b11",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\lstm_0.json",
+      "expected": "c6f9606440e3aedd7f4038479a8f845c9b1ac5db7dfa69f32d9bbefd756f6af9",
+      "actual": "c6f9606440e3aedd7f4038479a8f845c9b1ac5db7dfa69f32d9bbefd756f6af9",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\lstm_0.npz",
+      "expected": "59a47fc0ee2469630aade5aa10ce98f27bd7b3af3d04921a2c92df0d65dc8988",
+      "actual": "59a47fc0ee2469630aade5aa10ce98f27bd7b3af3d04921a2c92df0d65dc8988",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\lstm_1.json",
+      "expected": "48b4262d309c4d3ffce6ee656092c15d04829845937a5d9f3a562f23b25ff745",
+      "actual": "48b4262d309c4d3ffce6ee656092c15d04829845937a5d9f3a562f23b25ff745",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\lstm_1.npz",
+      "expected": "a57e7ac522d93b76da7a6d08cc3ba067c24c7e55a814d44bc276fea53526dfc1",
+      "actual": "a57e7ac522d93b76da7a6d08cc3ba067c24c7e55a814d44bc276fea53526dfc1",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\metrics.csv",
+      "expected": "f2f7597ca8a31250d7cbd25afc5b0fa920a9ec140ff9ca2975788da013027da8",
+      "actual": "f2f7597ca8a31250d7cbd25afc5b0fa920a9ec140ff9ca2975788da013027da8",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\random_forest_0.json",
+      "expected": "5dd67a125709bfa5362ad50836234ce898f68472c5c8a8eed15d5c62ff96861f",
+      "actual": "5dd67a125709bfa5362ad50836234ce898f68472c5c8a8eed15d5c62ff96861f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\random_forest_0.npz",
+      "expected": "fe5428eac35e378eb1337664bdef48e9897e2eea9d855f880788a37db10011f7",
+      "actual": "fe5428eac35e378eb1337664bdef48e9897e2eea9d855f880788a37db10011f7",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\random_forest_1.json",
+      "expected": "4223b60b8ba9f346b72eb3aee05cdba798196771b0728f791d65c339c9d9ab3e",
+      "actual": "4223b60b8ba9f346b72eb3aee05cdba798196771b0728f791d65c339c9d9ab3e",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\random_forest_1.npz",
+      "expected": "fa8b8294484fe7d54bf1c522b3a951bd943f49d718f2d8e9a7741de3b9737ed4",
+      "actual": "fa8b8294484fe7d54bf1c522b3a951bd943f49d718f2d8e9a7741de3b9737ed4",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\transformer_0.json",
+      "expected": "5cca870cc2ad651b1e42747e454290f32bea1513ddaf6c9c8ba1cad2b84603d7",
+      "actual": "5cca870cc2ad651b1e42747e454290f32bea1513ddaf6c9c8ba1cad2b84603d7",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\transformer_0.npz",
+      "expected": "6001e362483ce178e5c4681afca934d4b1135c47b629d84fab4385a42041b0cc",
+      "actual": "6001e362483ce178e5c4681afca934d4b1135c47b629d84fab4385a42041b0cc",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\transformer_1.json",
+      "expected": "5535382c1313c38d7ed7f7614e8d7dc5d761ed82aa6b19699b199e59e1bc1711",
+      "actual": "5535382c1313c38d7ed7f7614e8d7dc5d761ed82aa6b19699b199e59e1bc1711",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\transformer_1.npz",
+      "expected": "fb5b755a178fef2d86b8e97fcadea47ea76886919ce7b3e0e9c6fa29638eb5f3",
+      "actual": "fb5b755a178fef2d86b8e97fcadea47ea76886919ce7b3e0e9c6fa29638eb5f3",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\xgboost_0.json",
+      "expected": "701305cef2a3a418333eb66311e0683b321112e50a88d1295f3ec3ef05804820",
+      "actual": "701305cef2a3a418333eb66311e0683b321112e50a88d1295f3ec3ef05804820",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\xgboost_0.npz",
+      "expected": "4fc26693622671c1b684f07bc574bc8cf356a0c01bde5dd16bcf15ba6004f1d9",
+      "actual": "4fc26693622671c1b684f07bc574bc8cf356a0c01bde5dd16bcf15ba6004f1d9",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\xgboost_1.json",
+      "expected": "7925505f0e11a9a2c513d3a99dc6cf6901ff198e1f5e9a63eae83d9744577e98",
+      "actual": "7925505f0e11a9a2c513d3a99dc6cf6901ff198e1f5e9a63eae83d9744577e98",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-06-30\\xgboost_1.npz",
+      "expected": "9a9329b95c186e9a1adbafc7f0a4acc1a18fe55d13cac3a635fe2e0647569446",
+      "actual": "9a9329b95c186e9a1adbafc7f0a4acc1a18fe55d13cac3a635fe2e0647569446",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\extra_trees_0.json",
+      "expected": "c32d83c508ac65f17cc9e2599dc89c169f1327e8efd3f51fe010aacdd94b8cdb",
+      "actual": "c32d83c508ac65f17cc9e2599dc89c169f1327e8efd3f51fe010aacdd94b8cdb",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\extra_trees_0.npz",
+      "expected": "f2309fafe3bce0fd1da527d3d331d6d2d31e41bb070e107b681beae64855c152",
+      "actual": "f2309fafe3bce0fd1da527d3d331d6d2d31e41bb070e107b681beae64855c152",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\lstm_0.json",
+      "expected": "d90152b3d5ae47f6254f4f01620fb8d288739657df5c0dd13d0a73c0f58b0a04",
+      "actual": "d90152b3d5ae47f6254f4f01620fb8d288739657df5c0dd13d0a73c0f58b0a04",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\lstm_0.npz",
+      "expected": "08e95025201d0b9ca485aa97dacde804c67abd105b12973bb7158a6e48706a5b",
+      "actual": "08e95025201d0b9ca485aa97dacde804c67abd105b12973bb7158a6e48706a5b",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\metrics.csv",
+      "expected": "ace04933b7235413ec929ab90b578487b90da503160d00fba4d229c52dc2ee22",
+      "actual": "ace04933b7235413ec929ab90b578487b90da503160d00fba4d229c52dc2ee22",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\random_forest_0.json",
+      "expected": "1ef6933a9d610e39bb236c74883b858116752cd659051d126d93626a86fab304",
+      "actual": "1ef6933a9d610e39bb236c74883b858116752cd659051d126d93626a86fab304",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\random_forest_0.npz",
+      "expected": "3eefb38b70696be03961a756f232687b13f9a094803d0e59c1e8634a02b1527f",
+      "actual": "3eefb38b70696be03961a756f232687b13f9a094803d0e59c1e8634a02b1527f",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\transformer_0.json",
+      "expected": "e65731c711913f9cd47dc1b3cd304b90374eb1d4c19735b783266e5a8c3576ce",
+      "actual": "e65731c711913f9cd47dc1b3cd304b90374eb1d4c19735b783266e5a8c3576ce",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\transformer_0.npz",
+      "expected": "88b88e6b72c1c7e542dfed0b06945917aa050b811daa54d7adc1f6a9d860f39b",
+      "actual": "88b88e6b72c1c7e542dfed0b06945917aa050b811daa54d7adc1f6a9d860f39b",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\xgboost_0.json",
+      "expected": "5cd1bd6c91d20afa4c983e2b61ad99f21ee4930bf202f68d97c22b39a92409dd",
+      "actual": "5cd1bd6c91d20afa4c983e2b61ad99f21ee4930bf202f68d97c22b39a92409dd",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-09-30\\xgboost_0.npz",
+      "expected": "da531972f979771b213e842efa22a309bcbc757b4c1acaa9f6a95161f5aac48a",
+      "actual": "da531972f979771b213e842efa22a309bcbc757b4c1acaa9f6a95161f5aac48a",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\extra_trees_0.json",
+      "expected": "e9c58d6514443a1e292cbd1e4a504e7ef200323b2209018f789daacdf0c3e6b7",
+      "actual": "e9c58d6514443a1e292cbd1e4a504e7ef200323b2209018f789daacdf0c3e6b7",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\extra_trees_0.npz",
+      "expected": "1eafe1b81e98cd4f00111e208c6c87132ca4220d16d72f5a87c460e87e2b3a7a",
+      "actual": "1eafe1b81e98cd4f00111e208c6c87132ca4220d16d72f5a87c460e87e2b3a7a",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\lstm_0.json",
+      "expected": "63dc554f48b2f708e50fde65102bb9a1c5c432e75ebac3099856f3666fc2d933",
+      "actual": "63dc554f48b2f708e50fde65102bb9a1c5c432e75ebac3099856f3666fc2d933",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\lstm_0.npz",
+      "expected": "aa2a31efde314d185ddfa1a9dbf59ba20a6e0604722e68ab0a561c98a75e516a",
+      "actual": "aa2a31efde314d185ddfa1a9dbf59ba20a6e0604722e68ab0a561c98a75e516a",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\metrics.csv",
+      "expected": "b6929dea84cba4aa58105fd7eaa3541a84022f733232dfb2440029a8f98fecb4",
+      "actual": "b6929dea84cba4aa58105fd7eaa3541a84022f733232dfb2440029a8f98fecb4",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\random_forest_0.json",
+      "expected": "3d0c53acc940bffdabca86cfe5c2f14fa9b973f111a6a0a571304f4961b82087",
+      "actual": "3d0c53acc940bffdabca86cfe5c2f14fa9b973f111a6a0a571304f4961b82087",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\random_forest_0.npz",
+      "expected": "3718f92cac523b8f77a4112d56c71586eaf5be4d291e2172dea37c887801b30c",
+      "actual": "3718f92cac523b8f77a4112d56c71586eaf5be4d291e2172dea37c887801b30c",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\transformer_0.json",
+      "expected": "8c4c2c4ff2e515b62152343affed6b56656f6152d006fcab4991a44e70bcd2dc",
+      "actual": "8c4c2c4ff2e515b62152343affed6b56656f6152d006fcab4991a44e70bcd2dc",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\transformer_0.npz",
+      "expected": "bb643b18b324d6e8301d1098fa313b065c6d167a7c5947994a0588aa6fe729fe",
+      "actual": "bb643b18b324d6e8301d1098fa313b065c6d167a7c5947994a0588aa6fe729fe",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\xgboost_0.json",
+      "expected": "9fa0e596d4aa72646b1bd2258108a39d223a59b28a6a5d70289f4a7ef8b2b221",
+      "actual": "9fa0e596d4aa72646b1bd2258108a39d223a59b28a6a5d70289f4a7ef8b2b221",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2023-12-31\\xgboost_0.npz",
+      "expected": "c5dff6b6caec71f840f2b598176fd0737e1f3d1953c3d63d49ed252da13a3841",
+      "actual": "c5dff6b6caec71f840f2b598176fd0737e1f3d1953c3d63d49ed252da13a3841",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\extra_trees_0.json",
+      "expected": "ee77a0c3af441569610adbdf51a4c26ce9fd0e4fbb38e332ce5a9fd146e6f3f1",
+      "actual": "ee77a0c3af441569610adbdf51a4c26ce9fd0e4fbb38e332ce5a9fd146e6f3f1",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\extra_trees_0.npz",
+      "expected": "800787ac037ae5e1ed9ec36e678c6111025cea75c26dd164549d079828954b56",
+      "actual": "800787ac037ae5e1ed9ec36e678c6111025cea75c26dd164549d079828954b56",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\lstm_0.json",
+      "expected": "82109242fce6e39ad50af27c6f692cba96928c2d9df1f399717b5b64b822fab5",
+      "actual": "82109242fce6e39ad50af27c6f692cba96928c2d9df1f399717b5b64b822fab5",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\lstm_0.npz",
+      "expected": "0312f6d09277e069f57cdc09938d830fcaf2cf362c6bf03b25f0b4d4e8ff8541",
+      "actual": "0312f6d09277e069f57cdc09938d830fcaf2cf362c6bf03b25f0b4d4e8ff8541",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\metrics.csv",
+      "expected": "206b87620f1d46dfaefebeff645187a7292bf6f37f8bd2cbd263064844caab75",
+      "actual": "206b87620f1d46dfaefebeff645187a7292bf6f37f8bd2cbd263064844caab75",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\random_forest_0.json",
+      "expected": "21123983d18c4c004758523cb57feab396746922e38c92d1f28eaf4ea79008a9",
+      "actual": "21123983d18c4c004758523cb57feab396746922e38c92d1f28eaf4ea79008a9",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\random_forest_0.npz",
+      "expected": "cdd81b5665cf2e5e7e4ac4eb0e99d60d0ffeeeeaf6dfa2494dbea7ede5122af5",
+      "actual": "cdd81b5665cf2e5e7e4ac4eb0e99d60d0ffeeeeaf6dfa2494dbea7ede5122af5",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\transformer_0.json",
+      "expected": "a869b55e7bb088d78169a471d738a7b85559ce466b3695e27d9acb1cfe924d6b",
+      "actual": "a869b55e7bb088d78169a471d738a7b85559ce466b3695e27d9acb1cfe924d6b",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\transformer_0.npz",
+      "expected": "fa0d004674bead32160d9e3c35dc40e56d744320db53b6f1710496bed1c1cdd6",
+      "actual": "fa0d004674bead32160d9e3c35dc40e56d744320db53b6f1710496bed1c1cdd6",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\xgboost_0.json",
+      "expected": "56a1cc631932d3b07356bf86b316c8b1bd059148707af4faf77829099e4bc1ad",
+      "actual": "56a1cc631932d3b07356bf86b316c8b1bd059148707af4faf77829099e4bc1ad",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\2024-03-31\\xgboost_0.npz",
+      "expected": "5ed906c5d30bd4565c72ea0691705970d8312e7637e070884d95c7b3d12265c2",
+      "actual": "5ed906c5d30bd4565c72ea0691705970d8312e7637e070884d95c7b3d12265c2",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\results\\validation\\metrics.csv",
+      "expected": "8254e5019d594e53aafb5cf66a0defc7492a0c78c4b82195309e758842d7ee77",
+      "actual": "8254e5019d594e53aafb5cf66a0defc7492a0c78c4b82195309e758842d7ee77",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\runner.py",
+      "expected": "4442f3af15d532cab1f067aae4a949fb03334fc1d4e93feaba902088ae9f0285",
+      "actual": "4442f3af15d532cab1f067aae4a949fb03334fc1d4e93feaba902088ae9f0285",
+      "match": true
+    },
+    {
+      "path": "LUMEN_AI_Forecasting\\verify_deployment.py",
+      "expected": "853b65b7325605954b947a2d7d633ae474bf0b66322de2d7a814b1ad0e668a7f",
+      "actual": "853b65b7325605954b947a2d7d633ae474bf0b66322de2d7a814b1ad0e668a7f",
+      "match": true
+    },
+    {
+      "path": "quality_policy_v3\\quality_registry.npz",
+      "expected": "af2798c2cc707403c2d983010213dc295356eb540c50fe394964fe040d31761f",
+      "actual": "af2798c2cc707403c2d983010213dc295356eb540c50fe394964fe040d31761f",
+      "match": true
+    },
+    {
+      "path": "reserved_fy2025_v1\\observations.npz",
+      "expected": "0bcceb8444d1f11be00b736c4f55e0b6fefb3e3c0265648379a012c7d447204c",
+      "actual": "0bcceb8444d1f11be00b736c4f55e0b6fefb3e3c0265648379a012c7d447204c",
+      "match": true
+    },
+    {
+      "path": "runs\\final_test_v1\\coverage.csv",
+      "expected": "cb5625cd54235d2f353492be5eeec7b83ac5f9924395abb355af5ff56447d5f3",
+      "actual": "cb5625cd54235d2f353492be5eeec7b83ac5f9924395abb355af5ff56447d5f3",
+      "match": true
+    },
+    {
+      "path": "runs\\final_test_v1\\curves_h4.npz",
+      "expected": "11738f1357f0436f9050ddece2722196240ed9cb40342e5f269a30638463b0e1",
+      "actual": "11738f1357f0436f9050ddece2722196240ed9cb40342e5f269a30638463b0e1",
+      "match": true
+    },
+    {
+      "path": "runs\\final_test_v1\\curves_h672.npz",
+      "expected": "1e17241c249f75da1be90cfb06cffc07a8b069cc1aafae81dcd565e9c1595288",
+      "actual": "1e17241c249f75da1be90cfb06cffc07a8b069cc1aafae81dcd565e9c1595288",
+      "match": true
+    },
+    {
+      "path": "runs\\final_test_v1\\curves_h96.npz",
+      "expected": "c40c37e1078b93e02db4fb820b896359a1ae4e62d75831aa743a1cf4c9e76616",
+      "actual": "c40c37e1078b93e02db4fb820b896359a1ae4e62d75831aa743a1cf4c9e76616",
+      "match": true
+    },
+    {
+      "path": "runs\\final_test_v1\\manifest.json",
+      "expected": "ea28d92f50087cb08507183ca8ddd9d89fb636f1bb66f4ea04f59f644a2fd78c",
+      "actual": "ea28d92f50087cb08507183ca8ddd9d89fb636f1bb66f4ea04f59f644a2fd78c",
+      "match": true
+    },
+    {
+      "path": "runs\\final_test_v1\\monthly_metrics.csv",
+      "expected": "321c4e3f163d25416c50effc9560f54b4b4c9db4170ecf1101bafec3893326ab",
+      "actual": "321c4e3f163d25416c50effc9560f54b4b4c9db4170ecf1101bafec3893326ab",
+      "match": true
+    },
+    {
+      "path": "runs\\final_test_v1\\specification.json",
+      "expected": "3ed3b4ab82d916a08d97535323b60ae9d8caf19580256372eb56dd7fc207f90f",
+      "actual": "3ed3b4ab82d916a08d97535323b60ae9d8caf19580256372eb56dd7fc207f90f",
+      "match": true
+    },
+    {
+      "path": "runs\\final_test_v1\\station_metrics.csv",
+      "expected": "d731a471d437de1067b63b906bfb2192d24877694e1acf32052b765561102e53",
+      "actual": "d731a471d437de1067b63b906bfb2192d24877694e1acf32052b765561102e53",
+      "match": true
+    },
+    {
+      "path": "runs\\final_test_v1\\summary.csv",
+      "expected": "b5345d5f50d06c360fd4ff76b450091a1c3e388f984a837b90357cb2c97454bb",
+      "actual": "b5345d5f50d06c360fd4ff76b450091a1c3e388f984a837b90357cb2c97454bb",
+      "match": true
+    },
+    {
+      "path": "source_reference\\Ausgrid_FY2020_original.zip",
+      "expected": "974bf919c0ca62150974f10725eef7eae0794b0c1b97104d8de8b6e1b2346864",
+      "actual": "974bf919c0ca62150974f10725eef7eae0794b0c1b97104d8de8b6e1b2346864",
+      "match": true
+    },
+    {
+      "path": "source_reference\\Ausgrid_FY2021_original.zip",
+      "expected": "3575ecc55877600b4cd3b08ccecdbe233987e30bcd4d26a58aa3434716659287",
+      "actual": "3575ecc55877600b4cd3b08ccecdbe233987e30bcd4d26a58aa3434716659287",
+      "match": true
+    },
+    {
+      "path": "source_reference\\Ausgrid_FY2022_original.zip",
+      "expected": "7ba3d2ed54fe711bfdf5795ed028b511f3a9922f6685790951a992b8c290e249",
+      "actual": "7ba3d2ed54fe711bfdf5795ed028b511f3a9922f6685790951a992b8c290e249",
+      "match": true
+    },
+    {
+      "path": "source_reference\\Ausgrid_FY2023_original.zip",
+      "expected": "21e8ecd13cea198448c134a21c460e7ac619f0852748f84f4bdabf40f3de231e",
+      "actual": "21e8ecd13cea198448c134a21c460e7ac619f0852748f84f4bdabf40f3de231e",
+      "match": true
+    },
+    {
+      "path": "source_reference\\Ausgrid_FY2024_original.zip",
+      "expected": "30be21ff0222b7398e225964b713f7827ca0f1f5c39f348f476b7540335cb045",
+      "actual": "30be21ff0222b7398e225964b713f7827ca0f1f5c39f348f476b7540335cb045",
+      "match": true
+    },
+    {
+      "path": "source_reference\\Ausgrid_FY2025_original.zip",
+      "expected": "47a1a3168bd5bf4ff7e064fd2d8fe9764142b8ced55af548f3c091f8430c8440",
+      "actual": "47a1a3168bd5bf4ff7e064fd2d8fe9764142b8ced55af548f3c091f8430c8440",
+      "match": true
+    }
+  ]
+}

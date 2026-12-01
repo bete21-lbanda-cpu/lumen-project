@@ -1,0 +1,11 @@
+{
+  "start": "2024-04-23 23:45:00",
+  "end": "2024-05-30 06:00:00",
+  "issues": [
+    "2024-04-30 23:45:00",
+    "2024-05-30 06:00:00"
+  ],
+  "input_rows": 3482,
+  "unit": "MW",
+  "description": "Exact accepted development tail and original rolling FY2025 observations through the later saved issue. Reference arrays contain two saved issues per family, 672 leads and all 31 stations. No synthetic demand."
+}

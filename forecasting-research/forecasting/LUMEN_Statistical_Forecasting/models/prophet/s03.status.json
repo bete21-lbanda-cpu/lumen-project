@@ -1,0 +1,36 @@
+{
+  "stage": "final",
+  "family": "prophet",
+  "candidate": 0,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Campsie 33_11kV",
+  "station_index": 3,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "SciPy additive Prophet MAP",
+      "iterations": 287,
+      "budget": 500,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ],
+  "fitting_seconds": 0.8941745000192896,
+  "fit_process_cpu_seconds": 0.78125,
+  "single_issue_inference_seconds": 0.1724392999894917,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 25074,
+  "artifact": "models\\prophet\\s03.json",
+  "artifact_sha256": "c4646111128d2d45732dd0aea5d029a578a7d64b58e507ab52039175cc61ef0e",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 166488,
+  "span_steps": 175391,
+  "fit_tuples": null,
+  "config": {
+    "changepoint_prior_scale": 0.03,
+    "seasonality_prior_scale": 4.0
+  }
+}

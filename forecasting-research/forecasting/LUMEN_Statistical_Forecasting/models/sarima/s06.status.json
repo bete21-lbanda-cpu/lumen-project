@@ -1,0 +1,33 @@
+{
+  "stage": "final",
+  "family": "sarima",
+  "candidate": 1,
+  "origin": "2024-04-30 23:45:00",
+  "station": "Clovelly 132_11kV",
+  "station_index": 6,
+  "status": "ok",
+  "converged": true,
+  "attempts": [
+    {
+      "method": "Statsmodels OLS bounded seasonal AR",
+      "success": true
+    }
+  ],
+  "fitting_seconds": 0.08021810001810081,
+  "fit_process_cpu_seconds": 0.078125,
+  "single_issue_inference_seconds": 0.034569699986604974,
+  "peak_process_rss_mb": 500.36328125,
+  "model_bytes": 17617,
+  "artifact": "models\\sarima\\s06.json",
+  "artifact_sha256": "ef36ec056a6b11557c6637901343f53dd97ceb69e6c6e03e9526521367c8e2b4",
+  "reload_max_abs_mw": 0.0,
+  "training_start": "2019-05-01 00:15:00",
+  "training_end": "2024-04-30 23:45:00",
+  "observed": 164728,
+  "span_steps": 175391,
+  "fit_tuples": 162533,
+  "config": {
+    "p": 0,
+    "season": 96
+  }
+}
