@@ -1,0 +1,1377 @@
+/* =========================================================
+   FORECASTS PAGE
+========================================================= */
+
+.forecasts-page {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+
+    margin: 0;
+    padding: 0;
+
+    background: #f5f7fa;
+
+    color: #172033;
+
+    font-family:
+        Inter,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    overflow-x: hidden;
+
+    box-sizing: border-box;
+}
+
+.forecasts-page *,
+.forecasts-page *::before,
+.forecasts-page *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.forecasts-sidebar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 228px;
+    height: 100vh;
+
+    padding: 25px 14px 18px;
+
+    background: #0b1b31;
+
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+
+    flex-shrink: 0;
+
+    z-index: 100;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   LUMEN LOGO
+========================================================= */
+
+.forecasts-sidebar-brand {
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 25px;
+}
+
+.forecasts-logo {
+    width: 135px;
+    height: 50px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================================================
+   DASHBOARD BUTTON
+========================================================= */
+
+.forecasts-sidebar-dashboard {
+    width: 100%;
+    height: 42px;
+
+    margin: 0;
+    padding: 0 13px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #293c57;
+
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 3px 0 0 #c69a45;
+
+    transition:
+        background 0.15s ease;
+}
+
+.forecasts-sidebar-dashboard:hover {
+    background: #344c6d;
+}
+
+.forecasts-sidebar-dashboard svg {
+    width: 18px;
+    height: 18px;
+
+    flex: 0 0 18px;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.8;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* =========================================================
+   NAVIGATION GROUPS
+========================================================= */
+
+.forecasts-nav-group {
+    width: 100%;
+
+    margin-top: 19px;
+}
+
+.forecasts-nav-heading {
+    margin: 0 0 8px;
+
+    padding: 0 13px;
+
+    color: #8390a5;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.12em;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================================
+   NAVIGATION ITEMS
+========================================================= */
+
+.forecasts-nav-item {
+    width: 100%;
+    height: 42px;
+
+    margin: 0 0 3px;
+    padding: 0 13px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: #c5cedc;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    font-family: inherit;
+
+    font-size: 12px;
+
+    font-weight: 400;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s ease,
+        color 0.15s ease;
+}
+
+.forecasts-nav-item:hover {
+    background: rgba(255, 255, 255, 0.07);
+
+    color: #ffffff;
+}
+
+.forecasts-nav-item.active {
+    background: #293c57;
+
+    color: #ffffff;
+
+    box-shadow:
+        inset 3px 0 0 #c69a45;
+}
+
+.forecasts-nav-item svg {
+    width: 18px;
+    height: 18px;
+
+    flex: 0 0 18px;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.7;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.forecasts-nav-item span {
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   SIDEBAR BOTTOM
+========================================================= */
+
+.forecasts-sidebar-bottom {
+    width: 100%;
+
+    margin-top: auto;
+
+    padding-top: 15px;
+
+    border-top:
+        1px solid
+        rgba(255, 255, 255, 0.09);
+}
+
+
+/* =========================================================
+   SYSTEM STATUS
+========================================================= */
+
+.forecasts-system-status {
+    width: 100%;
+
+    min-height: 45px;
+
+    padding: 10px 13px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.forecasts-system-status > span {
+    width: 8px;
+    height: 8px;
+
+    flex: 0 0 8px;
+
+    border-radius: 50%;
+
+    background: #45b985;
+
+    box-shadow:
+        0 0 0 4px
+        rgba(69, 185, 133, 0.10);
+}
+
+.forecasts-system-status > div {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+.forecasts-system-status strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+.forecasts-system-status small {
+    display: block;
+
+    color: #8591a4;
+
+    font-size: 9px;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.forecasts-main {
+    width: calc(100% - 228px);
+
+    min-height: 100vh;
+
+    margin-left: 228px;
+
+    padding: 34px 40px 26px;
+
+    background: #f5f7fa;
+
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.forecasts-page-heading {
+    width: 100%;
+
+    margin: 0 0 24px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+.forecasts-page-heading > div:first-child {
+    min-width: 0;
+}
+
+.forecasts-page-heading > div:first-child > span {
+    display: block;
+
+    color: #138b91;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.14em;
+
+    line-height: 1.2;
+}
+
+.forecasts-page-heading h1 {
+    margin: 7px 0 6px;
+
+    color: #10233f;
+
+    font-size: 32px;
+
+    line-height: 1.1;
+
+    letter-spacing: -0.035em;
+
+    font-weight: 700;
+}
+
+.forecasts-page-heading p {
+    margin: 0;
+
+    color: #6f7b8d;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   SYSTEM OPERATIONAL PILL
+========================================================= */
+
+.forecasts-online {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 15px;
+
+    border-radius: 22px;
+
+    background: #edf8f3;
+
+    color: #197752;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    flex-shrink: 0;
+}
+
+.forecasts-online span {
+    width: 8px;
+    height: 8px;
+
+    display: block;
+
+    border-radius: 50%;
+
+    background: #24966a;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+========================================================= */
+
+.forecasts-summary-grid {
+    width: 100%;
+
+    margin: 0 0 20px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.forecasts-summary-card {
+    min-width: 0;
+
+    min-height: 180px;
+
+    padding: 20px 22px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #e4e9ef;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 2px 8px
+        rgba(16, 35, 63, 0.025);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+}
+
+.forecasts-card-top {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+}
+
+.forecasts-card-top span {
+    color: #6f7b8d;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+.forecasts-card-top b {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background: #f1f4f8;
+
+    color: #10233f;
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+.forecasts-big-number {
+    margin-top: 22px;
+
+    color: #10233f;
+
+    font-size: 34px;
+
+    line-height: 1;
+
+    font-weight: 700;
+
+    letter-spacing: -0.04em;
+}
+
+.forecasts-big-number small {
+    margin-left: 5px;
+
+    color: #6f7b8d;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    letter-spacing: 0;
+}
+
+.forecasts-summary-card > p {
+    margin: 12px 0 0;
+
+    color: #6f7b8d;
+
+    font-size: 11px;
+
+    line-height: 1.4;
+}
+
+.forecasts-card-detail {
+    margin-top: 10px;
+
+    color: #929baa;
+
+    font-size: 9px;
+
+    line-height: 1.4;
+}
+
+.forecasts-model-name {
+    margin-top: 22px;
+
+    color: #10233f;
+
+    font-size: 22px;
+
+    line-height: 1.1;
+
+    font-weight: 700;
+
+    letter-spacing: -0.02em;
+
+    word-break: break-word;
+}
+
+
+/* =========================================================
+   CHART CARD
+========================================================= */
+
+.forecasts-chart-card {
+    width: 100%;
+
+    margin: 0 0 20px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #e4e9ef;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 2px 8px
+        rgba(16, 35, 63, 0.025);
+
+    overflow: hidden;
+}
+
+.forecasts-section-header {
+    width: 100%;
+
+    min-height: 72px;
+
+    padding: 18px 22px 14px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border-bottom:
+        1px solid #eef1f4;
+}
+
+.forecasts-section-header h2 {
+    margin: 0;
+
+    color: #10233f;
+
+    font-size: 17px;
+
+    line-height: 1.2;
+
+    letter-spacing: -0.02em;
+}
+
+.forecasts-section-header p {
+    margin: 5px 0 0;
+
+    color: #6f7b8d;
+
+    font-size: 11px;
+
+    line-height: 1.4;
+}
+
+.forecasts-legend {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    padding-top: 3px;
+
+    color: #6f7b8d;
+
+    font-size: 9px;
+
+    white-space: nowrap;
+}
+
+.forecasts-legend span {
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+}
+
+.forecasts-legend i {
+    width: 20px;
+    height: 2px;
+
+    display: inline-block;
+
+    border-radius: 2px;
+}
+
+.forecasts-legend .actual {
+    background: #10233f;
+}
+
+.forecasts-legend .forecast {
+    background: #c69a45;
+}
+
+
+/* =========================================================
+   CHART
+========================================================= */
+
+.forecasts-chart-area {
+    width: 100%;
+
+    padding: 12px 16px 18px;
+
+    overflow-x: auto;
+}
+
+.forecasts-chart {
+    width: 100%;
+
+    min-width: 650px;
+
+    height: 300px;
+
+    display: block;
+}
+
+.forecasts-grid-line {
+    stroke: #e8edf2;
+
+    stroke-width: 1;
+}
+
+.forecasts-axis-label {
+    fill: #8d98a8;
+
+    font-size: 9px;
+}
+
+.forecasts-time-label {
+    fill: #8d98a8;
+
+    font-size: 9px;
+}
+
+.forecasts-line {
+    fill: none;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+}
+
+.forecasts-line.actual-line {
+    stroke: #10233f;
+
+    stroke-width: 2.5;
+}
+
+.forecasts-line.forecast-line {
+    stroke: #c69a45;
+
+    stroke-width: 2.5;
+
+    stroke-dasharray: 6 4;
+}
+
+.forecast-point {
+    fill: #c69a45;
+}
+
+.actual-point {
+    fill: #ffffff;
+
+    stroke: #10233f;
+
+    stroke-width: 2;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.forecasts-empty {
+    min-height: 180px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #7d8999;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   ACCURACY
+========================================================= */
+
+.forecasts-accuracy-section {
+    width: 100%;
+
+    margin: 0 0 20px;
+}
+
+.forecasts-section-title {
+    margin: 0 0 12px;
+}
+
+.forecasts-section-title > span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #138b91;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.12em;
+}
+
+.forecasts-section-title h2 {
+    margin: 0;
+
+    color: #10233f;
+
+    font-size: 17px;
+
+    line-height: 1.2;
+
+    letter-spacing: -0.02em;
+}
+
+.forecasts-metrics-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.forecasts-metric {
+    min-height: 105px;
+
+    padding: 18px 20px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #e4e9ef;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 2px 8px
+        rgba(16, 35, 63, 0.025);
+}
+
+.forecasts-metric > span {
+    display: block;
+
+    color: #6f7b8d;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.06em;
+}
+
+.forecasts-metric strong {
+    display: block;
+
+    margin-top: 11px;
+
+    color: #10233f;
+
+    font-size: 25px;
+
+    line-height: 1;
+
+    font-weight: 700;
+}
+
+.forecasts-metric strong small {
+    margin-left: 4px;
+
+    color: #6f7b8d;
+
+    font-size: 10px;
+
+    font-weight: 500;
+}
+
+.forecasts-metric p {
+    margin: 7px 0 0;
+
+    color: #929baa;
+
+    font-size: 9px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   HISTORY
+========================================================= */
+
+.forecasts-history-card {
+    width: 100%;
+
+    margin: 0 0 18px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #e4e9ef;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 2px 8px
+        rgba(16, 35, 63, 0.025);
+
+    overflow: hidden;
+}
+
+.forecasts-history-card
+.forecasts-section-header {
+    border-bottom:
+        1px solid #eef1f4;
+}
+
+.forecasts-history-count {
+    display: flex;
+
+    align-items: baseline;
+
+    gap: 5px;
+
+    white-space: nowrap;
+}
+
+.forecasts-history-count strong {
+    color: #10233f;
+
+    font-size: 19px;
+
+    font-weight: 700;
+}
+
+.forecasts-history-count span {
+    color: #929baa;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.forecasts-table-wrap {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+.forecasts-table-wrap table {
+    width: 100%;
+
+    min-width: 760px;
+
+    border-collapse: collapse;
+}
+
+.forecasts-table-wrap thead {
+    background: #f8f9fb;
+}
+
+.forecasts-table-wrap th {
+    padding: 11px 15px;
+
+    border-bottom:
+        1px solid #e8edf2;
+
+    color: #7b8696;
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+    text-align: left;
+
+    white-space: nowrap;
+}
+
+.forecasts-table-wrap td {
+    padding: 12px 15px;
+
+    border-bottom:
+        1px solid #eef1f4;
+
+    color: #596678;
+
+    font-size: 10px;
+
+    white-space: nowrap;
+}
+
+.forecasts-table-wrap tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.forecasts-table-wrap tbody tr:hover {
+    background: #fafbfd;
+}
+
+.forecast-table-number {
+    color: #10233f !important;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.forecasts-error {
+    min-height: 160px;
+
+    padding: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #a34e4e;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   EVALUATION NOTE
+========================================================= */
+
+.forecasts-note {
+    width: 100%;
+
+    margin: 0 0 20px;
+
+    padding: 14px 18px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 11px;
+
+    background: #ffffff;
+
+    border:
+        1px solid #e4e9ef;
+
+    border-radius: 10px;
+
+    color: #6f7b8d;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+}
+
+.forecasts-note-icon {
+    width: 20px;
+    height: 20px;
+
+    flex: 0 0 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #f1f4f8;
+
+    color: #657890;
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+.forecasts-note strong {
+    color: #10233f;
+
+    font-weight: 700;
+}
+
+.forecasts-note p {
+    margin: 4px 0 0;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .forecasts-main {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+    .forecasts-metrics-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .forecasts-sidebar {
+        width: 200px;
+    }
+
+    .forecasts-main {
+        width: calc(100% - 200px);
+
+        margin-left: 200px;
+    }
+
+    .forecasts-summary-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .forecasts-sidebar {
+        position: relative;
+
+        width: 100%;
+
+        height: auto;
+
+        min-height: auto;
+    }
+
+    .forecasts-page {
+        display: block;
+    }
+
+    .forecasts-main {
+        width: 100%;
+
+        margin-left: 0;
+
+        padding: 25px 16px;
+    }
+
+    .forecasts-page-heading {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .forecasts-summary-grid,
+    .forecasts-metrics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .forecasts-section-header {
+        flex-direction: column;
+    }
+
+}
+
+/* =========================================================
+   LUMEN SIDEBAR — MATCH FORECAST INPUTS AND DATABASE
+   ========================================================= */
+
+.forecasts-sidebar {
+    width: 228px;
+    padding: 25px 14px;
+    box-sizing: border-box;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.forecasts-sidebar::-webkit-scrollbar {
+    display: none;
+    width: 0;
+}
+
+.forecasts-sidebar-brand {
+    height: 58px;
+    min-height: 58px;
+    margin-bottom: 25px;
+}
+
+.forecasts-logo {
+    width: 135px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Navigation section spacing */
+
+.forecasts-nav-group {
+    width: 100%;
+    margin-top: 19px;
+}
+
+.forecasts-nav-heading {
+    margin: 0 0 8px;
+    padding: 8px 12px 5px;
+
+    color: #718198;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+/* All navigation items share the same base style */
+
+.forecasts-sidebar .forecasts-nav-item {
+    width: 100%;
+    min-height: 42px;
+    height: 42px;
+
+    margin: 0 0 3px;
+    padding: 0 12px;
+
+    border: none;
+    border-radius: 7px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: transparent;
+    color: #aeb9c9;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: left;
+
+    cursor: pointer;
+    transition: background 0.18s ease, color 0.18s ease;
+}
+
+.forecasts-sidebar .forecasts-nav-item:hover {
+    background: rgba(255, 255, 255, 0.055);
+    color: #ffffff;
+}
+
+/* Only Forecasts is active on this page */
+
+.forecasts-sidebar .forecasts-nav-item.active {
+    background: #293c57;
+    color: #ffffff;
+    box-shadow: inset 3px 0 0 #c69a45;
+}
+
+/* Standardise icon size and line style */
+
+.forecasts-sidebar .forecasts-nav-item svg {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.forecasts-sidebar .forecasts-nav-item span {
+    white-space: nowrap;
+}
+
+/* Match the system-status panel used on Forecast Inputs */
+
+.forecasts-sidebar-bottom {
+    width: 100%;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.forecasts-system-status {
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.forecasts-sidebar-bottom .forecasts-nav-item {
+    margin-top: 2px;
+}
+
+/* Keyboard focus */
+
+.forecasts-sidebar .forecasts-nav-item:focus-visible {
+    outline: 2px solid #c69a45;
+    outline-offset: 2px;
+}
+
+/* Responsive sidebar */
+
+@media (max-width: 850px) {
+    .forecasts-sidebar {
+        width: 200px;
+    }
+}
+
+@media (max-width: 650px) {
+    .forecasts-sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .forecasts-sidebar-bottom {
+        margin-top: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .forecasts-sidebar *,
+    .forecasts-sidebar *::before,
+    .forecasts-sidebar *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

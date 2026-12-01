@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "source_fingerprint": {
+    "prior": {
+      "frozen": {
+        "new_source_sha256": "a893aac4e23af5f7954ffb197e46eb34b169810e50c003c841a95e4a4575bda0",
+        "frozen_source_sha256": "9f3ea86c6105ddfbe7c6b6ff12763c566eaebb6d1a191b9e4201e1239b4da837",
+        "source_cache_sha256": "2808ed0468f933f39758d170ceb56e0cfcb1ca2b9053c6271865b123615adb52",
+        "registry_sha256": "af2798c2cc707403c2d983010213dc295356eb540c50fe394964fe040d31761f"
+      },
+      "peak_code_sha256": "a02d963c48bf90db3cdb5bf70f1ee85ad7e1408c8b87eb28fb75d9a8597ee2e4"
+    },
+    "refit_code_sha256": "0930f89d9e5804a7246c634a15b5a25648357ea4773cf47785e728e29adb0a75"
+  },
+  "trained_before_exclusive": "2024-05-01",
+  "final_test_scored": false,
+  "station_names": [
+    "Auburn 33_11kV",
+    "Bankstown 132_11kV",
+    "Blakehurst 33_11kV",
+    "Campsie 33_11kV",
+    "Castle Cove 132_11kV",
+    "City South 132_11kV",
+    "Clovelly 132_11kV",
+    "Cronulla 132_11kV",
+    "Crows Nest 132_11kV",
+    "Dalley St 132_11kV",
+    "Dee Why West 33_11kV",
+    "Gore Hill 33_11kV",
+    "Hornsby 132_11kV",
+    "Killarney 33_11kV",
+    "Maroubra 132_11kV",
+    "Mascot 33_11kV",
+    "Meadowbank 132_11kV",
+    "Menai 132_11kV",
+    "Miranda 33_11kV",
+    "Mortdale 33_11kV",
+    "Mosman 132_11kV",
+    "Narrabeen 33_11kV",
+    "North Sydney 132_11kV",
+    "Paddington 33_11kV",
+    "Pennant Hills 132_11kV",
+    "Potts Hill 132_11kV",
+    "Pymble 33_11kV",
+    "Revesby 132_11kV",
+    "Rose Bay 132_11kV",
+    "Strathfield South 132_11kV",
+    "Waverley 132_11kV"
+  ],
+  "station_count": 31,
+  "development_first_timestamp": "2019-05-01 00:15:00",
+  "development_last_timestamp": "2024-04-30 23:45:00",
+  "ETS_config": {
+    "period": 672,
+    "damped": true
+  },
+  "training_rows_per_tree_horizon": 19995,
+  "model_files": [
+    {
+      "path": "models/ETS_next_hour.json",
+      "bytes": 17577,
+      "sha256": "9f8e62f9c3319dbc54e3d14d804af58fb230e82c00d256a6a9a61b24734d4dd7"
+    },
+    {
+      "path": "models/ExtraTrees_next_day_peak_emphasis.joblib",
+      "bytes": 29965693,
+      "sha256": "aa8e4eb3a97a41b83afa7c5bf87205f10d87763b5e25e69edf6b22ded5fae510"
+    },
+    {
+      "path": "models/ExtraTrees_next_day_primary.joblib",
+      "bytes": 22616069,
+      "sha256": "1f4e2a1a82f2ded3df19830a8eed2c29f092d5a5d756da303b1a707044445eb1"
+    },
+    {
+      "path": "models/ExtraTrees_next_week_peak_emphasis.joblib",
+      "bytes": 29071669,
+      "sha256": "301f446cd3954d7d3873649ccdf47f2bdcb715070dd53fb4a6fed779ff302173"
+    },
+    {
+      "path": "models/ExtraTrees_next_week_primary.joblib",
+      "bytes": 22018306,
+      "sha256": "d7dbc2568880a8e9300350c8744cb33cefdce60c96de6c8644ed6a13a2665f10"
+    }
+  ],
+  "fitted_model_roles": 5,
+  "demonstration_issue_timestamp": "2024-04-30 23:45:00",
+  "demonstration_eligible_stations": 31,
+  "demonstration_accuracy_scored": false
+}

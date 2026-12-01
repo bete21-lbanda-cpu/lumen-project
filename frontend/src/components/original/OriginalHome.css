@@ -1,0 +1,2 @@
+.od-shell .od-home-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.od-shell .od-home-actions button{padding:.55rem .75rem;color:#cbd5e1;background:transparent;border:1px solid var(--od-border);border-radius:7px;font-size:.72rem;font-weight:600}

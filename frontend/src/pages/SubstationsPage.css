@@ -1,0 +1,1512 @@
+/* =========================================================
+   SUBSTATIONS PAGE — FULL SCREEN OVERRIDE
+========================================================= */
+
+
+/* =========================================================
+   TAKE COMPLETE CONTROL OF THE PAGE
+========================================================= */
+
+.substations-page {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 99999;
+
+    width: 100vw;
+
+    height: 100vh;
+
+    margin: 0;
+
+    padding: 0;
+
+    background: #f5f7fa;
+
+    color: #172033;
+
+    font-family:
+        Inter,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    overflow-x: hidden;
+
+    overflow-y: auto;
+}
+
+
+.substations-page,
+.substations-page * {
+
+    box-sizing: border-box;
+}
+
+
+/*
+   Prevent the old global page/header from visually
+   interfering with this page.
+*/
+
+.substations-page button,
+.substations-page input,
+.substations-page table {
+
+    font-family: inherit;
+}
+
+
+/* =========================================================
+   SHELL
+========================================================= */
+
+.substations-shell {
+
+    position: relative;
+
+    z-index: 10;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    padding: 0;
+
+    display: flex;
+
+    align-items: stretch;
+
+    background: #f5f7fa;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.substations-sidebar {
+
+    position: relative;
+
+    z-index: 100;
+
+    width: 228px;
+
+    min-width: 228px;
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    padding: 25px 14px 18px;
+
+    background: #0b1b31;
+
+    color: #ffffff;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-start;
+
+    flex-shrink: 0;
+}
+.substations-sidebar-brand {
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 25px;
+}
+
+
+.substations-logo {
+
+    width: 135px;
+
+    height: 50px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+.substations-navigation {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+.substations-nav-section {
+
+    margin-top: 19px;
+}
+
+
+.substations-nav-label {
+
+    display: block;
+
+    padding:
+        0 13px 8px;
+
+    color: #8390a5;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.12em;
+
+    text-transform: uppercase;
+}
+
+
+.substations-nav-item {
+
+    width: 100%;
+
+    min-height: 42px;
+
+    padding: 0 13px;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: #c5cedc;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    text-align: left;
+
+    transition:
+        background 0.15s ease,
+        color 0.15s ease;
+}
+
+
+.substations-nav-item:hover {
+
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    color: #ffffff;
+}
+
+
+.substations-nav-item.active {
+
+    background: #293c57;
+
+    color: #ffffff;
+
+    box-shadow:
+        inset 3px 0 0 #c69a45;
+}
+
+
+.substations-nav-item svg {
+
+    width: 18px;
+
+    height: 18px;
+
+    flex: 0 0 18px;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.7;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+}
+
+
+/* =========================================================
+   SIDEBAR FOOTER
+========================================================= */
+
+.substations-sidebar-footer {
+
+    padding-top: 15px;
+
+    border-top:
+        1px solid
+        rgba(255, 255, 255, 0.09);
+}
+
+
+.substations-online {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding:
+        10px 12px 14px;
+}
+
+
+.online-dot {
+
+    width: 7px;
+
+    height: 7px;
+
+    flex: 0 0 7px;
+
+    border-radius: 50%;
+
+    background: #45b985;
+
+    box-shadow:
+        0 0 0 4px
+        rgba(69, 185, 133, 0.1);
+}
+
+
+.substations-online div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+
+.substations-online strong {
+
+    color: #ffffff;
+
+    font-size: 11px;
+}
+
+
+.substations-online small {
+
+    color: #8591a4;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+.substations-main {
+
+    position: relative;
+
+    z-index: 100;
+
+    flex: 1;
+
+    min-width: 0;
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    padding:
+        34px 40px 26px;
+
+    background: #f5f7fa;
+
+    overflow: visible;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.substations-page-heading {
+
+    margin:
+        0 0 24px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+
+.substations-eyebrow {
+
+    display: block;
+
+    color: #138b91;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.14em;
+}
+
+
+.substations-page-heading h1 {
+
+    margin:
+        7px 0 6px;
+
+    color: #10233f;
+
+    font-size: 32px;
+
+    line-height: 1.1;
+
+    letter-spacing: -0.035em;
+}
+
+
+.substations-page-heading p {
+
+    margin: 0;
+
+    color: #6f7b8d;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+.substations-system-state {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding:
+        10px 15px;
+
+    border-radius: 22px;
+
+    background: #edf8f3;
+
+    color: #197752;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+.substations-system-state span {
+
+    width: 8px;
+
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #24966a;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+========================================================= */
+
+.substations-summary-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(0, 1fr)
+        );
+
+    gap: 18px;
+
+    margin-bottom: 20px;
+}
+
+
+.substations-summary-card {
+
+    min-height: 112px;
+
+    padding:
+        20px 22px;
+
+    background: #ffffff;
+
+    border:
+        1px solid
+        #e4e9ef;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    box-shadow:
+        0 2px 8px
+        rgba(16, 35, 63, 0.025);
+}
+
+
+.summary-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    flex: 0 0 42px;
+
+    border-radius: 10px;
+
+    background: #f1f4f8;
+
+    color: #10233f;
+
+    display: grid;
+
+    place-items: center;
+}
+
+
+.summary-icon.green {
+
+    background: #edf8f3;
+
+    color: #24966a;
+}
+
+
+.summary-icon.amber {
+
+    background: #fff7e7;
+
+    color: #c78a27;
+}
+
+
+.summary-icon svg {
+
+    width: 19px;
+
+    height: 19px;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.8;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+}
+
+
+.substations-summary-card div:last-child {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+.substations-summary-card span {
+
+    color: #6f7b8d;
+
+    font-size: 11px;
+}
+
+
+.substations-summary-card strong {
+
+    color: #10233f;
+
+    font-size: 28px;
+
+    line-height: 1;
+
+    letter-spacing: -0.04em;
+}
+
+
+.green-number {
+
+    color: #24966a !important;
+}
+
+
+.amber-number {
+
+    color: #c78a27 !important;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.substations-table-card {
+
+    width: 100%;
+
+    background: #ffffff;
+
+    border:
+        1px solid
+        #e4e9ef;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 2px 8px
+        rgba(16, 35, 63, 0.025);
+}
+
+
+.substations-table-header {
+
+    padding:
+        22px 22px 17px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.substations-table-header h2 {
+
+    margin: 0;
+
+    color: #10233f;
+
+    font-size: 17px;
+
+    letter-spacing: -0.02em;
+}
+
+
+.substations-table-header p {
+
+    margin:
+        6px 0 0;
+
+    color: #6f7b8d;
+
+    font-size: 11px;
+}
+
+
+.substations-result-count {
+
+    padding:
+        7px 10px;
+
+    border-radius: 7px;
+
+    background: #f4f6f9;
+
+    color: #667286;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.substations-toolbar {
+
+    padding:
+        0 22px 18px;
+}
+
+
+.substations-search {
+
+    width: 100%;
+
+    max-width: 520px;
+
+    height: 40px;
+
+    padding:
+        0 12px;
+
+    border:
+        1px solid
+        #dfe4eb;
+
+    border-radius: 8px;
+
+    background: #fbfcfd;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+}
+
+
+.substations-search:focus-within {
+
+    border-color: #c69a45;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(198, 154, 69, 0.1);
+
+    background: #ffffff;
+}
+
+
+.substations-search svg {
+
+    width: 17px;
+
+    height: 17px;
+
+    flex: 0 0 17px;
+
+    fill: none;
+
+    stroke: #7e8999;
+
+    stroke-width: 1.7;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+}
+
+
+.substations-search input {
+
+    width: 100%;
+
+    border: 0;
+
+    outline: 0;
+
+    background: transparent;
+
+    color: #172033;
+
+    font-size: 11px;
+}
+
+
+.substations-search input::placeholder {
+
+    color: #9aa4b2;
+}
+
+
+.clear-search {
+
+    border: 0;
+
+    background: transparent;
+
+    color: #8a94a2;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.substations-table-wrapper {
+
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+.substations-table {
+
+    width: 100%;
+
+    min-width: 950px;
+
+    border-collapse: collapse;
+}
+
+
+.substations-table thead {
+
+    background: #f8f9fb;
+}
+
+
+.substations-table th {
+
+    padding:
+        11px 15px;
+
+    border-top:
+        1px solid
+        #eef1f4;
+
+    border-bottom:
+        1px solid
+        #eef1f4;
+
+    color: #7b8696;
+
+    text-align: left;
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+.substations-table td {
+
+    padding:
+        13px 15px;
+
+    border-bottom:
+        1px solid
+        #eef1f4;
+
+    color: #596678;
+
+    font-size: 10px;
+
+    white-space: nowrap;
+}
+
+
+.substations-table tbody tr:hover {
+
+    background: #fafbfd;
+}
+
+
+.substations-table tbody tr:last-child td {
+
+    border-bottom: 0;
+}
+
+
+/* =========================================================
+   SUBSTATION NAME
+========================================================= */
+
+.substation-name {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+}
+
+
+.substation-name > div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.substation-name strong {
+
+    color: #10233f;
+
+    font-size: 10px;
+}
+
+
+.substation-name small {
+
+    color: #929baa;
+
+    font-size: 8px;
+}
+
+
+.row-status-dot {
+
+    width: 7px;
+
+    height: 7px;
+
+    flex: 0 0 7px;
+
+    border-radius: 50%;
+
+    background: #24966a;
+}
+
+
+.row-status-dot.inactive {
+
+    background: #c78a27;
+}
+
+
+/* =========================================================
+   DEMAND
+========================================================= */
+
+.substation-demand {
+
+    color: #10233f;
+
+    font-size: 11px;
+
+    font-weight: 750;
+}
+
+
+.substation-demand small {
+
+    margin-left: 3px;
+
+    color: #6f7b8d;
+
+    font-size: 8px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   FEEDERS
+========================================================= */
+
+.feeder-count {
+
+    display: inline-flex;
+
+    min-width: 25px;
+
+    height: 23px;
+
+    padding:
+        0 7px;
+
+    border-radius: 5px;
+
+    background: #f2f5f8;
+
+    color: #536173;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   SOURCE
+========================================================= */
+
+.source-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding:
+        4px 7px;
+
+    border-radius: 5px;
+
+    font-size: 8px;
+
+    font-weight: 700;
+}
+
+
+.source-badge.scada {
+
+    background: #eef4fb;
+
+    color: #35618d;
+}
+
+
+.source-badge.ocr {
+
+    background: #f6f1e8;
+
+    color: #96703a;
+}
+
+
+/* =========================================================
+   TIME
+========================================================= */
+
+.substation-time {
+
+    color: #788494;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.status-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+
+.status-badge > span {
+
+    width: 6px;
+
+    height: 6px;
+
+    border-radius: 50%;
+}
+
+
+.status-badge.active {
+
+    color: #24966a;
+}
+
+
+.status-badge.active > span {
+
+    background: #24966a;
+}
+
+
+.status-badge.inactive {
+
+    color: #c78a27;
+}
+
+
+.status-badge.inactive > span {
+
+    background: #c78a27;
+}
+
+
+/* =========================================================
+   VIEW BUTTON
+========================================================= */
+
+.view-substation-button {
+
+    min-width: 68px;
+
+    height: 29px;
+
+    padding:
+        0 9px;
+
+    border:
+        1px solid
+        #dce2e9;
+
+    border-radius: 6px;
+
+    background: #ffffff;
+
+    color: #10233f;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+.view-substation-button:hover {
+
+    border-color: #c69a45;
+
+    background: #fbf8f2;
+
+    color: #8c692d;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.substations-message {
+
+    min-height: 180px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    color: #6f7b8d;
+
+    font-size: 11px;
+}
+
+
+.loading-dot {
+
+    width: 7px;
+
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #c69a45;
+
+    animation:
+        substations-pulse
+        1.2s
+        infinite
+        ease-in-out;
+}
+
+
+@keyframes substations-pulse {
+
+    0%,
+    100% {
+        opacity: 0.35;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+
+.substations-error {
+
+    min-height: 180px;
+
+    padding: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #a34e4e;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   FOOTERS
+========================================================= */
+
+.substations-table-footer {
+
+    padding:
+        11px 22px;
+
+    border-top:
+        1px solid
+        #eef1f4;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #929baa;
+
+    font-size: 8px;
+}
+
+
+.substations-footer {
+
+    padding:
+        18px 2px 4px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #929baa;
+
+    font-size: 8px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .substations-sidebar {
+
+        width: 205px;
+
+        min-width: 205px;
+    }
+
+
+    .substations-main {
+
+        padding:
+            28px 25px 24px;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .substations-sidebar {
+
+        width: 70px;
+
+        min-width: 70px;
+
+        padding:
+            25px 9px 18px;
+    }
+
+
+    .substations-nav-item {
+
+        justify-content: center;
+
+        padding: 0;
+    }
+
+
+    .substations-nav-item span,
+    .substations-nav-label,
+    .substations-online div {
+
+        display: none;
+    }
+
+
+    .substations-online {
+
+        justify-content: center;
+
+        padding: 10px 0;
+    }
+
+
+    .substations-summary-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .substations-page-heading {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 560px) {
+
+    .substations-sidebar {
+
+        display: none;
+    }
+
+
+    .substations-main {
+
+        padding:
+            24px 15px;
+    }
+
+
+    .substations-table-header {
+
+        flex-direction: column;
+    }
+
+
+    .substations-search {
+
+        max-width: none;
+    }
+
+
+    .substations-table-footer,
+    .substations-footer {
+
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+}/* =========================================================
+   LUMEN SIDEBAR — STANDARDISED DESIGN
+   Matches Database and Forecast Inputs
+   ========================================================= */
+
+.substations-sidebar {
+    width: 228px;
+    min-width: 228px;
+    height: 100vh;
+    min-height: 100vh;
+
+    padding: 25px 14px 18px;
+
+    background: #0b1b31;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.substations-sidebar::-webkit-scrollbar {
+    display: none;
+    width: 0;
+}
+
+.substations-sidebar-brand {
+    height: 58px;
+    min-height: 58px;
+    margin-bottom: 25px;
+}
+
+.substations-logo {
+    width: 135px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Navigation section spacing */
+
+.substations-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.substations-nav-section {
+    margin-top: 19px;
+}
+
+.substations-nav-label {
+    display: block;
+    padding: 8px 12px 5px;
+
+    color: #718198;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+/* Standard navigation buttons */
+
+.substations-sidebar .substations-nav-item {
+    width: 100%;
+    min-height: 42px;
+    height: 42px;
+
+    margin: 0 0 3px;
+    padding: 0 12px;
+
+    border: none;
+    border-radius: 7px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: transparent;
+    color: #aeb9c9;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background 0.18s ease,
+        color 0.18s ease;
+}
+
+.substations-sidebar .substations-nav-item:hover {
+    background: rgba(255, 255, 255, 0.055);
+    color: #ffffff;
+}
+
+/* Only the current page is highlighted */
+
+.substations-sidebar .substations-nav-item.active {
+    background: #293c57;
+    color: #ffffff;
+    box-shadow: inset 3px 0 0 #c69a45;
+}
+
+/* Consistent line icons */
+
+.substations-sidebar .substations-nav-item svg {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.substations-sidebar .substations-nav-item span {
+    white-space: nowrap;
+}
+
+/* Sidebar footer stays at the bottom */
+
+.substations-sidebar-footer {
+    width: 100%;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.substations-online {
+    min-height: 45px;
+    padding: 11px 12px;
+    gap: 10px;
+}
+
+/* Keyboard accessibility */
+
+.substations-sidebar .substations-nav-item:focus-visible {
+    outline: 2px solid #c69a45;
+    outline-offset: 2px;
+}
+
+/* Preserve the existing compact sidebar on smaller screens */
+
+@media (max-width: 1050px) and (min-width: 801px) {
+    .substations-sidebar {
+        width: 205px;
+        min-width: 205px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .substations-sidebar *,
+    .substations-sidebar *::before,
+    .substations-sidebar *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

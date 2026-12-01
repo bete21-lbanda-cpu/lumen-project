@@ -1,0 +1,30 @@
+.lumen-operational { display:grid; gap:14px; }
+.operational-intro { margin:0; align-items:center; }
+.operational-intro h2,.lumen-operational h3 { margin:0; }
+.lumen-operational h3 { font-size:16px; }
+.lumen-operational small { color:var(--od-muted); font-size:12px; }
+.operational-clock { display:grid; gap:4px; padding:8px 12px; background:#142235; border-radius:8px; }
+.operational-clock time { color:#65d8b0; font-variant-numeric:tabular-nums; }
+.operational-horizons,.operational-bottom { display:grid; gap:14px; }
+.operational-horizons { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.operational-bottom { grid-template-columns:minmax(0,3fr) minmax(0,2fr); }
+.lumen-operational .od-card { padding:16px; background:#142235; }
+.operational-forecast { min-height:200px; display:grid; grid-template-rows:auto auto minmax(16px,auto) 80px auto; gap:3px; align-content:start; }
+.operational-forecast > strong { font-size:25px; font-variant-numeric:tabular-nums; }
+.operational-card-head { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.operational-card-head .lumen-segments { width:172px; }
+.operational-mini { height:80px; min-width:0; }
+.operational-plot { position:relative; height:clamp(280px,37vh,340px); margin:6px 0; }
+.operational-chart-status { position:absolute; inset:0; display:grid; place-content:center; color:var(--od-muted); z-index:1; pointer-events:none; }
+.operational-controls { display:flex; flex-wrap:wrap; align-items:center; gap:8px; background:#1a2c40; border-radius:7px; padding:6px 8px; }
+.operational-controls input[type=range] { flex:1 1 130px; accent-color:#65d8b0; }
+.operational-controls select { padding:5px; border-radius:6px; }
+.operational-bottom li { margin:6px 0; }
+.operational-bottom li small,.operational-investigate { display:block; margin-top:5px; }
+.operational-bell { position:relative; }
+.operational-bell summary { cursor:pointer; list-style:none; padding:8px; }
+.operational-bell-panel { position:absolute; right:0; top:100%; min-width:min(320px,78vw); z-index:100; display:grid; gap:8px; padding:12px; background:#142235; border:1px solid #30445c; border-radius:8px; animation:lumen-enter var(--duration-panel) var(--ease-out); }
+.operational-bell-panel button { text-align:left; color:inherit; background:#1a2c40; padding:8px; border:0; border-radius:6px; }
+.operational-bell-panel small { display:block; color:var(--od-muted); }
+@media(max-width:740px) { .operational-horizons,.operational-bottom { grid-template-columns:1fr; } .operational-intro { align-items:start; } }
+@media(prefers-reduced-motion:reduce) { .operational-bell-panel { animation:none; } }

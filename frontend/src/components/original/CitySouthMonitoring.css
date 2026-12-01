@@ -1,0 +1,29 @@
+.od-city { display: grid; gap: .8rem; min-width: 0; }
+.od-city .od-card { padding: .85rem; }
+.od-city-toolbar { display: grid; gap: .55rem; }
+.od-city-toolbar select { max-width: 100%; color: var(--od-text); background: #111827; padding: .35rem; }
+.od-city-toolbar summary { cursor: pointer; color: var(--od-muted); font-size: .8rem; }
+.od-city-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem .8rem; margin: 0; font-size: .8rem; color: var(--od-muted); }
+.od-city-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .45rem; }
+.od-city-head h3 { font-size: .95rem; margin: 0; }
+.od-city-head button, .od-city td button, .od-city-paging button {
+  color: var(--od-text); background: #182431; border: 1px solid var(--od-border);
+  padding: .25rem .55rem; border-radius: .4rem; cursor: pointer;
+}
+.od-city-paging button:disabled { opacity: .45; cursor: default; }
+.od-city-media > .od-card { display: flex; flex-direction: column; }
+.od-city-media p.od-muted { margin: .35rem 0; }
+.od-city-image { height: clamp(125px, 25vw, 230px); display: grid; place-items: center; overflow: hidden; background: #10161f; border-radius: .5rem; margin-top: auto; }
+.od-city-image figure { width: 100%; height: 100%; min-height: 0; }
+.od-city-image img { width: 100%; height: 100% !important; object-fit: contain; min-height: 0; }
+.od-city-image .od-empty { min-height: 0; }
+.od-city-result { display: grid; grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); gap: .6rem; margin: .65rem 0 0; }
+.od-city-result dt { color: var(--od-muted); font-size: .72rem; }
+.od-city-result dd { margin: .15rem 0 0; overflow-wrap: anywhere; }
+.od-city-demand { font-size: 1.4rem; font-weight: 650; }
+.od-city-status { font-size: .75rem; text-transform: capitalize; }
+.od-city .od-table { min-width: 480px; }
+.od-city .od-table :is(td,th) { padding: .42rem .5rem; }
+.od-city tbody tr:has(button) { cursor: pointer; }
+.od-city-selected { background: rgba(0,166,81,.13); }
+.od-city-paging { display: flex; justify-content: flex-end; gap: .5rem; margin-top: .6rem; }

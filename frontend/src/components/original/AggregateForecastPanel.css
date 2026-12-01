@@ -1,0 +1,25 @@
+.od-shell .od3-aggregate{min-width:0}
+.od-shell .od3-aggregate .od2-card-head{align-items:flex-start}
+.od-shell .od3-aggregate .od2-card-head p{margin:.3rem 0 0;color:var(--od-muted);font-size:.72rem}
+.od-shell .od3-aggregate .od2-card-body{display:grid;gap:.9rem}
+.od-shell .od3-aggregate-form{grid-template-columns:minmax(220px,1.35fr) minmax(150px,.8fr) minmax(150px,.8fr) auto}
+.od-shell .od3-aggregate-form input,.od-shell .od3-aggregate-form select{width:100%;min-height:36px;padding:.58rem .7rem;color:#e5e7eb;background:#161b22;border:1px solid var(--od-border);border-radius:7px}
+.od-shell .od3-aggregate-form .od2-primary,.od-shell .od3-access-error button{padding:.6rem .78rem;color:#fff;background:var(--od-primary);border:1px solid var(--od-primary);border-radius:7px;font-size:.75rem;font-weight:600}
+.od-shell .od3-access-error{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.od-shell .od3-access-error p{margin:0}
+.od-shell .od3-result{display:grid;gap:.8rem}
+.od-shell .od3-status{width:max-content;padding:.32rem .6rem;border:1px solid var(--od-border);border-radius:999px;font-size:.7rem;font-weight:700}
+.od-shell .od3-status-complete{color:#8ee6b7;background:rgba(0,166,81,.12);border-color:rgba(0,166,81,.28)}
+.od-shell .od3-status-partial,.od-shell .od3-status-unavailable{color:#fcd38a;background:rgba(217,119,6,.1);border-color:rgba(217,119,6,.28)}
+.od-shell .od3-result-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.od-shell .od3-result-grid>div{display:grid;gap:.3rem;padding:.8rem;background:#161b22;border:1px solid var(--od-border);border-radius:8px}
+.od-shell .od3-result-grid span{color:var(--od-muted);font-size:.7rem}
+.od-shell .od3-result-grid strong{font-family:Poppins,sans-serif;font-size:.95rem}
+.od-shell .od3-aggregate-chart{height:320px}
+.od-shell .od3-coverage{padding:.8rem;color:#fcd38a;background:rgba(217,119,6,.08);border:1px solid rgba(217,119,6,.24);border-radius:8px;font-size:.75rem;line-height:1.5}
+.od-shell .od3-coverage details{margin-top:.5rem}
+.od-shell .od3-coverage summary,.od-shell .od3-values summary{cursor:pointer;color:#cbd5e1;font-size:.75rem}
+.od-shell .od3-coverage p{margin:.4rem 0 0}
+.od-shell .od3-values .od-table-wrap{max-height:20rem;margin-top:.6rem}
+@media(max-width:1100px){.od-shell .od3-aggregate-form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.od-shell .od3-aggregate .od2-card-head{flex-direction:column}.od-shell .od3-aggregate-form,.od-shell .od3-result-grid{grid-template-columns:1fr}.od-shell .od3-access-error{align-items:flex-start;flex-direction:column}.od-shell .od3-aggregate-chart{height:260px}}

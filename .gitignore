@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env*
+*.log
+
+__pycache__/
+.venv*/
+camera_config.h
+stream_config.h
+http_client_config.h
+wifi_config.h
+led_wifi_config.h
+*.sqlite3
+*.npz
+*.joblib
+*.dump

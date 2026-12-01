@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "cadence_minutes": 15,
+  "allow_fallback": true,
+  "disabled_models": [],
+  "horizons": {
+    "next_hour": {"steps": 4, "primary": "sarimax", "alternative": "ets"},
+    "next_day": {"steps": 96, "primary": "xgboost", "alternative": "random_forest"},
+    "next_week": {"steps": 672, "primary": "xgboost", "alternative": "extra_trees"}
+  }
+}

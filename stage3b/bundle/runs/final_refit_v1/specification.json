@@ -1,0 +1,98 @@
+{
+  "version": "final_refit_v1",
+  "source_fingerprint": {
+    "prior": {
+      "frozen": {
+        "new_source_sha256": "a893aac4e23af5f7954ffb197e46eb34b169810e50c003c841a95e4a4575bda0",
+        "frozen_source_sha256": "9f3ea86c6105ddfbe7c6b6ff12763c566eaebb6d1a191b9e4201e1239b4da837",
+        "source_cache_sha256": "2808ed0468f933f39758d170ceb56e0cfcb1ca2b9053c6271865b123615adb52",
+        "registry_sha256": "af2798c2cc707403c2d983010213dc295356eb540c50fe394964fe040d31761f"
+      },
+      "peak_code_sha256": "a02d963c48bf90db3cdb5bf70f1ee85ad7e1408c8b87eb28fb75d9a8597ee2e4"
+    },
+    "refit_code_sha256": "0930f89d9e5804a7246c634a15b5a25648357ea4773cf47785e728e29adb0a75"
+  },
+  "cutoff_exclusive": "2024-05-01",
+  "station_count": 31,
+  "candidate_roles": {
+    "next_hour_primary": "ETS variant selected by prior three-month development-window MAE",
+    "next_day_primary": "Normal-training Extra Trees",
+    "next_week_primary": "Normal-training Extra Trees",
+    "next_day_peak_emphasis": "Extra Trees with high-demand multiplier 4",
+    "next_week_peak_emphasis": "Extra Trees with high-demand multiplier 4"
+  },
+  "trees": {
+    "n_estimators": 160,
+    "max_depth": 18,
+    "min_samples_leaf": 4,
+    "max_features": 0.85
+  },
+  "tree_fit_threads": 1,
+  "tree_prediction_threads": 1,
+  "seed": 42,
+  "training_rows_requested": 20000,
+  "training_rows_actual_per_tree_horizon": 19995,
+  "training_sampling": "Frozen station-balanced point sampling across the full available pre-cutoff period; same rows for ordinary and weighted versions",
+  "normalization": "Station median trusted demand calculated before cutoff",
+  "peak_threshold": "Station 90th-percentile trusted demand before cutoff",
+  "peak_weight_normalization": "Mean sample weight one within each station",
+  "ETS_selection": {
+    "train_end_exclusive": "2024-02-01",
+    "selection_end_exclusive": "2024-05-01",
+    "calendar_origins": 18,
+    "variants": [
+      {
+        "period": 96,
+        "damped": false
+      },
+      {
+        "period": 96,
+        "damped": true
+      },
+      {
+        "period": 672,
+        "damped": false
+      },
+      {
+        "period": 672,
+        "damped": true
+      }
+    ],
+    "metric": "Pooled raw-MW MAE on eligible next-hour curves",
+    "tie_break": "Lower variant index",
+    "purpose": "Final development setting selection; this is not an independent final-test score"
+  },
+  "final_test_start": "2024-05-01",
+  "final_test_scored": false,
+  "source_scope": "Corrected FY2020-FY2024 cache only; no FY2025 source archive read",
+  "limitations": [
+    "31 substations; four more identities are needed to reach 35.",
+    "Repeat quarantine remains an unverified retrospective sensitivity assumption.",
+    "Published extreme peaks remain unvalidated and are retained.",
+    "Peak-emphasis predictions are not calibrated upper bounds.",
+    "Saved backtest checkpoints are replaced only by new final-development artifacts in this separate run; prior experiments remain unchanged.",
+    "Demonstration dates begin in May 2024 from the historical endpoint; future actuals remain unavailable and unscored."
+  ],
+  "evidence_files": [
+    {
+      "path": "runs/peak_weighting_v2/verification_report.json",
+      "sha256": "4f02939e53e0ed72a89a4fe2061c86d1306f928cc89b362d92b16f540edf509f"
+    },
+    {
+      "path": "runs/peak_weighting_v2/candidate_assessment.json",
+      "sha256": "0cd1b62886010a502c111e2d4f2b29f4c1fc254662e240f83982f58ca31e3e91"
+    },
+    {
+      "path": "runs/peak_weighting_v2/summary.json",
+      "sha256": "b0b241cdaf714ccccfd68cd8e786c9310ebce5a81e2c7fddad1085b7b54e41e1"
+    },
+    {
+      "path": "runs/peak_weighting_v2/guardrail_outcomes.json",
+      "sha256": "80a20ec8d2d93e61809f870c50b9ab4a00ebf6dba5bd1495e2ae91c0dfb3c075"
+    },
+    {
+      "path": "runs/tuning_v1/summary.json",
+      "sha256": "5041bd78376b2a3548fa3c9f9c3e9c7a0d4ee715d75fc4360e85a3b53880235b"
+    }
+  ]
+}

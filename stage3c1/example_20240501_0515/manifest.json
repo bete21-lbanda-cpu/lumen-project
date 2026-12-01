@@ -1,0 +1,243 @@
+{
+  "stations": [
+    "Auburn 33_11kV",
+    "Bankstown 132_11kV",
+    "Blakehurst 33_11kV",
+    "Campsie 33_11kV",
+    "Castle Cove 132_11kV",
+    "City South 132_11kV",
+    "Clovelly 132_11kV",
+    "Cronulla 132_11kV",
+    "Crows Nest 132_11kV",
+    "Dalley St 132_11kV",
+    "Dee Why West 33_11kV",
+    "Gore Hill 33_11kV",
+    "Hornsby 132_11kV",
+    "Killarney 33_11kV",
+    "Maroubra 132_11kV",
+    "Mascot 33_11kV",
+    "Meadowbank 132_11kV",
+    "Menai 132_11kV",
+    "Miranda 33_11kV",
+    "Mortdale 33_11kV",
+    "Mosman 132_11kV",
+    "Narrabeen 33_11kV",
+    "North Sydney 132_11kV",
+    "Paddington 33_11kV",
+    "Pennant Hills 132_11kV",
+    "Potts Hill 132_11kV",
+    "Pymble 33_11kV",
+    "Revesby 132_11kV",
+    "Rose Bay 132_11kV",
+    "Strathfield South 132_11kV",
+    "Waverley 132_11kV"
+  ],
+  "coverage": [
+    {
+      "station": "Auburn 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Bankstown 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Blakehurst 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Campsie 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Castle Cove 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "City South 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Clovelly 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Cronulla 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Crows Nest 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Dalley St 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Dee Why West 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Gore Hill 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Hornsby 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Killarney 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Maroubra 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Mascot 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Meadowbank 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Menai 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Miranda 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Mortdale 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Mosman 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Narrabeen 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "North Sydney 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Paddington 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Pennant Hills 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Potts Hill 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Pymble 33_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Revesby 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Rose Bay 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Strathfield South 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    },
+    {
+      "station": "Waverley 132_11kV",
+      "eligible": true,
+      "usable_steps": 672,
+      "observed_issue": true
+    }
+  ],
+  "preparation_seconds": 1.849113500036765,
+  "total_seconds": 4.024373300024308,
+  "issue": "2024-05-01 05:15:00",
+  "time_convention": "publisher-local labels",
+  "demand_unit": "MW",
+  "evaluation": "offline reproduction or exploratory inference; no new independent scoring",
+  "horizons": {
+    "next_hour": {
+      "steps": 4,
+      "seconds": 1.0007790999952704
+    },
+    "next_day": {
+      "steps": 96,
+      "seconds": 0.22332390001975
+    },
+    "next_week": {
+      "steps": 672,
+      "seconds": 0.9511377000017092
+    }
+  }
+}

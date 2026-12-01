@@ -1,0 +1,18 @@
+.od-shell.lumen-login-page {
+  display:grid; grid-template:1fr auto / minmax(0, 1fr); align-items:center; justify-items:center;
+  min-height:100dvh; height:auto; overflow:auto; padding:24px 16px; gap:16px;
+}
+.lumen-login-card { width:min(100%,440px); padding:clamp(20px,4vw,32px); animation:lumen-enter var(--duration-normal) var(--ease-out); }
+.lumen-login-brand { display:flex; align-items:center; gap:12px; }
+.lumen-login-brand strong { font-size:18px; font-weight:700; }
+.lumen-login-brand p,.lumen-login-security,.lumen-login-page footer { margin:4px 0 0; color:var(--od-muted); font-size:.82rem; }
+.lumen-login-card h1 { font:600 1.5rem Poppins,Inter,sans-serif; margin:24px 0 16px; }
+.lumen-login-form { display:grid; gap:8px; }
+.lumen-login-form label:not(:first-child) { margin-top:6px; }
+.lumen-login-form input { width:100%; min-width:0; min-height:42px; border:1px solid var(--od-border); border-radius:7px; padding:8px 10px; transition:border-color var(--duration-fast); }
+.lumen-login-form input:focus { border-color:var(--od-accent); }
+.lumen-login-password { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px; }
+.lumen-login-form .lumen-login-submit { width:100%; margin-top:10px; min-height:42px; }
+.lumen-login-form .od-error { margin:4px 0 0; }
+.lumen-login-security { margin-top:16px; }
+@media(prefers-reduced-motion:reduce) { .lumen-login-card { animation:none; } .lumen-login-form input { transition:none; } }
